@@ -1,0 +1,123 @@
+{
+ "after": [],
+ "counts": {
+  "after": 0,
+  "before": 7,
+  "not matched": 4
+ },
+ "cutoff_utc": "2026-10-28T00:00:00Z",
+ "earliest_before_utc": "2024-12-06T16:59:48Z",
+ "labels_public": "2026-10-28",
+ "latest_before_utc": "2026-10-09T15:16:31Z",
+ "models": 11,
+ "not_matched": [
+  "gemma4:31b",
+  "nemotron-3.5-lightning:30b",
+  "qwen3.6:27b",
+  "qwen3.8:27b"
+ ],
+ "note": "Post hoc P11 (docs/DEVIATIONS.md). Push times of the registry's manifests with the digest that was served; not a statement about training data beyond the order of the dates. Not a registered analysis.",
+ "panel": 9,
+ "panel_counts": {
+  "after": 0,
+  "before": 6,
+  "not matched": 3
+ },
+ "per_model": {
+  "deepseek-r1:32b": {
+   "class": "before",
+   "push_time": 1748483789,
+   "push_time_utc": "2025-05-29T01:56:29Z",
+   "registry_digest": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+   "served_digest": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+   "status": 200
+  },
+  "gemma4:31b": {
+   "class": "not matched",
+   "push_time": 1790735782,
+   "push_time_utc": "2026-09-30T02:36:22Z",
+   "registry_digest": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+   "served_digest": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49",
+   "status": 200
+  },
+  "gpt-oss:20b": {
+   "class": "before",
+   "push_time": 1791558991,
+   "push_time_utc": "2026-10-09T15:16:31Z",
+   "registry_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+   "served_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+   "status": 200
+  },
+  "granite4.1:30b": {
+   "class": "before",
+   "push_time": 1777470706,
+   "push_time_utc": "2026-04-29T13:51:46Z",
+   "registry_digest": "3f3e5df8a021439fd6f867a0e526bdc303cac79c811201cb6bac193298cb9fcd",
+   "served_digest": "3f3e5df8a021439fd6f867a0e526bdc303cac79c811201cb6bac193298cb9fcd",
+   "status": 200
+  },
+  "llama3.3:70b": {
+   "class": "before",
+   "push_time": 1733504388,
+   "push_time_utc": "2024-12-06T16:59:48Z",
+   "registry_digest": "a6eb4748fd2990ad2952b2335a95a7f952d1a06119a0aa6a2df6cd052a93a3fa",
+   "served_digest": "a6eb4748fd2990ad2952b2335a95a7f952d1a06119a0aa6a2df6cd052a93a3fa",
+   "status": 200
+  },
+  "llama4:16x17b": {
+   "class": "before",
+   "push_time": 1750106723,
+   "push_time_utc": "2025-06-16T20:45:23Z",
+   "registry_digest": "bf31604e25c25d964e250bcf28a82bfbdbe88af5f236257fabb27629bb24c7f3",
+   "served_digest": "bf31604e25c25d964e250bcf28a82bfbdbe88af5f236257fabb27629bb24c7f3",
+   "status": 200
+  },
+  "mistral-small3.1:24b": {
+   "class": "before",
+   "push_time": 1744045064,
+   "push_time_utc": "2025-04-07T16:57:44Z",
+   "registry_digest": "b9aaf0c2586a8ed8105feab808c0f034bd4d346203822f048e2366165a13f4ea",
+   "served_digest": "b9aaf0c2586a8ed8105feab808c0f034bd4d346203822f048e2366165a13f4ea",
+   "status": 200
+  },
+  "mistral-small3.2:24b": {
+   "class": "before",
+   "push_time": 1750460328,
+   "push_time_utc": "2025-06-20T22:58:48Z",
+   "registry_digest": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b",
+   "served_digest": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b",
+   "status": 200
+  },
+  "nemotron-3.5-lightning:30b": {
+   "class": "not matched",
+   "push_time": 1792189599,
+   "push_time_utc": "2026-10-16T22:26:39Z",
+   "registry_digest": "e6905fffe2e2d9bbe325a9a2d2e074e3bd32683721bc6dfba409dede2f17f4dc",
+   "served_digest": "29a422b3cf50ca834b9c81222c565529c96305c5cbe2422aba1d73af088a6f34",
+   "status": 200
+  },
+  "qwen3.6:27b": {
+   "class": "not matched",
+   "push_time": 1790797510,
+   "push_time_utc": "2026-09-30T19:45:10Z",
+   "registry_digest": "bcbdbd4bcf86f2c4a56cd1698fb31f9434f7dd99752f71b636c750aaa67a49a5",
+   "served_digest": "a50eda8ed977ab48a12431878896b27ffd5cef552c17af3317d9623b939a7f1e",
+   "status": 200
+  },
+  "qwen3.8:27b": {
+   "class": "not matched",
+   "push_time": 1790304216,
+   "push_time_utc": "2026-09-25T02:43:36Z",
+   "registry_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+   "served_digest": "47951e4a666180bc2aedfc93c169472f2de783696fe196efbf063f5730ecf163",
+   "status": 200
+  }
+ },
+ "requested": {
+  "accept": "application/vnd.docker.distribution.manifest.v2+json",
+  "attempts_at_most": 3,
+  "method": "HEAD",
+  "url_template": "https://registry.ollama.ai/v2/library/{name}/manifests/{tag}",
+  "user_agent": "llr-registry-check/1"
+ }
+}

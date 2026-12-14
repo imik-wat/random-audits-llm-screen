@@ -1,0 +1,24 @@
+{
+ "git_commit": "a898db4",
+ "inputs": {
+  "papers/lure-broadcast/data/ratings_R1.csv": "65ac805bff5b6620c03064cfaf684521fc360cafeed61fd92753981f41190e62",
+  "papers/lure-broadcast/data/ratings_R2.csv": "f9f39cea211c0a7ae7e77103ac71bec1f5d42edda34fcbaa4210f1af9debb131",
+  "papers/lure-broadcast/data/ratings_R3.csv": "4843b89a615f74fc9ab20ab652e2f93205ae28aa00acef721bf163b14d0f79d0",
+  "papers/lure-broadcast/data/ratings_[author rater].csv": "9f198f2cc838b7e539d67cb3309537b126e0abf3998f9700247d8706be4aeebd",
+  "papers/lure-broadcast/results/annotation_v2/answer_key.json": "fa9883ab582989575c24a25b370a4735250306b98c5c530a1a4939241843b69d",
+  "papers/lure-broadcast/results/annotation_v2/evaluation.json": "bf1b6a6928eaf1567608ece5109ccc30f62111a95caaca9fef77d5a10e123a2b",
+  "papers/lure-broadcast/results/annotation_v2/tier.json": "d5990448a1af7c70863b28f6ac823c8c2c4dc0a53ec3282c40e4857a3619ae32"
+ },
+ "note": "this paper's tree was not under version control when the file was written",
+ "producer": "papers/llm-lure-raters/scripts/g1_adequacy.py",
+ "rater_roles": {
+  "adjudicator": "R3",
+  "author_raters": [
+   "[author rater]"
+  ],
+  "pair": [
+   "R1",
+   "R2"
+  ]
+ }
+}

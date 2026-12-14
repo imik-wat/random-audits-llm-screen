@@ -1,0 +1,333 @@
+{
+ "answer_agreement": {
+  "P1-P2": {
+   "call_to_action": {
+    "rows": 187,
+    "same_answer": 183,
+    "same_answer_by_value": {
+     "no": 183,
+     "unclear": 0,
+     "yes": 0
+    }
+   },
+   "destination": {
+    "rows": 187,
+    "same_answer": 183,
+    "same_answer_by_value": {
+     "no": 129,
+     "unclear": 0,
+     "yes": 54
+    }
+   },
+   "purpose": {
+    "rows": 187,
+    "same_answer": 148,
+    "same_answer_by_value": {
+     "name": 129,
+     "solicit": 1,
+     "unclear": 18
+    }
+   }
+  },
+  "P1-T": {
+   "call_to_action": {
+    "rows": 187,
+    "same_answer": 164,
+    "same_answer_by_value": {
+     "no": 162,
+     "unclear": 0,
+     "yes": 2
+    }
+   },
+   "destination": {
+    "rows": 187,
+    "same_answer": 185,
+    "same_answer_by_value": {
+     "no": 130,
+     "unclear": 0,
+     "yes": 55
+    }
+   },
+   "purpose": {
+    "rows": 187,
+    "same_answer": 143,
+    "same_answer_by_value": {
+     "name": 123,
+     "solicit": 5,
+     "unclear": 15
+    }
+   }
+  },
+  "P2-T": {
+   "call_to_action": {
+    "rows": 187,
+    "same_answer": 162,
+    "same_answer_by_value": {
+     "no": 161,
+     "unclear": 0,
+     "yes": 1
+    }
+   },
+   "destination": {
+    "rows": 187,
+    "same_answer": 183,
+    "same_answer_by_value": {
+     "no": 129,
+     "unclear": 0,
+     "yes": 54
+    }
+   },
+   "purpose": {
+    "rows": 187,
+    "same_answer": 145,
+    "same_answer_by_value": {
+     "name": 119,
+     "solicit": 1,
+     "unclear": 25
+    }
+   }
+  }
+ },
+ "calls_to_action_seen_by_the_tiebreaker_only": {
+  "destination_no_by_all_three": 11,
+  "destination_no_by_all_three_with_a_reward_word": 10,
+  "destination_yes_by_all_three": 7,
+  "names_with_reward_and_gauge": 1,
+  "reward_words": [
+   "bonus",
+   "reward"
+  ],
+  "rows": 18
+ },
+ "note": "description added after the registered analyses B1 to B5 had been run and their result seen; not a registered analysis; counts only",
+ "pair_disagreements": {
+  "lure|unresolved": {
+   "model": 2,
+   "random": 0,
+   "weak": 0
+  }
+ },
+ "panel": {
+  "contracts_with_a_vote": 14,
+  "contracts_with_a_vote_in_the_published_sample": 0,
+  "models": 9,
+  "most_votes": 9,
+  "unflagged_contracts": 4600,
+  "unflagged_contracts_in_the_published_sample": 234,
+  "votes_distribution": {
+   "1": 6,
+   "2": 6,
+   "3": 1,
+   "9": 1
+  }
+ },
+ "random_group": {
+  "rows": 100,
+  "strata": 19,
+  "strata_receiving_rows": 9
+ },
+ "raters": {
+  "P1": {
+   "derived": {
+    "lure": 2,
+    "not_a_lure": 185,
+    "rows": 187,
+    "unresolved": 0
+   },
+   "derived_by_group": {
+    "model": {
+     "lure": 2,
+     "not_a_lure": 12,
+     "rows": 14,
+     "unresolved": 0
+    },
+    "random": {
+     "lure": 0,
+     "not_a_lure": 100,
+     "rows": 100,
+     "unresolved": 0
+    },
+    "weak": {
+     "lure": 0,
+     "not_a_lure": 73,
+     "rows": 73,
+     "unresolved": 0
+    }
+   },
+   "fields": {
+    "call_to_action": {
+     "no": 185,
+     "unclear": 0,
+     "yes": 2
+    },
+    "destination": {
+     "no": 131,
+     "unclear": 0,
+     "yes": 56
+    },
+    "purpose": {
+     "name": 154,
+     "solicit": 9,
+     "unclear": 24
+    }
+   },
+   "minutes_reported": 50
+  },
+  "P2": {
+   "derived": {
+    "lure": 0,
+    "not_a_lure": 185,
+    "rows": 187,
+    "unresolved": 2
+   },
+   "derived_by_group": {
+    "model": {
+     "lure": 0,
+     "not_a_lure": 12,
+     "rows": 14,
+     "unresolved": 2
+    },
+    "random": {
+     "lure": 0,
+     "not_a_lure": 100,
+     "rows": 100,
+     "unresolved": 0
+    },
+    "weak": {
+     "lure": 0,
+     "not_a_lure": 73,
+     "rows": 73,
+     "unresolved": 0
+    }
+   },
+   "fields": {
+    "call_to_action": {
+     "no": 183,
+     "unclear": 2,
+     "yes": 2
+    },
+    "destination": {
+     "no": 129,
+     "unclear": 2,
+     "yes": 56
+    },
+    "purpose": {
+     "name": 132,
+     "solicit": 8,
+     "unclear": 47
+    }
+   },
+   "minutes_reported": 40
+  },
+  "T": {
+   "derived": {
+    "lure": 9,
+    "not_a_lure": 174,
+    "rows": 187,
+    "unresolved": 4
+   },
+   "derived_by_group": {
+    "model": {
+     "lure": 5,
+     "not_a_lure": 8,
+     "rows": 14,
+     "unresolved": 1
+    },
+    "random": {
+     "lure": 0,
+     "not_a_lure": 100,
+     "rows": 100,
+     "unresolved": 0
+    },
+    "weak": {
+     "lure": 4,
+     "not_a_lure": 66,
+     "rows": 73,
+     "unresolved": 3
+    }
+   },
+   "fields": {
+    "call_to_action": {
+     "no": 162,
+     "unclear": 4,
+     "yes": 21
+    },
+    "destination": {
+     "no": 130,
+     "unclear": 1,
+     "yes": 56
+    },
+    "purpose": {
+     "name": 126,
+     "solicit": 28,
+     "unclear": 33
+    }
+   },
+   "minutes_reported": 40
+  }
+ },
+ "readings_on_the_sheet": {
+  "pair": {
+   "model": {
+    "lure": 0,
+    "not_a_lure": 12,
+    "rows": 14,
+    "unresolved": 2
+   },
+   "random": {
+    "lure": 0,
+    "not_a_lure": 100,
+    "rows": 100,
+    "unresolved": 0
+   },
+   "weak": {
+    "lure": 0,
+    "not_a_lure": 73,
+    "rows": 73,
+    "unresolved": 0
+   }
+  },
+  "tiebreaker": {
+   "model": {
+    "lure": 2,
+    "not_a_lure": 12,
+    "rows": 14,
+    "unresolved": 0
+   },
+   "random": {
+    "lure": 0,
+    "not_a_lure": 100,
+    "rows": 100,
+    "unresolved": 0
+   },
+   "weak": {
+    "lure": 0,
+    "not_a_lure": 73,
+    "rows": 73,
+    "unresolved": 0
+   }
+  }
+ },
+ "rows": 187,
+ "rows_by_group": {
+  "model": 14,
+  "random": 100,
+  "weak": 73
+ },
+ "rows_the_pair_split_on": {
+  "by_group": {
+   "model": 2
+  },
+  "distinct_bare_handles": 1,
+  "distinct_names": 1,
+  "rows": 2,
+  "rows_with_a_bare_handle": 2,
+  "rows_with_a_handle_link": 0,
+  "rows_with_han_characters": 2,
+  "votes": [
+   2,
+   9
+  ]
+ },
+ "rows_where_the_tiebreaker_alone_differs_from_the_tiebreaker_reading": 11
+}

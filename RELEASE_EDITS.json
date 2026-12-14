@@ -1,0 +1,514 @@
+{
+ "files": [
+  {
+   "edits": 8,
+   "path": "papers/llm-lure-raters/docs/DEVIATIONS.md",
+   "sha256_of_record": "1622b883e0c2b7be2919db87672277629a4d6639f45a3b840112a8862457e972",
+   "sha256_shipped": "0b2741d259e2895b7d6b886ef990ff830a2fdabb2326a7e9dbe803cb1e6ec997"
+  },
+  {
+   "code_digest": "e5f11ad5d624727deb7694aa8487303648c9ec1365bc5e9a22821a4d5cc65dfb",
+   "comments_removed": true,
+   "edits": 1,
+   "path": "papers/llm-lure-raters/llr/posthoc_rule.py",
+   "sha256_of_record": "780080988208a30075e6b36e382feee0acbdc4c3e395ce012c7c7178e5dbdc8e",
+   "sha256_shipped": "e964e1d4e27932dfb36803a214307671a4d3b150d313cf1fa5bec7c8e8338635"
+  },
+  {
+   "code_digest": "ef926bd12a0068fb07ad27493b831954397d03905d3e6feaf86c044080ee43b3",
+   "comments_removed": true,
+   "edits": 1,
+   "path": "papers/llm-lure-raters/llr/second_description.py",
+   "sha256_of_record": "6e66d2cc3a8c2d55b7f9423688c84635fd6d636c008a1bbc6e784bbd610d6fe2",
+   "sha256_shipped": "79ca22a0cc6c43b9373af16a847eaef79b6b69444ec263260e9f30e3711aa102"
+  },
+  {
+   "edits": "rater initials replaced by the role",
+   "path": "papers/llm-lure-raters/results/g1_adequacy.manifest.json",
+   "sha256_of_record": "241909b7b6089ae777ab3695e3886ac9041cd3cc9137ba284e2a929c7e8330e9",
+   "sha256_shipped": "72685246ed9aa2b489d2f15c2162074c4e510e7ec822ac6ae8f65530805fbd21"
+  },
+  {
+   "edits": 1,
+   "path": "papers/llm-lure-raters/results/posthoc_exact.json",
+   "sha256_of_record": "ef55558b8ce68d37e113c599be5f47a4b1e40ca31d86993b4f576b1396b3bc40",
+   "sha256_shipped": "9d6b7a87a3882978e3448bf7089fd8fe8a71bd5967994c322e74eb59d4f0fc21"
+  },
+  {
+   "edits": 1,
+   "path": "papers/llm-lure-raters/results/posthoc_exact.manifest.json",
+   "sha256_of_record": "5e1a7e2e969966a2a80b55f91d636d164b35027b75271f8ff4c206f87207de3b",
+   "sha256_shipped": "8b72a3787901c092ec53715e48aebc117cc71f3efc15c7e891c75da61fbbd222"
+  },
+  {
+   "edits": 1,
+   "path": "papers/llm-lure-raters/results/posthoc_rounds_exact.json",
+   "sha256_of_record": "21a345243e696e9db1e95519b22885834abd27de5aecd0c6e21ac4b53df25e2e",
+   "sha256_shipped": "4b1db38a48dc8d8cfa8cfcb8993c38765e024ff008dc000d990acfc419822e2e"
+  },
+  {
+   "edits": 1,
+   "path": "papers/llm-lure-raters/results/posthoc_rounds_exact.manifest.json",
+   "sha256_of_record": "9ccb07275b4c9c8dcf397a78b43e1141ba6b82fb4dd212732a40a41a6596046e",
+   "sha256_shipped": "3de375ea9f16a624f5e71d6a7f3d4ca2a9eda0135199165247da131bdeca2247"
+  },
+  {
+   "code_digest": "baf2dd6656eb848f014beb4e19fe216d777eec84d85bfcd08564317c506ad1d8",
+   "comments_removed": true,
+   "edits": 1,
+   "path": "papers/llm-lure-raters/scripts/posthoc_exact.py",
+   "sha256_of_record": "f8db0b4e989c4a35bfad95905d05d5d73a747f3ba2c8e8bc2cdbe7a444c76514",
+   "sha256_shipped": "81226f17c3cb8550eaf5a20fc74724f62e708595b1a34dc58a4037ccd09ba65e"
+  },
+  {
+   "code_digest": "d98dd7040e87ac548ae1d9ea3106e6734c40f727418fbae5b949fd0ca7c473e8",
+   "comments_removed": true,
+   "edits": 1,
+   "path": "papers/llm-lure-raters/scripts/posthoc_rounds_exact.py",
+   "sha256_of_record": "e0ee2eb3a237a0f8df44a4c42ff4bd61ce959c2620029a7db60fe8879592464c",
+   "sha256_shipped": "721b43fe0bee742aac3de61fb1b8b7b0b9e5dfcf75a0f506d1db19dbae803c6f"
+  },
+  {
+   "code_digest": "3543b4693a36a1098850b8bc928887694ed59a6deb7d3dfd0339de01f55a77b6",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "analysis/src/__init__.py",
+   "sha256_of_record": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256_shipped": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "code_digest": "ae54c79aa70ba5d2f930152420800533edcc0724443fc34aba5d1c5e2f039c1d",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "analysis/src/stats.py",
+   "sha256_of_record": "74756ecdbfb43f57f5abf2fc9eb04dcf5496350b3e04ecc75203cc1d8233bba6",
+   "sha256_shipped": "3a8d20cf84677536ad05f8e5dbe4b7b5f4b9476297de1d06ef3fa042f6050e48"
+  },
+  {
+   "code_digest": "5c04595997820c90159baeb6d4411d9a479f4dc26f1ac532dd740dcb011f3e23",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/__init__.py",
+   "sha256_of_record": "98a7d3cd9bc9692167980b4a0da687af9e0999d8030865fb9707b8cc0f285d39",
+   "sha256_shipped": "de61feb2631d8df4df65b0a029d1a1603433f547a52659cb439249c80fbb7344"
+  },
+  {
+   "code_digest": "41847c98eaf56bd3c3649befcf3e82906a97e3a20299911d4f90192ed110d5af",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/adequacy.py",
+   "sha256_of_record": "074261399d2c758c3a5c1d218fe83139b83cb603ffa83ce1877c5e755a09b5ab",
+   "sha256_shipped": "9a0e1098be5222f7fb29d03150c04d4befbe34395d5d2c77ad54c03927611def"
+  },
+  {
+   "code_digest": "a3fe6b8891ef5c6453102dde978fa0b8902165ba3350c5a803c2e1bb007c6efc",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/agreement.py",
+   "sha256_of_record": "8986603f53866e3b4a929dca9ecbd661e073e10a92f98e85200bd8a462fe7221",
+   "sha256_shipped": "c8f6290adc9ba58b74909ffc851002cfc8f1c7ce340d6f9b7e1a2856a131a12c"
+  },
+  {
+   "code_digest": "0cbcd3baa75f8743b2898b4e58ec9362baef6230a96b2bd634575e0ec5ee8b01",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/alttest.py",
+   "sha256_of_record": "410097934e698aa896c9e466ec4a6150069adb443801769aecd03af0ab4d7bb9",
+   "sha256_shipped": "62ffc9f1763f46ed25d78a853e6a9c2d2f84376f205fea8a1c7a8f6716877da6"
+  },
+  {
+   "code_digest": "000963530ae830071b5e027e353ed9cc5fdc6fd8f50085a160357a9898190223",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/codehash.py",
+   "sha256_of_record": "e6b3e5879928313a9a850c7f5a3aeb8c6cfe6655db6b5112a3ea4ba2a02c26e1",
+   "sha256_shipped": "18ec0f4f9139e7a211037ff032f70921602146d44a30b61f087d23421255a160"
+  },
+  {
+   "code_digest": "051e6caf3f7dd57caf4e7dfb588af2ce8a21cc364ddbacca9e2ff3305693785f",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/comparators.py",
+   "sha256_of_record": "73aa8bdf88f73311f16467c9a9b6f1d89ec6a9766f36e3c9bd07b27dbccc3d24",
+   "sha256_shipped": "39724ba0e96189162ef229053fb512205d2684da0b2713181a177691f7983159"
+  },
+  {
+   "code_digest": "859509aef657ee0acb5212ca4e757e6792efd65d64fd2cc9b50fa0e7f8fc731b",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/design_record.py",
+   "sha256_of_record": "6d5e39f057385bc5790ddca7ac05be5f8e1ec9e323ade26fd7dd9ec1bf223af0",
+   "sha256_shipped": "2b55ecd18c0cc0dc11e4c9d5b78f808282e617d14804ca0f61b01ff378cf3acb"
+  },
+  {
+   "code_digest": "ec1447ad71ffd380bd881306a64ed571eba6bd9fbfd873429196fc8db53fae4b",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/development.py",
+   "sha256_of_record": "57e95183811673870325b12fb8e1f52bb35cdf1ba9e2f0ec455796f52317e31f",
+   "sha256_shipped": "d6481024f15c4b986da7a3b25fdff1491d6fa44e2e5ed496dc296828e10eaa20"
+  },
+  {
+   "code_digest": "c61a29fd941df7b8f93ba12e4aeafb3ca1d7f6daefe96c8852f62605d21a1346",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/estimators.py",
+   "sha256_of_record": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+   "sha256_shipped": "e370bad808379e6cd97f22803ef0016911f7d50639f98d4e79e3e01a322618aa"
+  },
+  {
+   "code_digest": "f392fd24dbb37d3c48d0e70b6e41b1009cd3c1d38d8545b6e7122a369423577b",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/exact_bound.py",
+   "sha256_of_record": "d0c912ff270ebf0bd906ac652ed595313c24b0d29d98775290fc87ef95e7f5f4",
+   "sha256_shipped": "dcb2c0ac4cae03df188878c3dcb0910cb6347509f4b16ee43d0c5ff6e6d2c099"
+  },
+  {
+   "code_digest": "701a9608454d5fb18e9d0dee68320f9ef445d41912ef98c23bd06756917b3f83",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/frame.py",
+   "sha256_of_record": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+   "sha256_shipped": "d033093a18c5fcbe9857a1f14f64430745ea363ddb082196f19482aa3212582f"
+  },
+  {
+   "code_digest": "82e1a7d33a3e08ee8aa185b3aa1afc95dbf22d867a825a03019993995bebb763",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/freeze.py",
+   "sha256_of_record": "ba2cbd8e8584bb6c570e3d96233feb647d1c1217a243c4da815d51a56cb46363",
+   "sha256_shipped": "940b6646c94ee7bfd6849e92ede372fb3c9a1456fa39c6a2ae485d7549da0604"
+  },
+  {
+   "code_digest": "bc120b535fa610e55bfd09cf8c1962fe8fab435ca88f9d6981a9d751a4cffed7",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/memory.py",
+   "sha256_of_record": "86ce132b70c1c0b06333feb1b05b6afee95e13a552a05a647b8074004644ace2",
+   "sha256_shipped": "e6c6c044f17e1d8ae60ffbf66d5f2bc05475c2bfadc60c5e08c03005316eaa7a"
+  },
+  {
+   "code_digest": "e5d3f758d630684fa0b996466f32d5c20c6de31d82199a39e388df01057e47ef",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/models.py",
+   "sha256_of_record": "a018d2d9afe06e05942665b7255496a741aee0099751ef3ab775ad2080bbc2c2",
+   "sha256_shipped": "27be568c1d02adcb2c0ee4e7a19beffdb3307c550105cb8f33796746fffc1b18"
+  },
+  {
+   "code_digest": "7cbf27542d137f7d3004875efec3574483b3d262d4b19e02912239de86fa6eff",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/posthoc_agreement.py",
+   "sha256_of_record": "e3ad00a91da8280b239bfb0ad360340c127914d8cb9912757191424c7960a40d",
+   "sha256_shipped": "311bac489b84419286a60bfdecaff8215dc93eaeee882828ed6fbf707463c30b"
+  },
+  {
+   "code_digest": "bc3faae81476d16b27a52e3c7187df29f6dfe793e9ff333f64a06b8526a76b22",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/posthoc_exact.py",
+   "sha256_of_record": "1c0eeb6fa65a5405023b66d0388e8ae83fd0d97f8784b75e20f950b26c1ef8fd",
+   "sha256_shipped": "7ec2a685dcf0416c5a43cc795df5468b3346e49cc5449a4e5ea90c1755ced875"
+  },
+  {
+   "code_digest": "f49a2b24a094b392a2838b2a878959ee8d9f56205caaee9c37a2306f395d17ff",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/posthoc_rounds_exact.py",
+   "sha256_of_record": "5c631f66a61b368c1d60f8ee91b475cd51f5d4ee48adb8ba819cfaedaa8d5161",
+   "sha256_shipped": "e3c98e879e2c08242f6592d686641f866a2851109a32a8db8e72bfc77165e87f"
+  },
+  {
+   "code_digest": "46eb44e7c50af1b66c8033f3db0b189559d313fc6bcc99eff1621b70c3805cfe",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/registry_dates.py",
+   "sha256_of_record": "c70d071362a83c6866dc7adcd5dc0aaddd2bcfd25c5c7759bd8cc444c3aa5f78",
+   "sha256_shipped": "2e44aec16936b0d09b80eab19c3484146b2779872de458faf80d7219010e3f8b"
+  },
+  {
+   "code_digest": "1611ce0d4af241b84a41a4bb979458b70350f1cf83cbdebbcbe3fb9d03289a50",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/sample_analysis.py",
+   "sha256_of_record": "878f92ee31b872ca7b847bff6530f69a990b06f2c04447f103e5bc683afa9345",
+   "sha256_shipped": "95d8408bf01ffa908be9157af41a4534022b6f610ee9d3ba0348a449a568de4d"
+  },
+  {
+   "code_digest": "4cb37aef37e5ef5f8860c14e26c050d0f49a4af3cddc97f356ed400fc9fb82de",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/scaling.py",
+   "sha256_of_record": "392539ecfd17c693ace046e0f6ac82d238cef4ec5d190841662ea7d01843de85",
+   "sha256_shipped": "723ca40dd80bae4af1b48c117650980ebed5fba36ac94574c167832f951b8936"
+  },
+  {
+   "code_digest": "f16f42e9889e637747e09d56bd618a84a12094c818b6eb71456c3f22422e99be",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/screen_votes.py",
+   "sha256_of_record": "49a7819a5fd4d4093166ad7a52ebb93f3d254172039c5264ad95a1e06ac72742",
+   "sha256_shipped": "f3ffd637e5e86fe4217180dc3b65c33c9cb20512c58212de46a75df5ad0d5fd4"
+  },
+  {
+   "code_digest": "8f55a5a19c0098691a1268402f4f824cad03ca123833d2294df3e001560e7ade",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/second_analysis.py",
+   "sha256_of_record": "5c125d041e13c6eb7f472936d7b9da045e1ea4b0eca5c1494ad27c835c42919f",
+   "sha256_shipped": "70187b8f3b29acd576f4f2c34c78dec48fe2d79f13baff8e6dfe205757ca0779"
+  },
+  {
+   "code_digest": "090f7b394b1907f487177d041b41c296a2e90f9cfa02573755cee061e81a867f",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/second_round.py",
+   "sha256_of_record": "3c872b6f3a8b013fbab0263dadd1bc2ea3d4eb47dfeabad7cb13fafea07bdb48",
+   "sha256_shipped": "1c751c8fc677f905df752345d54f0f729a28968eed99017643e23b6f35b2c020"
+  },
+  {
+   "code_digest": "309075e0eb46863d45969251e11bc612d779c66749ed6bb4f58f18febbf95aee",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/simulation.py",
+   "sha256_of_record": "74a095417ddcb0159bc93fc01d2b876147e14c4478f63b1d1e198f1d041352af",
+   "sha256_shipped": "b9a4760cd2b09828004de95b52e03669fdaaf6718737dd8dcfe80f9a365206bb"
+  },
+  {
+   "code_digest": "1a7f608d77e7b7f244624fe395673995c7e5adf2ce1dcb5e52f8ad67af5448ca",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/analyse_sample.py",
+   "sha256_of_record": "20b572748cb333605438b9801e5aae25df810ce362b79026eeb5e965a177a117",
+   "sha256_shipped": "ad70a3e568c35c46184ea3e5ef83b2f176b4039d7faea281be57dc08a38dc8b8"
+  },
+  {
+   "code_digest": "a50cca148ff43464ada71d0c8df8454f3252488b8d5481c577626ed17a44bf74",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/analyse_second_round.py",
+   "sha256_of_record": "dc94352ed358c12a22c194491b329c0cc5f0c8b32dae1cd976ec0300b0b5b1b5",
+   "sha256_shipped": "aaafb75278d692c0fa5f4f69b94a03288586478757125ebb9b5d9f2604df33ef"
+  },
+  {
+   "code_digest": "2a58478cb1ece7bb3d2efb0595032194b90541e6832212336afec892453a237a",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/build_frame.py",
+   "sha256_of_record": "4c09a5b95321d5dcacc760dd8514df1b2330ee578591fd1b730fb56a7965c255",
+   "sha256_shipped": "db04b830d304cf6e2573389d4f783e29e021403b7997d128c3f670fc13009b89"
+  },
+  {
+   "code_digest": "99e511982ea22deb16cc0127b68c57b5499261b143a47b93ceff9bc9a997b8c8",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/build_second_round.py",
+   "sha256_of_record": "4d6745fbe1979582687887a2dc93004e77ea4888f4957df80eb78e6cc70db422",
+   "sha256_shipped": "2b5cf705f67b36415244de6e0ef87242a52828b35d76a65d2c7bbae4a6a869bd"
+  },
+  {
+   "code_digest": "697029f44043b374c135b79235f86e5aae3a1f50d210a7ff891ed4fa77851573",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/check_release.py",
+   "sha256_of_record": "4a3ead7f608581ca961539fe1735c5dbb47c1099b1919c1bfe5860f05e9bc323",
+   "sha256_shipped": "db36fcdfe062a8c7d8edf08ff2753c8f58be7528e74401dc6b1b83e92062ca56"
+  },
+  {
+   "code_digest": "87800f4e0c486fd14e41bb0f40f052a2d584b1a80fbb2769c2aa4ccf31e19920",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/check_seed.py",
+   "sha256_of_record": "2c9dc16fe089342db91eede83243fc59d357d91ad43d48c4fa3511e51a789eb1",
+   "sha256_shipped": "c0b8247c0560df7cb1b4231e4943de83acb26921f29dbd221631457d352183fb"
+  },
+  {
+   "code_digest": "e08daaa05b45af92505bfa7edbd04189fb91d5eab618b606b2a5d8cdb6849a8b",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/describe_design.py",
+   "sha256_of_record": "5ec9e089e82e4546a05fbbfeb4c7967a03c1e4177584bac22b8422ec93a4e9dd",
+   "sha256_shipped": "45a7e5b405b48554fd149d30de8ec3d446655718cb9954eaa09253769ffc3089"
+  },
+  {
+   "code_digest": "978799f273807fb7b0b87d144d40f727e15941a06647cfafd24f584c229bc264",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/describe_screen.py",
+   "sha256_of_record": "8b7cfa2c7e2ba3670b0835e8d6ce55471e68626a76c8f42013d399df3e298c64",
+   "sha256_shipped": "9923d46bdaaf00fb0e97ba677707cafa3ab20f637dc6ddcfb85c3de089a061e2"
+  },
+  {
+   "code_digest": "a89e5bbf8bbb6b23d45843190a27ca8c42f86e5c99cd32debaeb8c320b47e552",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/describe_second_round.py",
+   "sha256_of_record": "767fb17c737d70a87cd572c8540d9c32c60fe2270d35138fb4e9ea769bc1e8c6",
+   "sha256_shipped": "80f2bedf3fd0dfa2bcb42720a06607cd608e0e8fdf9e13c33a7039e3054fc7dc"
+  },
+  {
+   "code_digest": "59c7df08cc1edc5a101f9d8e497fdc803cb06513c2488105586b2dfc664632fe",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/fetch_registry_manifests.py",
+   "sha256_of_record": "541d72f47da29d7db26784fa1c523ede6a4ed874ab81858ef0cb6c85829c773c",
+   "sha256_shipped": "133114412d25bf798ce3d5fd14ebd9c741ccc71e50270481d2e1cfd79667848a"
+  },
+  {
+   "code_digest": "7ec6bcd5ac7686576b7151a8a60a771a8acd026ea5719f68cc21d0a4613fd40d",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/freeze_prereg.py",
+   "sha256_of_record": "331df6fb1121022744dd4173a29f2940354a3e8a77efd4c6fc6b29fd1ea569cc",
+   "sha256_shipped": "c63fad2b16c28a136883b1ab47cd68503bbe41cf5a7a0ec62543cee943fdac54"
+  },
+  {
+   "code_digest": "b1d073a41c8aa9f9f846944eff412516febe21676eba1efd719c4d68552eb398",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/g1_adequacy.py",
+   "sha256_of_record": "ac29c744e50fe5303f182f67f82b6ebf0a0d893970bbf1e8eb4ddb3984ea6104",
+   "sha256_shipped": "c989eeff7a3be351a44e8b2336898f213c3fe71ff2f7001aefa538cc7cf2cedf"
+  },
+  {
+   "code_digest": "32d4b9bef3d187fbdb2da4051f2d589eae1c640173946d7abe1854d513afc529",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/inventory_models.py",
+   "sha256_of_record": "751cd2d2416a54a48098f62c8ec4a3a62ab769b773a6caa71a96b104c7e2e0ea",
+   "sha256_shipped": "c707580b195c99b9a49625e9226fa511f6d933aa5b4b1479785d85ea963ebc3c"
+  },
+  {
+   "code_digest": "27060e8bec3c76306fb0eb6a734925aee8aeab5b847c3b0efe4017c76c58a9ed",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/model_dates.py",
+   "sha256_of_record": "f1c4332a234a727396702a0125218e02fcda15237eabb0be50df607f7c777194",
+   "sha256_shipped": "b2dd4b6cf54fca1b3420b290afa18fd1393276bae3c4794abe0f84f8aba34186"
+  },
+  {
+   "code_digest": "841a68c510e1f60210770ee4fffbffb1ff45379c36b769bb491c7e6fa382e25d",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/plan_second_round.py",
+   "sha256_of_record": "825bde0ae67f3e5848cce26654d4ddbd0565e975aaaf6490ae269b65a8d0391a",
+   "sha256_shipped": "b6ebe39ea9ded8f4570a845d062d6bba3e79d471157d9f6c25c299810c5ce53b"
+  },
+  {
+   "code_digest": "402eb9f0c2189711f49405bc5d33084bab159e9b216bd8b41a1d417bf264c2e0",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_agreement.py",
+   "sha256_of_record": "b5d7e1371d39388309b1adf99a661a3147beff84e3f3cdfb6949c3685950aa36",
+   "sha256_shipped": "73771ce2a13635250135772089537669eb0a6a4b433156e8f8c9c9847ae9467e"
+  },
+  {
+   "code_digest": "f30ecdb1730b610ce2c8564b14bdc05fe3654c1bbf02fa2014912c0f7c17a074",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_alttest.py",
+   "sha256_of_record": "a4bcf95211a8b6a0c5d4b5d646b5b457a33704312101a820178fd967caaa53fe",
+   "sha256_shipped": "e2131426fc3adc2f01f75a01f297a2b0f7ad82b4fa11a26c8f4c3822e98acbc6"
+  },
+  {
+   "code_digest": "f7f81a092054180f2f0506cba5b212da2ffcaeb5f8ce34a16bbfbc1b5b96edcb",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_comparators.py",
+   "sha256_of_record": "13583cfeeb87fccad93736a9992858d940c68854a94140eaec9ce040403d2cc1",
+   "sha256_shipped": "f5c585c22bdd35b19ec1c162d9d6e5f7f9a9e0dd26530b398afd18d34c9d0959"
+  },
+  {
+   "code_digest": "f936e47e23e3b5d548de712dc12802820b9e2f415ea5b917dc5fcbffedf1bee9",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_rule.py",
+   "sha256_of_record": "56e930c239707a9d31c4a59d0d417f2e78b4053b2ad4b2dd6d87fac9dd3f8246",
+   "sha256_shipped": "972e7158f7bb34b10e7ddd5f555718939b6fe4e4a396ac3fc8f759cb69e6f152"
+  },
+  {
+   "code_digest": "56610d13303d4ba433893b6179cd8a91314ed76cd9b87d9b12806fc55ecb0156",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_scaling.py",
+   "sha256_of_record": "83ddda38e0a093615bf632d14ecda6e3d322860478a5dbab0223c75a08d1e8a1",
+   "sha256_shipped": "adc961fea0537caac4fc16e1409b2c6f0ce47eb46f679817aa163e3be9ce7cb5"
+  },
+  {
+   "code_digest": "946be07b62cc852e8904355d2680dfaa43690ccca6bcf3b859f56ac75eb5b296",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/queue_development.py",
+   "sha256_of_record": "759c74b9b59c7c8429b30ca5c5b94c83fc2f6f34a823793b5bd11aec90e2282a",
+   "sha256_shipped": "dc7e2e9cd60c436a046d0c3bb6be0a5d1c63874157160fcf7fda4a6f80fd56aa"
+  },
+  {
+   "code_digest": "1bbe1bcd80a155b35dafe6d48294f814451c215d05e2c191c7c6bb5c8962413e",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/registry_dates.py",
+   "sha256_of_record": "05b82e1da319a27acb8c0d01afdff8a1fb48e1753b5ae96f2cee02cc6789bd3a",
+   "sha256_shipped": "e5389b8c8dc02f82e86e172f230dab19175151a0087118d7f4321318c3ca17c4"
+  },
+  {
+   "code_digest": "57fc5014b1a1817562718aa3c791c7255800f5199251aae344895ceee0fa1fe0",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/report_development.py",
+   "sha256_of_record": "3a9893a5047095aaa0a1eafceb38746de4e9d1bdfe7caf24af395fb1171db967",
+   "sha256_shipped": "42d6c04088b3d09a48d8b7bf857f070b96d75e5020187f16b1683b0b1095aefe"
+  },
+  {
+   "code_digest": "5e062d51d8bffc482e053062394bffe9f4bc02e02011b8d20ed538e66ed7667e",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/run_raters.py",
+   "sha256_of_record": "cc382e73fcc1806047cf94d3e5c3734390d41ac81b6784ea34f2b02b1dbc6a43",
+   "sha256_shipped": "68502b8543f24a89a5d336260e2714c7513f656d689cad35e5de406ea09e74e4"
+  },
+  {
+   "code_digest": "f30ed35f0bc41c323810aa9463cca71635f555876d038e15773e66333c0058d5",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/serve.py",
+   "sha256_of_record": "ca9efe8cb375fd51d652ef11440de351cd987e195cdb6c23e5dc5a63c9b76748",
+   "sha256_shipped": "e62796dd5efa9a0371b365cc52cfe4012587411dbb9149cc93099de019ddc01c"
+  },
+  {
+   "code_digest": "dc004d4a2c9a3b3a19fe69ead2cd0a1eff7a55160be2d6a9388753e83dd5f82e",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/simulate_design.py",
+   "sha256_of_record": "6ad42d5f474b28f40961ce8f9c0f8a1c08aa11df32419d0f8a8de3831c73814b",
+   "sha256_shipped": "50fa486a078d51e55729b159ee61cca591785fbeaf4738ed0e6bdbf500ea214f"
+  },
+  {
+   "edits": "free-text notes column emptied",
+   "path": "runs/second_round/returned/P1.csv",
+   "sha256_of_record": "b00fce4f5b824dbc6b332fc43c5f3f2ca76860a70feeaf21cf65881885161edb",
+   "sha256_shipped": "b00fce4f5b824dbc6b332fc43c5f3f2ca76860a70feeaf21cf65881885161edb"
+  },
+  {
+   "edits": "free-text notes column emptied",
+   "path": "runs/second_round/returned/P2.csv",
+   "sha256_of_record": "495399432e924be864436446162c8f7a0ffa593ff34872f1dc94a30d733f4c23",
+   "sha256_shipped": "495399432e924be864436446162c8f7a0ffa593ff34872f1dc94a30d733f4c23"
+  },
+  {
+   "edits": "free-text notes column emptied",
+   "path": "runs/second_round/returned/T.csv",
+   "sha256_of_record": "2476944fc04e671a15b0842b58c3344202eb494c9b02482e03ef01be6da62055",
+   "sha256_shipped": "fcbb3288126d981ecb096a813e7a86f2f0d9ab126473ab9cde41c6933fc992a6"
+  },
+  {
+   "edits": "sheet digests of the shipped returned sheets",
+   "path": "papers/llm-lure-raters/results/second_round_tiers.json",
+   "sha256_of_record": "a6ca6ed98308278366e08a21fa10bd505e326fc68c0b4ae81f7c9f29173e3bfc",
+   "sha256_shipped": "55a88a9893cb907c4f7e01f38c60192f1b687c46a94ac06cbaae2851e58aab26"
+  }
+ ],
+ "note": "Files whose shipped text differs from the code and records of the study: every Python file without comments and docstrings (the first line of a module docstring kept) except the frozen files of the registration, sentences in result notes and the record of deviations, the name of one input of the earlier release, the free-text notes column of the returned sheets and the sheet digests in the tier record. For code, code_digest is llr.codehash.code_digest, equal for the shipped file and the file of record.",
+ "python": "3.11"
+}

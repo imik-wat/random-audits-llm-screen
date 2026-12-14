@@ -1,0 +1,34 @@
+{
+ "base_seed": 20270101,
+ "first_started_utc": "2026-12-04T23:45:04Z",
+ "instrument_digest": "8f75ce36ced2c7acd2613199feb948a1d98aae5acf0469166396454284ab860b",
+ "instrument_version": "draft-1",
+ "items": 372,
+ "model": "nemotron-3.5-lightning:30b",
+ "model_details": {
+  "digest": "29a422b3cf50ca834b9c81222c565529c96305c5cbe2422aba1d73af088a6f34",
+  "model": "nemotron-3.5-lightning:30b",
+  "parameter_size": "",
+  "quantization": "",
+  "size": 19072744624
+ },
+ "model_digest": "29a422b3cf50ca834b9c81222c565529c96305c5cbe2422aba1d73af088a6f34",
+ "pass": "development",
+ "protocol_sha256": "a6c79ea86c27ed2e2ffe14b3d70787d920d79cc3ad8fd13db6462fedc8e3d623",
+ "repeats": 2,
+ "server_settings": {
+  "binary_sha256": "3501c7c3d9885269fb5b3d141a0a3789e868f6ad15150d4a07b195965be33a5d",
+  "environment": {
+   "OLLAMA_CONTEXT_LENGTH": "32768",
+   "OLLAMA_HOST": "127.0.0.1:11436",
+   "OLLAMA_KEEP_ALIVE": "30m",
+   "OLLAMA_MAX_LOADED_MODELS": "1",
+   "OLLAMA_MODELS": "/Volumes/Crucial X9/ollama_models",
+   "OLLAMA_NUM_PARALLEL": "1"
+  },
+  "runtime_version": "0.40.5"
+ },
+ "server_settings_sha256": "6bd8702681d828474a4915c41d81a9d2e89db436aa786d4b93b2ce0529f3d41d",
+ "server_version": "0.40.5",
+ "timeout": 600.0
+}

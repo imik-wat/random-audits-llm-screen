@@ -1,0 +1,11 @@
+{
+ "code_sha256": {
+  "papers/llm-lure-raters/scripts/model_dates.py": "f1c4332a234a727396702a0125218e02fcda15237eabb0be50df607f7c777194"
+ },
+ "inputs_sha256": {
+  "config/model_publication.json": "4bc83d93c4dc8371db2d1522d69fb94e99832ee495bc34cdfd602495687e8825",
+  "config/models.json": "b9467090bf70025c72d8f149c6e3b0465ae9db14958fe83febc979be5bd20167",
+  "results/development_report.json": "ce07e1214292f2ade394fd7fc873d63ca3eb0e46b737b512c2fe03b1a153bc35"
+ },
+ "producer": "papers/llm-lure-raters/scripts/model_dates.py"
+}

@@ -1,0 +1,1048 @@
+{
+ "agreement_description": {
+  "P1-P2": {
+   "call_to_action": {
+    "kappa": 0.3261261261261274,
+    "rows": 187
+   },
+   "derived_label": {
+    "kappa": null,
+    "rows": 185
+   },
+   "destination": {
+    "kappa": 0.9499129503147181,
+    "rows": 187
+   },
+   "purpose": {
+    "kappa": 0.4574064429729932,
+    "rows": 187
+   }
+  },
+  "P1-T": {
+   "call_to_action": {
+    "kappa": 0.13233810772644683,
+    "rows": 187
+   },
+   "derived_label": {
+    "kappa": 0.35204855842185084,
+    "rows": 183
+   },
+   "destination": {
+    "kappa": 0.9747348510437073,
+    "rows": 187
+   },
+   "purpose": {
+    "kappa": 0.43337235727566964,
+    "rows": 187
+   }
+  },
+  "P2-T": {
+   "call_to_action": {
+    "kappa": 0.11340792717618083,
+    "rows": 187
+   },
+   "derived_label": {
+    "kappa": 0.0,
+    "rows": 181
+   },
+   "destination": {
+    "kappa": 0.9503353031007238,
+    "rows": 187
+   },
+   "purpose": {
+    "kappa": 0.525781910397295,
+    "rows": 187
+   }
+  }
+ },
+ "groups": {
+  "g_random": 100,
+  "g_weak": 73,
+  "h": 14,
+  "h_on_the_sheet": 14,
+  "published_random_rows_of_the_unflagged_band": 234,
+  "unflagged_band": 4600,
+  "weak_band": 142
+ },
+ "readings": {
+  "pair": {
+   "B1": {
+    "h": {
+     "lures": 0,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 2
+    },
+    "random_rows_of_the_unflagged_band": {
+     "lures": 0,
+     "not_lures": 331,
+     "rows": 334,
+     "unresolved": 3
+    },
+    "reading": "the panel found no lure that the rule missed"
+   },
+   "B3": {
+    "confidence": 0.95,
+    "h": {
+     "lures": 0,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 2
+    },
+    "h_part": 2,
+    "outside_h": {
+     "bound": 48,
+     "bound_over_sampled_strata": 48,
+     "branch": "exact (no lure seen)",
+     "contracts": 4586,
+     "contracts_in_strata_without_random_rows": 0,
+     "lures_seen": 0,
+     "random_rows_used": 331,
+     "strata_without_random_rows": 0
+    },
+    "strata": [
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 187,
+      "lures": 0,
+      "random_rows_used": 14,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 342,
+      "lures": 0,
+      "random_rows_used": 20,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 481,
+      "lures": 0,
+      "random_rows_used": 28,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 116,
+      "lures": 0,
+      "random_rows_used": 19,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 25,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 401,
+      "lures": 0,
+      "random_rows_used": 33,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 142,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 6,
+      "lures": 0,
+      "random_rows_used": 6,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 147,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 15,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 180,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 387,
+      "lures": 0,
+      "random_rows_used": 23,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 590,
+      "lures": 0,
+      "random_rows_used": 35,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 143,
+      "lures": 0,
+      "random_rows_used": 9,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 7,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 368,
+      "lures": 0,
+      "random_rows_used": 22,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 573,
+      "lures": 0,
+      "random_rows_used": 34,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     }
+    ],
+    "unresolved_random_rows_counted_as": "not sampled",
+    "upper_bound": 50
+   },
+   "B3_unresolved_random_rows_as_lures": {
+    "confidence": 0.95,
+    "h": {
+     "lures": 0,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 2
+    },
+    "h_part": 2,
+    "outside_h": {
+     "bound": 158,
+     "bound_over_sampled_strata": 158,
+     "branch": "conservative (lures seen)",
+     "contracts": 4586,
+     "contracts_in_strata_without_random_rows": 0,
+     "lures_seen": 3,
+     "random_rows_used": 334,
+     "strata_without_random_rows": 0
+    },
+    "strata": [
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 187,
+      "lures": 0,
+      "random_rows_used": 14,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 342,
+      "lures": 0,
+      "random_rows_used": 20,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 481,
+      "lures": 0,
+      "random_rows_used": 28,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 116,
+      "lures": 0,
+      "random_rows_used": 19,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 25,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 401,
+      "lures": 0,
+      "random_rows_used": 33,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 142,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 6,
+      "lures": 0,
+      "random_rows_used": 6,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 147,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 15,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 180,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 387,
+      "lures": 1,
+      "random_rows_used": 24,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 590,
+      "lures": 0,
+      "random_rows_used": 35,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 143,
+      "lures": 1,
+      "random_rows_used": 10,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 7,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 368,
+      "lures": 1,
+      "random_rows_used": 23,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 573,
+      "lures": 0,
+      "random_rows_used": 34,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     }
+    ],
+    "unresolved_random_rows_counted_as": "lures",
+    "upper_bound": 160
+   },
+   "B4": {
+    "lures": 2,
+    "lures_at_most": 15,
+    "not_lures": 127,
+    "rows": 142,
+    "unresolved": 13
+   }
+  },
+  "tiebreaker": {
+   "B1": {
+    "h": {
+     "lures": 2,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 0
+    },
+    "random_rows_of_the_unflagged_band": {
+     "lures": 0,
+     "not_lures": 331,
+     "rows": 334,
+     "unresolved": 3
+    },
+    "reading": "the panel found lures that the rule missed"
+   },
+   "B2": {
+    "fisher_one_sided_p": 0.014128240956373234,
+    "g_random": {
+     "exact_interval_95": [
+      0.0,
+      0.03621669264517641
+     ],
+     "lures": 0,
+     "rated_rows": 100,
+     "unresolved_rows_left_out": 0,
+     "yield": 0.0
+    },
+    "h": {
+     "exact_interval_95": [
+      0.01779451548319181,
+      0.4281291609096992
+     ],
+     "lures": 2,
+     "rated_rows": 14,
+     "unresolved_rows_left_out": 0,
+     "yield": 0.14285714285714285
+    },
+    "higher_yield_in_h": true,
+    "level": 0.05,
+    "secondary": true
+   },
+   "B3": {
+    "confidence": 0.95,
+    "h": {
+     "lures": 2,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 0
+    },
+    "h_part": 2,
+    "outside_h": {
+     "bound": 48,
+     "bound_over_sampled_strata": 48,
+     "branch": "exact (no lure seen)",
+     "contracts": 4586,
+     "contracts_in_strata_without_random_rows": 0,
+     "lures_seen": 0,
+     "random_rows_used": 331,
+     "strata_without_random_rows": 0
+    },
+    "strata": [
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 187,
+      "lures": 0,
+      "random_rows_used": 14,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 342,
+      "lures": 0,
+      "random_rows_used": 20,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 481,
+      "lures": 0,
+      "random_rows_used": 28,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 116,
+      "lures": 0,
+      "random_rows_used": 19,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 25,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 401,
+      "lures": 0,
+      "random_rows_used": 33,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 142,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 6,
+      "lures": 0,
+      "random_rows_used": 6,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 147,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 15,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 180,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 387,
+      "lures": 0,
+      "random_rows_used": 23,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 590,
+      "lures": 0,
+      "random_rows_used": 35,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 143,
+      "lures": 0,
+      "random_rows_used": 9,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 7,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 368,
+      "lures": 0,
+      "random_rows_used": 22,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 573,
+      "lures": 0,
+      "random_rows_used": 34,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     }
+    ],
+    "unresolved_random_rows_counted_as": "not sampled",
+    "upper_bound": 50
+   },
+   "B3_unresolved_random_rows_as_lures": {
+    "confidence": 0.95,
+    "h": {
+     "lures": 2,
+     "not_lures": 12,
+     "rows": 14,
+     "unresolved": 0
+    },
+    "h_part": 2,
+    "outside_h": {
+     "bound": 158,
+     "bound_over_sampled_strata": 158,
+     "branch": "conservative (lures seen)",
+     "contracts": 4586,
+     "contracts_in_strata_without_random_rows": 0,
+     "lures_seen": 3,
+     "random_rows_used": 334,
+     "strata_without_random_rows": 0
+    },
+    "strata": [
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 187,
+      "lures": 0,
+      "random_rows_used": 14,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 342,
+      "lures": 0,
+      "random_rows_used": 20,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 481,
+      "lures": 0,
+      "random_rows_used": 28,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 116,
+      "lures": 0,
+      "random_rows_used": 19,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 25,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 401,
+      "lures": 0,
+      "random_rows_used": 33,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 142,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 6,
+      "lures": 0,
+      "random_rows_used": 6,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 147,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 253,
+      "lures": 0,
+      "random_rows_used": 15,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 180,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 387,
+      "lures": 1,
+      "random_rows_used": 24,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 590,
+      "lures": 0,
+      "random_rows_used": 35,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 143,
+      "lures": 1,
+      "random_rows_used": 10,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 7,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 368,
+      "lures": 1,
+      "random_rows_used": 23,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 573,
+      "lures": 0,
+      "random_rows_used": 34,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     }
+    ],
+    "unresolved_random_rows_counted_as": "lures",
+    "upper_bound": 160
+   },
+   "B3_without_h_description": {
+    "confidence": 0.95,
+    "h": {
+     "lures": 0,
+     "not_lures": 0,
+     "rows": 0,
+     "unresolved": 0
+    },
+    "h_part": 0,
+    "outside_h": {
+     "bound": 49,
+     "bound_over_sampled_strata": 49,
+     "branch": "exact (no lure seen)",
+     "contracts": 4600,
+     "contracts_in_strata_without_random_rows": 0,
+     "lures_seen": 0,
+     "random_rows_used": 331,
+     "strata_without_random_rows": 0
+    },
+    "strata": [
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 187,
+      "lures": 0,
+      "random_rows_used": 14,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 343,
+      "lures": 0,
+      "random_rows_used": 20,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "arbitrum-one",
+      "contracts_outside_h": 483,
+      "lures": 0,
+      "random_rows_used": 28,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 119,
+      "lures": 0,
+      "random_rows_used": 19,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 256,
+      "lures": 0,
+      "random_rows_used": 25,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "base",
+      "contracts_outside_h": 401,
+      "lures": 0,
+      "random_rows_used": 33,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 142,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 6,
+      "lures": 0,
+      "random_rows_used": 6,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 147,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "optimism",
+      "contracts_outside_h": 257,
+      "lures": 0,
+      "random_rows_used": 15,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 180,
+      "lures": 0,
+      "random_rows_used": 11,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 5,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 388,
+      "lures": 0,
+      "random_rows_used": 23,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "polygon-zkevm",
+      "contracts_outside_h": 590,
+      "lures": 0,
+      "random_rows_used": 35,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 143,
+      "lures": 0,
+      "random_rows_used": 9,
+      "stratum": "none|0-200",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 7,
+      "lures": 0,
+      "random_rows_used": 5,
+      "stratum": "none|1200+",
+      "unresolved_random_rows": 0
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 368,
+      "lures": 0,
+      "random_rows_used": 22,
+      "stratum": "none|200-600",
+      "unresolved_random_rows": 1
+     },
+     {
+      "chain": "zksync-era",
+      "contracts_outside_h": 573,
+      "lures": 0,
+      "random_rows_used": 34,
+      "stratum": "none|600-1200",
+      "unresolved_random_rows": 0
+     }
+    ],
+    "unresolved_random_rows_counted_as": "not sampled",
+    "upper_bound": 49
+   },
+   "B4": {
+    "lures": 12,
+    "lures_at_most": 14,
+    "not_lures": 128,
+    "rows": 142,
+    "unresolved": 2
+   },
+   "B5": {
+    "b3_bound_at_this_level": 62,
+    "b3_bound_at_this_level_worst_case": 177,
+    "confidence_of_each_bound": 0.975,
+    "flagged_contracts": 872,
+    "flagged_rows": 105,
+    "flagged_rows_unresolved": 1,
+    "joint_confidence": 0.95,
+    "missed_lures_seen": 14,
+    "missed_lures_upper_bound": 76,
+    "missed_lures_upper_bound_worst_case": 191,
+    "nonlures_among_flagged_upper_bound": 61,
+    "nonlures_among_flagged_upper_bound_worst_case": 89,
+    "nonlures_seen_among_flagged_rows": 0,
+    "recall_lower_end": 0.9143179255918827,
+    "recall_lower_end_worst_case": 0.8039014373716632,
+    "recall_upper_end": 0.9841986455981941
+   }
+  }
+ },
+ "round": {
+  "rows": 187,
+  "rows_decided_by_the_tiebreaker": 2,
+  "rows_unresolved_in_the_tiebreaker_reading": 0,
+  "rows_where_the_pair_do_not_agree": 2
+ },
+ "trial": false
+}

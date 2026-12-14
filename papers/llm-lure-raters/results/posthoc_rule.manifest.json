@@ -1,0 +1,25 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "19b6ed5a10f55447102664ce9f1c91eae6a1c31c",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/agreement.py": "8986603f53866e3b4a929dca9ecbd661e073e10a92f98e85200bd8a462fe7221",
+  "papers/llm-lure-raters/llr/frame.py": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+  "papers/llm-lure-raters/llr/posthoc_rule.py": "780080988208a30075e6b36e382feee0acbdc4c3e395ce012c7c7178e5dbdc8e",
+  "papers/llm-lure-raters/llr/release.py": "95821e21f0dabd71e5138d7c8f719bba537dc1769b39f6c65fc6f520b12ea9c5",
+  "papers/llm-lure-raters/llr/sample_analysis.py": "878f92ee31b872ca7b847bff6530f69a990b06f2c04447f103e5bc683afa9345",
+  "papers/llm-lure-raters/scripts/analyse_sample.py": "20b572748cb333605438b9801e5aae25df810ce362b79026eeb5e965a177a117",
+  "papers/llm-lure-raters/scripts/build_frame.py": "4c09a5b95321d5dcacc760dd8514df1b2330ee578591fd1b730fb56a7965c255",
+  "papers/llm-lure-raters/scripts/posthoc_rule.py": "56e930c239707a9d31c4a59d0d417f2e78b4053b2ad4b2dd6d87fac9dd3f8246"
+ },
+ "inputs_sha256": {
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "release:answer_key": "fa9883ab582989575c24a25b370a4735250306b98c5c530a1a4939241843b69d",
+  "release:detector": "1ca8089859254f23b865717a929d69a94fa9acf6a7101d6543fbf3a628cc3b16",
+  "release:ratings_R1": "65ac805bff5b6620c03064cfaf684521fc360cafeed61fd92753981f41190e62",
+  "release:ratings_R2": "f9f39cea211c0a7ae7e77103ac71bec1f5d42edda34fcbaa4210f1af9debb131",
+  "release:ratings_R3": "4843b89a615f74fc9ab20ab652e2f93205ae28aa00acef721bf163b14d0f79d0",
+  "release:tier": "d5990448a1af7c70863b28f6ac823c8c2c4dc0a53ec3282c40e4857a3619ae32"
+ },
+ "producer": "papers/llm-lure-raters/scripts/posthoc_rule.py",
+ "trial": false
+}

@@ -1,0 +1,27 @@
+{
+ "matches_published_design": true,
+ "rank_file_source_by_chain": {
+  "arbitrum-one": "repository",
+  "base": "repository",
+  "optimism": "repository",
+  "polygon-zkevm": "release",
+  "zksync-era": "repository"
+ },
+ "strata": 48,
+ "summary": {
+  "by_band": {
+   "none": 4600,
+   "strong": 872,
+   "weak": 142
+  },
+  "by_chain": {
+   "arbitrum-one": 1200,
+   "base": 827,
+   "optimism": 1200,
+   "polygon-zkevm": 1192,
+   "zksync-era": 1195
+  },
+  "contracts": 5614,
+  "sampled": 408
+ }
+}

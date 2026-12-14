@@ -1,0 +1,3347 @@
+{
+ "cases": [
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 401,
+     "closest_to_alpha": 3.120601606704243e-07,
+     "from_search": true,
+     "largest_front": 1302,
+     "peak_rss_bytes": 177569792,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.4539655410000023,
+     "states": 3710
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 10857119744,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 5968297984,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 401,
+     "closest_to_alpha": 1.1308845651591959e-08,
+     "from_search": false,
+     "largest_front": 5394,
+     "peak_rss_bytes": 320651264,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 9.645792959000005,
+     "states": 14207
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 1,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 512,
+     "closest_to_alpha": 8.308361632014538e-08,
+     "from_search": true,
+     "largest_front": 4816,
+     "peak_rss_bytes": 872906752,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 16.74969733399996,
+     "states": 15312
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 2,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 3,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 5,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 10,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "least sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 20,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 330,
+     "closest_to_alpha": 8.499331017042255e-07,
+     "from_search": true,
+     "largest_front": 275,
+     "peak_rss_bytes": 52330496,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 13.227073042000029,
+     "states": 998
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 5034278912,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 330,
+     "closest_to_alpha": 7.230834246918505e-07,
+     "from_search": false,
+     "largest_front": 2496,
+     "peak_rss_bytes": 84410368,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 31.22448904199996,
+     "states": 5099
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 1,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 377,
+     "closest_to_alpha": 6.457676639468057e-07,
+     "from_search": true,
+     "largest_front": 764,
+     "peak_rss_bytes": 137035776,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.23095266599989372,
+     "states": 2126
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 377,
+     "closest_to_alpha": 1.3887162526177166e-07,
+     "from_search": false,
+     "largest_front": 4863,
+     "peak_rss_bytes": 205635584,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 5.1015792079999756,
+     "states": 10772
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 2,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 416,
+     "closest_to_alpha": 1.287088885193466e-07,
+     "from_search": true,
+     "largest_front": 1349,
+     "peak_rss_bytes": 227409920,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.5805868330000976,
+     "states": 3582
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 416,
+     "closest_to_alpha": 1.1956546430019754e-07,
+     "from_search": false,
+     "largest_front": 7250,
+     "peak_rss_bytes": 534446080,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 22.160208958000112,
+     "states": 18303
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 3,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 476,
+     "closest_to_alpha": 6.216644184847686e-08,
+     "from_search": true,
+     "largest_front": 2841,
+     "peak_rss_bytes": 635961344,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 4.050025708000021,
+     "states": 8008
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 5,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4491083776,
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 10,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 3282341928380773038337693006559969280
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "frame",
+   "placement": "most sampled",
+   "sampled": 234,
+   "shape": "unflagged band, published rows",
+   "splits": 3282341928380773038337693006559969280,
+   "strata": 19,
+   "t": 20,
+   "units": 4600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 51,
+     "closest_to_alpha": 0.0058153126826417725,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 35995648,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0005225410000093689,
+     "states": 0
+    },
+    "enumeration": {
+     "bound": 51,
+     "peak_rss_bytes": 35749888,
+     "run": true,
+     "seconds": 0.00011283300000286545,
+     "splits": 58
+    },
+    "level rule only": {
+     "bound": 51,
+     "closest_to_alpha": 0.0058153126826417725,
+     "from_search": false,
+     "largest_front": 51,
+     "peak_rss_bytes": 35799040,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.00046254099993348063,
+     "states": 51
+    },
+    "without dominance": {
+     "bound": 51,
+     "closest_to_alpha": 0.0058153126826417725,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 36061184,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0005268749998776912,
+     "states": 0
+    },
+    "without suffix bound": {
+     "bound": 51,
+     "closest_to_alpha": 0.0058153126826417725,
+     "from_search": false,
+     "largest_front": 51,
+     "peak_rss_bytes": 35782656,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0013221670001257735,
+     "states": 51
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 3,
+   "shape": "L=1",
+   "splits": 58,
+   "strata": 1,
+   "t": 1,
+   "units": 60
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 58,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 36110336,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0005196249999244174,
+     "states": 0
+    },
+    "enumeration": {
+     "bound": 58,
+     "peak_rss_bytes": 36093952,
+     "run": true,
+     "seconds": 0.00012470800015762507,
+     "splits": 58
+    },
+    "level rule only": {
+     "bound": 58,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": false,
+     "largest_front": 57,
+     "peak_rss_bytes": 36077568,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0004464590001589386,
+     "states": 57
+    },
+    "without dominance": {
+     "bound": 58,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 35946496,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0004910420000214799,
+     "states": 0
+    },
+    "without suffix bound": {
+     "bound": 58,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": false,
+     "largest_front": 57,
+     "peak_rss_bytes": 35979264,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0014094589998876472,
+     "states": 57
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 3,
+   "shape": "L=1",
+   "splits": 58,
+   "strata": 1,
+   "t": 2,
+   "units": 60
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 60,
+     "closest_to_alpha": null,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 36208640,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.00030137499993543315,
+     "states": 0
+    },
+    "enumeration": {
+     "bound": 60,
+     "peak_rss_bytes": 35962880,
+     "run": true,
+     "seconds": 0.0001448329999220732,
+     "splits": 58
+    },
+    "level rule only": {
+     "bound": 60,
+     "closest_to_alpha": 0.9499999999999998,
+     "from_search": false,
+     "largest_front": 58,
+     "peak_rss_bytes": 35782656,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0005057079999915004,
+     "states": 58
+    },
+    "without dominance": {
+     "bound": 60,
+     "closest_to_alpha": null,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 35880960,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.000313750000032087,
+     "states": 0
+    },
+    "without suffix bound": {
+     "bound": 60,
+     "closest_to_alpha": null,
+     "from_search": true,
+     "largest_front": 0,
+     "peak_rss_bytes": 36175872,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.00030833400001029077,
+     "states": 0
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 3,
+   "shape": "L=1",
+   "splits": 58,
+   "strata": 1,
+   "t": 3,
+   "units": 60
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 69,
+     "closest_to_alpha": 0.00010540317217198891,
+     "from_search": true,
+     "largest_front": 33,
+     "peak_rss_bytes": 36978688,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.003051499999855878,
+     "states": 33
+    },
+    "enumeration": {
+     "bound": 69,
+     "peak_rss_bytes": 36093952,
+     "run": true,
+     "seconds": 0.00019020900003852148,
+     "splits": 3364
+    },
+    "level rule only": {
+     "bound": 69,
+     "closest_to_alpha": 0.00010540317217198891,
+     "from_search": false,
+     "largest_front": 1925,
+     "peak_rss_bytes": 36356096,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0008165410001765849,
+     "states": 1976
+    },
+    "without dominance": {
+     "bound": 69,
+     "closest_to_alpha": 0.00010540317217198891,
+     "from_search": true,
+     "largest_front": 33,
+     "peak_rss_bytes": 36962304,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0024641669999709848,
+     "states": 33
+    },
+    "without suffix bound": {
+     "bound": 69,
+     "closest_to_alpha": 0.00010540317217198891,
+     "from_search": false,
+     "largest_front": 201,
+     "peak_rss_bytes": 36896768,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.003666667000061352,
+     "states": 252
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 6,
+   "shape": "L=2",
+   "splits": 3364,
+   "strata": 2,
+   "t": 1,
+   "units": 120
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 86,
+     "closest_to_alpha": 6.669465394104623e-05,
+     "from_search": true,
+     "largest_front": 27,
+     "peak_rss_bytes": 37027840,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0029482919999281876,
+     "states": 27
+    },
+    "enumeration": {
+     "bound": 86,
+     "peak_rss_bytes": 36110336,
+     "run": true,
+     "seconds": 0.0002502919999187725,
+     "splits": 3364
+    },
+    "level rule only": {
+     "bound": 86,
+     "closest_to_alpha": 6.669465394104623e-05,
+     "from_search": false,
+     "largest_front": 2789,
+     "peak_rss_bytes": 35962880,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0009025000001656736,
+     "states": 2847
+    },
+    "without dominance": {
+     "bound": 86,
+     "closest_to_alpha": 6.669465394104623e-05,
+     "from_search": true,
+     "largest_front": 27,
+     "peak_rss_bytes": 36700160,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.002382291999992958,
+     "states": 27
+    },
+    "without suffix bound": {
+     "bound": 86,
+     "closest_to_alpha": 6.669465394104623e-05,
+     "from_search": false,
+     "largest_front": 591,
+     "peak_rss_bytes": 37421056,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0074576670001533785,
+     "states": 649
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 6,
+   "shape": "L=2",
+   "splits": 3364,
+   "strata": 2,
+   "t": 2,
+   "units": 120
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 101,
+     "closest_to_alpha": 0.00011271994291410514,
+     "from_search": true,
+     "largest_front": 16,
+     "peak_rss_bytes": 37044224,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.002776290999918274,
+     "states": 16
+    },
+    "enumeration": {
+     "bound": 101,
+     "peak_rss_bytes": 35782656,
+     "run": true,
+     "seconds": 0.0003210830000170972,
+     "splits": 3364
+    },
+    "level rule only": {
+     "bound": 101,
+     "closest_to_alpha": 0.00011271994291410514,
+     "from_search": false,
+     "largest_front": 3207,
+     "peak_rss_bytes": 36257792,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0009422080001968425,
+     "states": 3265
+    },
+    "without dominance": {
+     "bound": 101,
+     "closest_to_alpha": 0.00011271994291410514,
+     "from_search": true,
+     "largest_front": 16,
+     "peak_rss_bytes": 37044224,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.0025227080000149726,
+     "states": 16
+    },
+    "without suffix bound": {
+     "bound": 101,
+     "closest_to_alpha": 0.00011271994291410514,
+     "from_search": false,
+     "largest_front": 1438,
+     "peak_rss_bytes": 37535744,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.022501874999989013,
+     "states": 1496
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 6,
+   "shape": "L=2",
+   "splits": 3364,
+   "strata": 2,
+   "t": 3,
+   "units": 120
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 118,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": true,
+     "largest_front": 1,
+     "peak_rss_bytes": 36700160,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.002397416999883717,
+     "states": 1
+    },
+    "enumeration": {
+     "bound": 118,
+     "peak_rss_bytes": 36110336,
+     "run": true,
+     "seconds": 0.00039270800016311114,
+     "splits": 3364
+    },
+    "level rule only": {
+     "bound": 118,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": false,
+     "largest_front": 3363,
+     "peak_rss_bytes": 36274176,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0010702920001222083,
+     "states": 3421
+    },
+    "without dominance": {
+     "bound": 118,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": true,
+     "largest_front": 1,
+     "peak_rss_bytes": 36421632,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.0023411250001572625,
+     "states": 1
+    },
+    "without suffix bound": {
+     "bound": 118,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": false,
+     "largest_front": 2383,
+     "peak_rss_bytes": 38879232,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 0.050217957999848295,
+     "states": 2441
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 6,
+   "shape": "L=2",
+   "splits": 3364,
+   "strata": 2,
+   "t": 5,
+   "units": 120
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 76,
+     "closest_to_alpha": 1.7038030966899653e-05,
+     "from_search": true,
+     "largest_front": 83,
+     "peak_rss_bytes": 37732352,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.006126042000005327,
+     "states": 125
+    },
+    "enumeration": {
+     "bound": 76,
+     "peak_rss_bytes": 43974656,
+     "run": true,
+     "seconds": 0.0011428749999140564,
+     "splits": 195112
+    },
+    "level rule only": {
+     "bound": 76,
+     "closest_to_alpha": 1.3812881273431166e-06,
+     "from_search": false,
+     "largest_front": 54872,
+     "peak_rss_bytes": 44990464,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.006907958000056169,
+     "states": 56848
+    },
+    "without dominance": {
+     "bound": 76,
+     "closest_to_alpha": 4.1756754458333045e-06,
+     "from_search": true,
+     "largest_front": 1222,
+     "peak_rss_bytes": 44548096,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.007091499999887674,
+     "states": 1264
+    },
+    "without suffix bound": {
+     "bound": 76,
+     "closest_to_alpha": 1.3812881273500555e-06,
+     "from_search": false,
+     "largest_front": 415,
+     "peak_rss_bytes": 38993920,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.014503749999903448,
+     "states": 667
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 9,
+   "shape": "L=3",
+   "splits": 195112,
+   "strata": 3,
+   "t": 1,
+   "units": 180
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 98,
+     "closest_to_alpha": 1.895081837537116e-05,
+     "from_search": true,
+     "largest_front": 139,
+     "peak_rss_bytes": 38338560,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.007135457999993378,
+     "states": 191
+    },
+    "enumeration": {
+     "bound": 98,
+     "peak_rss_bytes": 47824896,
+     "run": true,
+     "seconds": 0.0030890000000454165,
+     "splits": 195112
+    },
+    "level rule only": {
+     "bound": 98,
+     "closest_to_alpha": 4.770623915698047e-07,
+     "from_search": false,
+     "largest_front": 104059,
+     "peak_rss_bytes": 54689792,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.013904582999884951,
+     "states": 106906
+    },
+    "without dominance": {
+     "bound": 98,
+     "closest_to_alpha": 4.770623915698047e-07,
+     "from_search": true,
+     "largest_front": 1423,
+     "peak_rss_bytes": 49954816,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.009731583999837312,
+     "states": 1475
+    },
+    "without suffix bound": {
+     "bound": 98,
+     "closest_to_alpha": 1.895081837537116e-05,
+     "from_search": false,
+     "largest_front": 2500,
+     "peak_rss_bytes": 46923776,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.12985375000016575,
+     "states": 3149
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 9,
+   "shape": "L=3",
+   "splits": 195112,
+   "strata": 3,
+   "t": 2,
+   "units": 180
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 117,
+     "closest_to_alpha": 6.7513679091121825e-06,
+     "from_search": true,
+     "largest_front": 420,
+     "peak_rss_bytes": 43040768,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.010843125000064902,
+     "states": 477
+    },
+    "enumeration": {
+     "bound": 117,
+     "peak_rss_bytes": 54198272,
+     "run": true,
+     "seconds": 0.005350291000013385,
+     "splits": 195112
+    },
+    "level rule only": {
+     "bound": 117,
+     "closest_to_alpha": 6.7513679091121825e-06,
+     "from_search": false,
+     "largest_front": 149259,
+     "peak_rss_bytes": 65470464,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.02120199999990291,
+     "states": 152543
+    },
+    "without dominance": {
+     "bound": 117,
+     "closest_to_alpha": 6.7513679091121825e-06,
+     "from_search": true,
+     "largest_front": 1311,
+     "peak_rss_bytes": 53575680,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.011067916000001787,
+     "states": 1368
+    },
+    "without suffix bound": {
+     "bound": 117,
+     "closest_to_alpha": 6.7513679091121825e-06,
+     "from_search": false,
+     "largest_front": 9041,
+     "peak_rss_bytes": 188186624,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.201575000000048,
+     "states": 10528
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 9,
+   "shape": "L=3",
+   "splits": 195112,
+   "strata": 3,
+   "t": 3,
+   "units": 180
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 148,
+     "closest_to_alpha": 3.186907535298461e-05,
+     "from_search": true,
+     "largest_front": 263,
+     "peak_rss_bytes": 41680896,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.008772791999945184,
+     "states": 291
+    },
+    "enumeration": {
+     "bound": 148,
+     "peak_rss_bytes": 62799872,
+     "run": true,
+     "seconds": 0.011800750000020344,
+     "splits": 195112
+    },
+    "level rule only": {
+     "bound": 148,
+     "closest_to_alpha": 3.186907535297767e-05,
+     "from_search": false,
+     "largest_front": 190258,
+     "peak_rss_bytes": 76939264,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.03164079099997252,
+     "states": 193680
+    },
+    "without dominance": {
+     "bound": 148,
+     "closest_to_alpha": 3.186907535297767e-05,
+     "from_search": true,
+     "largest_front": 400,
+     "peak_rss_bytes": 43745280,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.007994541000016397,
+     "states": 428
+    },
+    "without suffix bound": {
+     "bound": 148,
+     "closest_to_alpha": 3.186907535298461e-05,
+     "from_search": false,
+     "largest_front": 52790,
+     "peak_rss_bytes": 3362029568,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 29.708968500000083,
+     "states": 55191
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "enumeration",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 9,
+   "shape": "L=3",
+   "splits": 195112,
+   "strata": 3,
+   "t": 5,
+   "units": 180
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 80,
+     "closest_to_alpha": 1.3812881273500555e-06,
+     "from_search": true,
+     "largest_front": 189,
+     "peak_rss_bytes": 39043072,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.01710404200002813,
+     "states": 274
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 11316496
+    },
+    "level rule only": {
+     "bound": 80,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 1237020,
+     "peak_rss_bytes": 308428800,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.2312685419999525,
+     "states": 1293868
+    },
+    "without dominance": {
+     "bound": 80,
+     "closest_to_alpha": 5.046920177123604e-07,
+     "from_search": true,
+     "largest_front": 30857,
+     "peak_rss_bytes": 260292608,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.082942833000061,
+     "states": 32165
+    },
+    "without suffix bound": {
+     "bound": 80,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 683,
+     "peak_rss_bytes": 43188224,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.05212891599990144,
+     "states": 1350
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 12,
+   "shape": "L=4",
+   "splits": 11316496,
+   "strata": 4,
+   "t": 1,
+   "units": 240
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 104,
+     "closest_to_alpha": 3.891231238339898e-06,
+     "from_search": true,
+     "largest_front": 578,
+     "peak_rss_bytes": 44957696,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.04478129199992509,
+     "states": 676
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 11316496
+    },
+    "level rule only": {
+     "bound": 104,
+     "closest_to_alpha": 4.770623915698047e-07,
+     "from_search": false,
+     "largest_front": 3082777,
+     "peak_rss_bytes": 790855680,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.721696583000039,
+     "states": 3189683
+    },
+    "without dominance": {
+     "bound": 104,
+     "closest_to_alpha": 4.770623915698047e-07,
+     "from_search": true,
+     "largest_front": 53477,
+     "peak_rss_bytes": 551403520,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.1937636669999847,
+     "states": 55580
+    },
+    "without suffix bound": {
+     "bound": 104,
+     "closest_to_alpha": 3.891231238339898e-06,
+     "from_search": false,
+     "largest_front": 6832,
+     "peak_rss_bytes": 105316352,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.5971122079999986,
+     "states": 9981
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 12,
+   "shape": "L=4",
+   "splits": 11316496,
+   "strata": 4,
+   "t": 2,
+   "units": 240
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 125,
+     "closest_to_alpha": 6.7513679091121825e-06,
+     "from_search": true,
+     "largest_front": 1385,
+     "peak_rss_bytes": 60211200,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.1333157910000864,
+     "states": 1590
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 11316496
+    },
+    "level rule only": {
+     "bound": 125,
+     "closest_to_alpha": 8.396988527975546e-07,
+     "from_search": false,
+     "largest_front": 5580890,
+     "peak_rss_bytes": 1369178112,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.6339774159998797,
+     "states": 5733433
+    },
+    "without dominance": {
+     "bound": 125,
+     "closest_to_alpha": 8.396988527975546e-07,
+     "from_search": true,
+     "largest_front": 68855,
+     "peak_rss_bytes": 928333824,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.35011245800001234,
+     "states": 71736
+    },
+    "without suffix bound": {
+     "bound": 125,
+     "closest_to_alpha": 1.6808831283174341e-06,
+     "from_search": false,
+     "largest_front": 41907,
+     "peak_rss_bytes": 1238302720,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 34.649680042,
+     "states": 52435
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "level rule only",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 12,
+   "shape": "L=4",
+   "splits": 11316496,
+   "strata": 4,
+   "t": 3,
+   "units": 240
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 163,
+     "closest_to_alpha": 2.8565061116203605e-06,
+     "from_search": true,
+     "largest_front": 1650,
+     "peak_rss_bytes": 78774272,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.3087390000000596,
+     "states": 2981
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 11316496
+    },
+    "level rule only": {
+     "bound": 163,
+     "closest_to_alpha": 7.521024058265713e-07,
+     "from_search": false,
+     "largest_front": 9728775,
+     "peak_rss_bytes": 2373124096,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 2.9230823749999217,
+     "states": 9923003
+    },
+    "without dominance": {
+     "bound": 163,
+     "closest_to_alpha": 7.521024058265713e-07,
+     "from_search": true,
+     "largest_front": 46529,
+     "peak_rss_bytes": 871399424,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.35936679199994614,
+     "states": 48895
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "level rule only",
+    "without dominance"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 12,
+   "shape": "L=4",
+   "splits": 11316496,
+   "strata": 4,
+   "t": 5,
+   "units": 240
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 232,
+     "closest_to_alpha": 0.00014868894194093596,
+     "from_search": true,
+     "largest_front": 23,
+     "peak_rss_bytes": 39190528,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.008096708000039143,
+     "states": 41
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 11316496
+    },
+    "level rule only": {
+     "bound": 232,
+     "closest_to_alpha": 0.00014868894194093596,
+     "from_search": false,
+     "largest_front": 11316368,
+     "peak_rss_bytes": 3607183360,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 5.375253042000168,
+     "states": 11514902
+    },
+    "without dominance": {
+     "bound": 232,
+     "closest_to_alpha": 0.00014868894194093596,
+     "from_search": true,
+     "largest_front": 56,
+     "peak_rss_bytes": 39763968,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.00864695799987203,
+     "states": 83
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "level rule only",
+    "without dominance"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 12,
+   "shape": "L=4",
+   "splits": 11316496,
+   "strata": 4,
+   "t": 10,
+   "units": 240
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 84,
+     "closest_to_alpha": 1.3812881273500555e-06,
+     "from_search": true,
+     "largest_front": 672,
+     "peak_rss_bytes": 47202304,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.09725729199999478,
+     "states": 1348
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 38068692544
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4484677632,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 7764000768,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 84,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 1166,
+     "peak_rss_bytes": 51937280,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.23633350000000064,
+     "states": 3456
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 18,
+   "shape": "L=6",
+   "splits": 38068692544,
+   "strata": 6,
+   "t": 1,
+   "units": 360
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 110,
+     "closest_to_alpha": 2.1700823424411486e-06,
+     "from_search": true,
+     "largest_front": 6819,
+     "peak_rss_bytes": 180912128,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 2.4994929590000083,
+     "states": 9979
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 38068692544
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 110,
+     "closest_to_alpha": 5.485405714933389e-07,
+     "from_search": false,
+     "largest_front": 22983,
+     "peak_rss_bytes": 381419520,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 41.698486957999876,
+     "states": 46840
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 18,
+   "shape": "L=6",
+   "splits": 38068692544,
+   "strata": 6,
+   "t": 2,
+   "units": 360
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 134,
+     "closest_to_alpha": 3.59485665207826e-07,
+     "from_search": true,
+     "largest_front": 40623,
+     "peak_rss_bytes": 1611284480,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 35.07726179100018,
+     "states": 51074
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 38068692544
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 18,
+   "shape": "L=6",
+   "splits": 38068692544,
+   "strata": 6,
+   "t": 3,
+   "units": 360
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 38068692544
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 18,
+   "shape": "L=6",
+   "splits": 38068692544,
+   "strata": 6,
+   "t": 5,
+   "units": 360
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 38068692544
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 18,
+   "shape": "L=6",
+   "splits": 38068692544,
+   "strata": 6,
+   "t": 10,
+   "units": 360
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 87,
+     "closest_to_alpha": 1.306510731657884e-06,
+     "from_search": true,
+     "largest_front": 1480,
+     "peak_rss_bytes": 77447168,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.6347740840001279,
+     "states": 6254
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4484792320,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 12694765568,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 87,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 1604,
+     "peak_rss_bytes": 113180672,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.1445087090000925,
+     "states": 9472
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "L=10",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 1,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 115,
+     "closest_to_alpha": 1.4871451160802795e-08,
+     "from_search": true,
+     "largest_front": 42966,
+     "peak_rss_bytes": 1579876352,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 280.15460004199986,
+     "states": 122905
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "L=10",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 2,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "L=10",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 3,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "L=10",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 5,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "L=10",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 10,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 90,
+     "closest_to_alpha": 1.306510731657884e-06,
+     "from_search": true,
+     "largest_front": 1620,
+     "peak_rss_bytes": 236011520,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 3.164959582999927,
+     "states": 22101
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 185592264682226060569122324245118976
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4484481024,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 11654725632,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 90,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 1630,
+     "peak_rss_bytes": 362397696,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 4.092864875000032,
+     "states": 25544
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "L=20",
+   "splits": 185592264682226060569122324245118976,
+   "strata": 20,
+   "t": 1,
+   "units": 1200
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 185592264682226060569122324245118976
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "L=20",
+   "splits": 185592264682226060569122324245118976,
+   "strata": 20,
+   "t": 2,
+   "units": 1200
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 185592264682226060569122324245118976
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "L=20",
+   "splits": 185592264682226060569122324245118976,
+   "strata": 20,
+   "t": 3,
+   "units": 1200
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 185592264682226060569122324245118976
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "L=20",
+   "splits": 185592264682226060569122324245118976,
+   "strata": 20,
+   "t": 5,
+   "units": 1200
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 185592264682226060569122324245118976
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "L=20",
+   "splits": 185592264682226060569122324245118976,
+   "strata": 20,
+   "t": 10,
+   "units": 1200
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 92,
+     "closest_to_alpha": 3.452090992644985e-07,
+     "from_search": true,
+     "largest_front": 1623,
+     "peak_rss_bytes": 674152448,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 8.512289749999582,
+     "states": 54308
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 34444488709877454747081479018851205589883534409595458615323760395288576
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4484595712,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 10551492608,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 92,
+     "closest_to_alpha": 3.452090992644985e-07,
+     "from_search": false,
+     "largest_front": 1650,
+     "peak_rss_bytes": 1094385664,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 9.536899124999763,
+     "states": 58295
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "L=40",
+   "splits": 34444488709877454747081479018851205589883534409595458615323760395288576,
+   "strata": 40,
+   "t": 1,
+   "units": 2400
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 34444488709877454747081479018851205589883534409595458615323760395288576
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "L=40",
+   "splits": 34444488709877454747081479018851205589883534409595458615323760395288576,
+   "strata": 40,
+   "t": 2,
+   "units": 2400
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 34444488709877454747081479018851205589883534409595458615323760395288576
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "L=40",
+   "splits": 34444488709877454747081479018851205589883534409595458615323760395288576,
+   "strata": 40,
+   "t": 3,
+   "units": 2400
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 34444488709877454747081479018851205589883534409595458615323760395288576
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "L=40",
+   "splits": 34444488709877454747081479018851205589883534409595458615323760395288576,
+   "strata": 40,
+   "t": 5,
+   "units": 2400
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 34444488709877454747081479018851205589883534409595458615323760395288576
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "strata",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "L=40",
+   "splits": 34444488709877454747081479018851205589883534409595458615323760395288576,
+   "strata": 40,
+   "t": 10,
+   "units": 2400
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 236,
+     "closest_to_alpha": 4.163336342344337e-17,
+     "from_search": true,
+     "largest_front": 29088,
+     "peak_rss_bytes": 924729344,
+     "rounding_could_matter": true,
+     "run": true,
+     "seconds": 177.48965045800014,
+     "states": 68408
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 604661760000000000
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 11300192256,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 10567254016,
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 10,
+   "shape": "n=1",
+   "splits": 604661760000000000,
+   "strata": 10,
+   "t": 1,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 604661760000000000
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 10,
+   "shape": "n=1",
+   "splits": 604661760000000000,
+   "strata": 10,
+   "t": 2,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 604661760000000000
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 10,
+   "shape": "n=1",
+   "splits": 604661760000000000,
+   "strata": 10,
+   "t": 3,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 604661760000000000
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 10,
+   "shape": "n=1",
+   "splits": 604661760000000000,
+   "strata": 10,
+   "t": 5,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 604661760000000000
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 10,
+   "shape": "n=1",
+   "splits": 604661760000000000,
+   "strata": 10,
+   "t": 10,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 87,
+     "closest_to_alpha": 1.306510731657884e-06,
+     "from_search": true,
+     "largest_front": 1480,
+     "peak_rss_bytes": 76840960,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.6326086250001026,
+     "states": 6254
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4484546560,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 11706515456,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 87,
+     "closest_to_alpha": 5.046920177054215e-07,
+     "from_search": false,
+     "largest_front": 1604,
+     "peak_rss_bytes": 113278976,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.1323301249994984,
+     "states": 9472
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "n=3",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 1,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 115,
+     "closest_to_alpha": 1.4871451160802795e-08,
+     "from_search": true,
+     "largest_front": 42966,
+     "peak_rss_bytes": 1277526016,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 295.3489024999999,
+     "states": 122905
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "n=3",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 2,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4421697536,
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "n=3",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 3,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "n=3",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 5,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 430804206899405824
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 30,
+   "shape": "n=3",
+   "splits": 430804206899405824,
+   "strata": 10,
+   "t": 10,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 44,
+     "closest_to_alpha": 1.2115495229253481e-05,
+     "from_search": true,
+     "largest_front": 191,
+     "peak_rss_bytes": 39600128,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.04650054200010345,
+     "states": 1206
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 253295162119140625
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 6256558080,
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 5512511488,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 44,
+     "closest_to_alpha": 1.2115495229253481e-05,
+     "from_search": false,
+     "largest_front": 204,
+     "peak_rss_bytes": 40353792,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.04405762500027777,
+     "states": 1493
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "n=6",
+   "splits": 253295162119140625,
+   "strata": 10,
+   "t": 1,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 59,
+     "closest_to_alpha": 1.3862592720959022e-06,
+     "from_search": true,
+     "largest_front": 3140,
+     "peak_rss_bytes": 121339904,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 2.613903417000074,
+     "states": 13463
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 253295162119140625
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 59,
+     "closest_to_alpha": 1.3862592720959022e-06,
+     "from_search": false,
+     "largest_front": 3299,
+     "peak_rss_bytes": 147308544,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 3.611655083000187,
+     "states": 16875
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "n=6",
+   "splits": 253295162119140625,
+   "strata": 10,
+   "t": 2,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 72,
+     "closest_to_alpha": 8.183145687179483e-07,
+     "from_search": true,
+     "largest_front": 29960,
+     "peak_rss_bytes": 1033666560,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 192.30956366600003,
+     "states": 107614
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 253295162119140625
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "n=6",
+   "splits": 253295162119140625,
+   "strata": 10,
+   "t": 3,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4800790528,
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 253295162119140625
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "n=6",
+   "splits": 253295162119140625,
+   "strata": 10,
+   "t": 5,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 253295162119140625
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 60,
+   "shape": "n=6",
+   "splits": 253295162119140625,
+   "strata": 10,
+   "t": 10,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 21,
+     "closest_to_alpha": 6.755368165088649e-05,
+     "from_search": true,
+     "largest_front": 36,
+     "peak_rss_bytes": 37453824,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.01816408299964678,
+     "states": 273
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 79792266297612001
+    },
+    "level rule only": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 5030461440,
+     "run": false
+    },
+    "without dominance": {
+     "bound": 21,
+     "closest_to_alpha": 3.1381002356806187e-06,
+     "from_search": true,
+     "largest_front": 1721548,
+     "peak_rss_bytes": 5873025024,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 1.602091417000338,
+     "states": 2579950
+    },
+    "without suffix bound": {
+     "bound": 21,
+     "closest_to_alpha": 6.755368165088649e-05,
+     "from_search": false,
+     "largest_front": 40,
+     "peak_rss_bytes": 37027840,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.006470374999480555,
+     "states": 352
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without dominance",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "n=12",
+   "splits": 79792266297612001,
+   "strata": 10,
+   "t": 1,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 28,
+     "closest_to_alpha": 8.484312683111617e-06,
+     "from_search": true,
+     "largest_front": 201,
+     "peak_rss_bytes": 39124992,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.042974916999810375,
+     "states": 1208
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 79792266297612001
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4541300736,
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 28,
+     "closest_to_alpha": 8.484312683111617e-06,
+     "from_search": false,
+     "largest_front": 207,
+     "peak_rss_bytes": 38993920,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.03829100000075414,
+     "states": 1450
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "n=12",
+   "splits": 79792266297612001,
+   "strata": 10,
+   "t": 2,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 35,
+     "closest_to_alpha": 5.776261248036096e-06,
+     "from_search": true,
+     "largest_front": 1276,
+     "peak_rss_bytes": 54001664,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.5687640830001328,
+     "states": 5828
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 79792266297612001
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "bound": 35,
+     "closest_to_alpha": 5.776261248036096e-06,
+     "from_search": false,
+     "largest_front": 1314,
+     "peak_rss_bytes": 56098816,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 0.6791511249994073,
+     "states": 7182
+    }
+   },
+   "configurations_finished": [
+    "all rules",
+    "without suffix bound"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "n=12",
+   "splits": 79792266297612001,
+   "strata": 10,
+   "t": 3,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "bound": 48,
+     "closest_to_alpha": 7.743264165971375e-07,
+     "from_search": true,
+     "largest_front": 29330,
+     "peak_rss_bytes": 1002848256,
+     "rounding_could_matter": false,
+     "run": true,
+     "seconds": 128.92440666699986,
+     "states": 89516
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 79792266297612001
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "did not finish within 120 s",
+     "run": false
+    }
+   },
+   "configurations_finished": [
+    "all rules"
+   ],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "n=12",
+   "splits": 79792266297612001,
+   "strata": 10,
+   "t": 5,
+   "units": 600
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "all rules": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4638048256,
+     "run": false
+    },
+    "enumeration": {
+     "reason": "more splits than the enumeration limit",
+     "run": false,
+     "splits": 79792266297612001
+    },
+    "level rule only": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without dominance": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "without suffix bound": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "configurations_finished": [],
+   "grid": "fraction",
+   "placement": "spread",
+   "sampled": 120,
+   "shape": "n=12",
+   "splits": 79792266297612001,
+   "strata": 10,
+   "t": 10,
+   "units": 600
+  }
+ ],
+ "cases_where_bounds_disagree": 0,
+ "confidence": 0.95,
+ "elapsed_seconds": 8382.749954166999,
+ "note": "Post hoc analysis P12 (docs/DEVIATIONS.md), not a registered analysis: the running time of the exact bound. Inputs are design shapes and made-up positives; no label or model answer is read. Times are wall-clock seconds on the machine of the run and are not reproducible to the digit.",
+ "settings": {
+  "configurations": {
+   "all rules": [
+    "dominance",
+    "suffix"
+   ],
+   "enumeration": null,
+   "level rule only": [],
+   "without dominance": [
+    "suffix"
+   ],
+   "without suffix bound": [
+    "dominance"
+   ]
+  },
+  "enumeration_limit": 1000000,
+  "fraction_sampled": [
+   1,
+   3,
+   6,
+   12
+  ],
+  "fraction_strata": 10,
+  "frame_t": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20
+  ],
+  "limit_of_record_seconds": 600.0,
+  "limit_other_seconds": 120.0,
+  "memory_cap_bytes": 4294967296,
+  "strata_counts": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   10,
+   20,
+   40
+  ],
+  "synthetic_sampled": 3,
+  "synthetic_size": 60,
+  "synthetic_t": [
+   1,
+   2,
+   3,
+   5,
+   10
+  ],
+  "total_budget_seconds": 14400.0
+ },
+ "trial": false
+}

@@ -1,0 +1,18 @@
+{
+ "files": {
+  "config/models.json": "b9467090bf70025c72d8f149c6e3b0465ae9db14958fe83febc979be5bd20167",
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "docs/PREREG.md": "2595841030cfed9fd844b80de0bc97d995ce17c0bd6b256ac9ff65a64c2f4a11",
+  "llr/backends.py": "bbf766000f62c87fc355a13433f966306d767e40c5804e91044d86e2b2dfef61",
+  "llr/prompt.py": "ac440acdf6f9cf3c36a85fdb1260745eb1300f4e9b8d9f261378905d7ab3360e",
+  "llr/queue.py": "83aaf87b2a27c6b535aad6bb44ff2ee9f95d0df09a139ff828a09ac67eed0014",
+  "llr/release.py": "95821e21f0dabd71e5138d7c8f719bba537dc1769b39f6c65fc6f520b12ea9c5",
+  "llr/runner.py": "c13027db8b01621ad235ec04ae5d9772cd029155993b0c47807976b21560841c",
+  "llr/server.py": "4fb24af27da1a5e4023883b71597dabce0314a6a6e8bee712123d660ae42b740",
+  "scripts/queue_confirmatory.py": "47124c10cac4ebb7b6a472086b420aa7d3a119c29aec47d40f68c83a44da2200"
+ },
+ "frozen_utc": "2026-12-05T10:52:56Z",
+ "instrument_digest": "8f75ce36ced2c7acd2613199feb948a1d98aae5acf0469166396454284ab860b",
+ "instrument_version": "draft-1",
+ "protocol_sha256": "a6c79ea86c27ed2e2ffe14b3d70787d920d79cc3ad8fd13db6462fedc8e3d623"
+}

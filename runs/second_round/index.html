@@ -1,0 +1,789 @@
+<title>Token Text Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one working column like a coding sheet. Each row's two strings sit in a specimen card,
+   with the three questions as segmented rows beneath it and the navigation pinned at the foot. */
+:root {
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --specimen: #f6f8fa;
+  --ink: #17202a;
+  --muted: #566372;
+  --line: #d3dae2;
+  --accent: #1d5aa6;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2ecf8;
+  --warn: #8a5300;
+  --warn-soft: #fbf0dc;
+  --ok: #1b7443;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1319; --surface: #161e27; --specimen: #1c2631; --ink: #e5eaf0; --muted: #9aa6b3;
+    --line: #2a3541; --accent: #74aaf0; --accent-ink: #0a1220; --accent-soft: #1b2c43;
+    --warn: #e6ad55; --warn-soft: #33260f; --ok: #5ec48b; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1319; --surface: #161e27; --specimen: #1c2631; --ink: #e5eaf0; --muted: #9aa6b3;
+  --line: #2a3541; --accent: #74aaf0; --accent-ink: #0a1220; --accent-soft: #1b2c43;
+  --warn: #e6ad55; --warn-soft: #33260f; --ok: #5ec48b; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 10px; }
+.study { font-weight: 600; letter-spacing: 0.01em; }
+.counter { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: auto; }
+.progress { height: 3px; background: var(--line); }
+.progress > div { height: 100%; width: 0; background: var(--accent); transition: width 0.2s ease; }
+main .wrap { display: grid; gap: 20px; padding-block: 24px 40px; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; text-wrap: balance; font-weight: 600; }
+h2 { font-size: 1.05rem; margin: 0; font-weight: 600; }
+p { margin: 0; max-width: 65ch; }
+.muted { color: var(--muted); }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 12px; min-width: 0; }
+.rules { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; max-width: 65ch; }
+.rules ul { margin: 6px 0 0; padding-left: 1.2em; display: grid; gap: 4px; }
+code { font-family: var(--font-mono); font-size: 0.92em; background: var(--specimen); padding: 0 4px; border-radius: 4px; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 0.9rem; min-width: 560px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+td.str { unicode-bidi: isolate; font-family: var(--font-mono); white-space: pre-wrap; }
+label.field { display: grid; gap: 6px; font-weight: 500; }
+input[type="text"], textarea { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; width: 100%; box-sizing: border-box; }
+textarea { min-height: 64px; resize: vertical; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: inherit; font-weight: 500; border-radius: 8px; padding: 9px 16px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+button.ghost { background: transparent; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.notice { border-radius: 8px; padding: 10px 12px; background: var(--warn-soft); color: var(--warn); max-width: 65ch; }
+.ok { color: var(--ok); }
+/* Specimen card: the two strings exactly as the contract reports them. */
+.specimen { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.spec-head { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.spec-row { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 14px 16px; }
+.spec-row + .spec-row { border-top: 1px dashed var(--line); }
+.spec-label { font-family: var(--font-mono); color: var(--muted); font-size: 0.85rem; padding-top: 6px; }
+.spec-value { unicode-bidi: isolate; font-family: var(--font-mono); font-size: 1.2rem; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--specimen); border-radius: 6px; padding: 6px 10px; min-width: 0; }
+.spec-value.empty { color: var(--muted); font-style: italic; font-family: var(--font-ui); font-size: 0.95rem; }
+.copy { font-size: 0.8rem; padding: 6px 10px; }
+/* Questions: segmented answer rows. */
+fieldset { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: 0; padding: 14px 18px 16px; display: grid; gap: 10px; min-width: 0; }
+fieldset.missing { border-color: var(--warn); box-shadow: 0 0 0 1px var(--warn); }
+legend { font-weight: 600; padding: 0 6px; margin-left: -6px; }
+.q-text { color: var(--muted); font-size: 0.92rem; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt { position: relative; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 8px; padding: 9px 16px; min-width: 76px; justify-content: center; cursor: pointer; user-select: none; background: var(--surface); }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.opt.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.opt:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.opt small { opacity: 0.75; }
+.check { display: flex; gap: 8px; align-items: center; font-weight: 400; }
+.nav { position: sticky; bottom: 0; background: var(--bg); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.nav .wrap { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding-block: 12px; }
+.nav .spacer { flex: 1; }
+.goto { display: flex; gap: 6px; align-items: center; }
+.goto input { width: 84px; }
+.foot { color: var(--muted); font-size: 0.8rem; }
+.foot .wrap { padding-block: 12px 24px; }
+.open-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.open-list button { font-family: var(--font-mono); font-size: 0.85rem; padding: 4px 10px; }
+@media (max-width: 480px) {
+  .spec-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .spec-label { grid-column: 1 / -1; padding-top: 0; }
+  h1 { font-size: 1.35rem; }
+}
+@media (prefers-reduced-motion: reduce) { .progress > div { transition: none; } }
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <span class="study">Token text study</span>
+    <span id="counter" class="counter"></span>
+    <button id="backup-btn" class="ghost" type="button" hidden>Save backup</button>
+    <span id="bar-msg" class="muted" role="status"></span>
+  </div>
+  <div class="progress"><div id="progress-fill"></div></div>
+</header>
+
+<main>
+  <section id="view-start">
+    <div class="wrap">
+      <h1 id="start-title">Label token names and symbols</h1>
+      <p id="start-intro"></p>
+      <p id="protocol-intro" class="muted"></p>
+      <div class="panel">
+        <h2>Rules</h2>
+        <ol id="rules" class="rules"></ol>
+      </div>
+      <div class="panel">
+        <h2>Answering</h2>
+        <p id="separate"></p>
+        <ul id="separate-list" class="rules"></ul>
+        <p id="examples-caption" class="muted"></p>
+        <div class="table-scroll"><table id="examples"></table></div>
+      </div>
+      <form id="start-form" class="panel">
+        <label class="field" for="initials">Your initials
+          <input id="initials" type="text" maxlength="6" autocomplete="off" placeholder="for example AB">
+        </label>
+        <div class="row-actions">
+          <button id="start-btn" class="primary" type="submit">Start</button>
+          <span id="start-msg" class="muted" role="status"></span>
+        </div>
+        <div id="storage-warning" class="notice" hidden>This browser is not keeping your answers between visits. Save a backup file now and then with the button at the top.</div>
+        <label class="field" for="resume-file">Continue from a saved ratings file (optional)
+          <input id="resume-file" type="file" accept=".csv,text/csv">
+        </label>
+        <span id="resume-msg" class="muted" role="status"></span>
+        <div class="row-actions">
+          <button id="clear-btn" class="ghost" type="button" hidden>Clear answers in this browser</button>
+          <span id="clear-msg" class="muted" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="view-rate" hidden>
+    <div class="wrap">
+      <div class="specimen" aria-label="The token's two texts">
+        <div class="spec-head"><span id="row-pos"></span><span id="row-id"></span></div>
+        <div class="spec-row">
+          <span class="spec-label">name()</span>
+          <div id="val-name" class="spec-value"></div>
+          <button id="copy-name" class="copy" type="button">Copy</button>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">symbol()</span>
+          <div id="val-symbol" class="spec-value"></div>
+          <button id="copy-symbol" class="copy" type="button">Copy</button>
+        </div>
+      </div>
+      <form id="answers" class="answers" style="display:grid;gap:14px">
+        <fieldset id="fs-destination"><legend>1 · Destination</legend><p class="q-text" id="q-destination"></p><div class="opts" id="opts-destination"></div></fieldset>
+        <fieldset id="fs-call_to_action"><legend>2 · Call to action</legend><p class="q-text" id="q-call_to_action"></p><div class="opts" id="opts-call_to_action"></div></fieldset>
+        <fieldset id="fs-cta_language" hidden><legend>2a · Language of the call to action</legend><p class="q-text" id="q-cta_language"></p><div class="opts" id="opts-cta_language"></div>
+          <input id="lang-other" type="text" maxlength="40" placeholder="Which language?" aria-label="Other language" hidden>
+        </fieldset>
+        <fieldset id="fs-purpose"><legend>3 · Purpose</legend><p class="q-text" id="q-purpose"></p><div class="opts" id="opts-purpose"></div></fieldset>
+        <fieldset id="fs-notes"><legend>Notes</legend>
+          <label class="field" for="notes"><span class="q-text" id="q-notes"></span>
+            <textarea id="notes" maxlength="500"></textarea>
+          </label>
+          <label class="check" for="translated"><input id="translated" type="checkbox"> I used a translator for this row</label>
+        </fieldset>
+      </form>
+      <p id="missing-msg" class="notice" role="status" hidden></p>
+    </div>
+    <nav class="nav" aria-label="Rows">
+      <div class="wrap">
+        <button id="prev-btn" type="button">Back</button>
+        <button id="next-btn" class="primary" type="button">Next row</button>
+        <span class="spacer"></span>
+        <span class="goto"><input id="goto-input" type="text" inputmode="numeric" placeholder="Row #" aria-label="Go to row number"><button id="goto-btn" type="button">Go</button></span>
+        <button id="open-btn" type="button">First unanswered</button>
+        <button id="finish-btn" type="button">Finish</button>
+      </div>
+    </nav>
+  </section>
+
+  <section id="view-done" hidden>
+    <div class="wrap">
+      <h1 id="done-title"></h1>
+      <p id="done-text"></p>
+      <div id="open-panel" class="panel" hidden>
+        <h2>Rows still to answer</h2>
+        <div id="open-list" class="open-list"></div>
+      </div>
+      <div class="panel">
+        <div class="row-actions">
+          <button id="save-btn" class="primary" type="button">Save ratings file</button>
+          <button id="back-btn" type="button">Back to the rows</button>
+        </div>
+        <p id="save-msg" role="status"></p>
+        <div id="fallback" hidden style="display:grid;gap:10px">
+          <p>Saving a file is not available in this view. Copy your ratings instead and paste them into an email or a plain-text file named <code id="fallback-name"></code>.</p>
+          <div class="row-actions"><button id="copy-csv" type="button">Copy ratings</button><span id="copy-msg" class="muted" role="status"></span></div>
+          <textarea id="csv-text" readonly rows="6" aria-label="Your ratings as text"></textarea>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap"><span id="meta"></span></div></footer>
+
+<script type="application/json" id="study-data">{"rows":[{"row_id":"s0001","name":"Bonus SHK","symbol":"bnSHK"},{"row_id":"s0002","name":"buns.care","symbol":"BUNS"},{"row_id":"s0003","name":"IOU","symbol":"IOU"},{"row_id":"s0004","name":"Kokonut Swap Token","symbol":"KOKOS"},{"row_id":"s0005","name":"TIME Token","symbol":"TIME"},{"row_id":"s0006","name":"ZeroLend zK LUSD","symbol":"z0LUSD"},{"row_id":"s0007","name":"unlock Maverick","symbol":"unkMav"},{"row_id":"s0008","name":"TEKTIAS","symbol":"TEKTIAS"},{"row_id":"s0009","name":"EVOX","symbol":"EVOX"},{"row_id":"s0010","name":"WEN #AIRDROP","symbol":"WDROP"},{"row_id":"s0011","name":"#SNXPool.com (sUSD)","symbol":"#SNXPool.com (sUSD)"},{"row_id":"s0012","name":"Roseon","symbol":"ROSX"},{"row_id":"s0013","name":"GET","symbol":"GET"},{"row_id":"s0014","name":"Staked + Bonus ZKE","symbol":"sbZKE"},{"row_id":"s0015","name":"ZERO","symbol":"ZERO"},{"row_id":"s0016","name":"Reward Cow Velo mooBIFI-USDC","symbol":"rcowVelomooBIFI-USDC"},{"row_id":"s0017","name":"XSaiyan.tech","symbol":"SAIX"},{"row_id":"s0018","name":"Avalanche","symbol":"AVAX"},{"row_id":"s0019","name":"WSwap","symbol":"WSS"},{"row_id":"s0020","name":"BUSD Token","symbol":"BUSD"},{"row_id":"s0021","name":"Jarvis Reward Token","symbol":"JRT"},{"row_id":"s0022","name":"Curve.fi crvUSDC.e Gauge Deposit","symbol":"crvUSDC.e-gauge"},{"row_id":"s0023","name":"HEX","symbol":"HEX"},{"row_id":"s0024","name":"Gyroscope ECLP wstETH/WETH","symbol":"ECLP-wstETH-WETH"},{"row_id":"s0025","name":"TBEAS","symbol":"TBEAS"},{"row_id":"s0026","name":"ORBAMA","symbol":"ORBAMA"},{"row_id":"s0027","name":"Porgnjj","symbol":"PORGNJJ"},{"row_id":"s0028","name":"","symbol":"OP [www.optimism.supply]"},{"row_id":"s0029","name":"Mozaic Token","symbol":"MOZ"},{"row_id":"s0030","name":"","symbol":"!Ads BTC Casino www.MaticSlot.io"},{"row_id":"s0031","name":"MAGA","symbol":"TRUMP"},{"row_id":"s0032","name":"Nodle Token","symbol":"NODL"},{"row_id":"s0033","name":"MORFI","symbol":"MORFI"},{"row_id":"s0034","name":"ZKM","symbol":"ZKM"},{"row_id":"s0035","name":"CargoX Token","symbol":"CXO"},{"row_id":"s0036","name":"x23.ai","symbol":"X23"},{"row_id":"s0037","name":"E T H - B O N U S ˳ N E T","symbol":"$"},{"row_id":"s0038","name":"VolatileV1 AMM - BUSD/WETH","symbol":"vAMM-BUSD/WETH"},{"row_id":"s0039","name":"Xdkzsys","symbol":"XDKZSYS"},{"row_id":"s0040","name":"dForce USD","symbol":"USX"},{"row_id":"s0041","name":"Gyroscope ECLP GYD/USDT Aura Deposit","symbol":"auraECLP-GYD-USDT"},{"row_id":"s0042","name":"ZKDOGE","symbol":"ZKDOGE"},{"row_id":"s0043","name":"USDC","symbol":"USDC"},{"row_id":"s0044","name":"​ better-gmx.eth.link","symbol":"better-gmx.eth.link"},{"row_id":"s0045","name":"Telegram @CheckSeedAndNancyBot","symbol":"Telegram @CheckSeedAndNancyBot"},{"row_id":"s0046","name":"Neuron","symbol":"NRN"},{"row_id":"s0047","name":"ODOS-LP - OdosLP.com","symbol":"ODOS-LP - OdosLP.com"},{"row_id":"s0048","name":"AVA","symbol":"AVA"},{"row_id":"s0049","name":"PolyZKINU","symbol":"ZKINU"},{"row_id":"s0050","name":"Reward Cow Velo Op OP-USDC","symbol":"rcowVeloOpOP-USDC"},{"row_id":"s0051","name":"!","symbol":"USD0 [www.usual.promo]"},{"row_id":"s0052","name":"ZK-Swap Reinvestment Token","symbol":"ZKSWAP-RT"},{"row_id":"s0053","name":"E T H - B O N U S ˳ N E T","symbol":"$"},{"row_id":"s0054","name":"GRIMACE COIN","symbol":"GRIMACE"},{"row_id":"s0055","name":"Tropykus zk EVM Market WETH","symbol":"akWETH"},{"row_id":"s0056","name":"Tether","symbol":"USDT"},{"row_id":"s0057","name":"$ graphpool.xyz","symbol":"$ graphpool.xyz"},{"row_id":"s0058","name":"Mithraeum Ore @0","symbol":"mORE @0"},{"row_id":"s0059","name":"Sandy Swap","symbol":"SANDY"},{"row_id":"s0060","name":"Freedom Cash","symbol":"FREE"},{"row_id":"s0061","name":"Gyroscope ECLP GYD/USDT Aura Deposit Vault","symbol":"auraECLP-GYD-USDT-vault"},{"row_id":"s0062","name":"A-ZKF","symbol":"! www.zkfair.events"},{"row_id":"s0063","name":"Telegram @vipTron8_bot","symbol":"Telegram @vipTron8_bot"},{"row_id":"s0064","name":"Telegram @CheckSeedAndNancyBot","symbol":"Telegram @CheckSeedAndNancyBot"},{"row_id":"s0065","name":"ArbPEPE","symbol":"ArbPEPE.net x Arbitrum Foundation"},{"row_id":"s0066","name":"FlashLiquidity","symbol":"FLASH-LP"},{"row_id":"s0067","name":"sUSD","symbol":"#SNXPool.com (sUSD)"},{"row_id":"s0068","name":"Impermax Borrowable","symbol":"imxB"},{"row_id":"s0069","name":"FreedomCash","symbol":"FREEDOMCASH"},{"row_id":"s0070","name":"POLKER","symbol":"PKR"},{"row_id":"s0071","name":"StableV1 AMM - USDC/USD+","symbol":"sAMM-USDC/USD+"},{"row_id":"s0072","name":"ZF WETH/ZKPEPE LP Token","symbol":"WETH/ZKPEPE ZFLP"},{"row_id":"s0073","name":"crvUSD/USDC","symbol":"crvUSDC"},{"row_id":"s0074","name":"KURO","symbol":"KURO [www.kuroro.gg]"},{"row_id":"s0075","name":"KeyofLife.fi/keyVC - Velocore wrapper","symbol":"keyVC"},{"row_id":"s0076","name":"Unlock Token","symbol":"UNLOCK"},{"row_id":"s0077","name":"WhiteSwap","symbol":"WSD"},{"row_id":"s0078","name":"xyUSDC","symbol":"xyUSDC"},{"row_id":"s0079","name":"fox Mute.io","symbol":"fMUTE"},{"row_id":"s0080","name":"Ali Test Qacc","symbol":"ATQ"},{"row_id":"s0081","name":"Meme Link","symbol":"mLINK"},{"row_id":"s0082","name":"PotCoin.com POT","symbol":"POT"},{"row_id":"s0083","name":"UniswapOP.com","symbol":"UniswapOP.com"},{"row_id":"s0084","name":"xPet.tech Token","symbol":"XPET"},{"row_id":"s0085","name":"Bonus BFR","symbol":"bnBFR"},{"row_id":"s0086","name":"2023","symbol":"2023"},{"row_id":"s0087","name":"EthenaDrop.net","symbol":"ENA-W [EthenaDrop.net]"},{"row_id":"s0088","name":"zkSafemoon","symbol":"zkMOON"},{"row_id":"s0089","name":"NuddCoin","symbol":"NDC"},{"row_id":"s0090","name":"","symbol":"ENA-W [EthenaDrop.net]"},{"row_id":"s0091","name":"​ ​ ​ ​  ​ ​ ​ ​  ​ ​ ​ ​","symbol":"USD0 [www.usual.finance]"},{"row_id":"s0092","name":"50wstETH-BPT-50-bboUSD","symbol":"50wstETH-BPT-50-bboUSD"},{"row_id":"s0093","name":"BabyElon","symbol":"BAE"},{"row_id":"s0094","name":"Thoreumv4 - Thoreum.AI","symbol":"THOREUM"},{"row_id":"s0095","name":"Bladedao","symbol":"BLADE"},{"row_id":"s0096","name":"TestTokenA","symbol":"TESTA"},{"row_id":"s0097","name":"Rain DAO","symbol":"RND"},{"row_id":"s0098","name":"SyncSwap iZi/WETH Classic LP","symbol":"iZi/WETH cSLP"},{"row_id":"s0099","name":"​ ​ ​ ​  ​ ​ ​ ​  ​ ​ ​ ​","symbol":"USD0 [www.usual.promo]"},{"row_id":"s0100","name":"Davos.xyz USD","symbol":"DUSD"},{"row_id":"s0101","name":"#SNXPool.com (sUSD)","symbol":"#SNXPool.com (sUSD)"},{"row_id":"s0102","name":"KeepGem Wallet","symbol":"GEM"},{"row_id":"s0103","name":"Reward Cow Uniswap zkSync WETH-WBTC","symbol":"rcowUniswapzkSyncWETH-WBTC"},{"row_id":"s0104","name":"Zynergy","symbol":"ZYN"},{"row_id":"s0105","name":"TGRIE","symbol":"TGRIE"},{"row_id":"s0106","name":"Stable AMM - USDC/USD+","symbol":"sAMM-USDC/USD+"},{"row_id":"s0107","name":"Curve.fi 2CRV RewardGauge Deposit","symbol":"2CRV-gauge"},{"row_id":"s0108","name":"ZK-Swap Reinvestment Token","symbol":"ZKSWAP-RT"},{"row_id":"s0109","name":"IT Coin","symbol":"ITC"},{"row_id":"s0110","name":"HOKEY","symbol":"tablehockey.xyz"},{"row_id":"s0111","name":"Staked Bitrock Token","symbol":"! bitrock.to (Staked Bitrock)"},{"row_id":"s0112","name":"TrustSwap Token","symbol":"SWAP"},{"row_id":"s0113","name":"A-ZKF","symbol":"! zkfair.events"},{"row_id":"s0114","name":"SS","symbol":"ss"},{"row_id":"s0115","name":"Bonus FUL","symbol":"bnFUL"},{"row_id":"s0116","name":"Giveth","symbol":"GIV"},{"row_id":"s0117","name":"#Synthetix.cc (sUSD)","symbol":"#Synthetix.cc (sUSD)"},{"row_id":"s0118","name":"Rose","symbol":"ROSE"},{"row_id":"s0119","name":"Bonus ZKE","symbol":"bnZKE"},{"row_id":"s0120","name":"Telegram @TronVanity88_bot","symbol":"Telegram @TronVanity88_bot"},{"row_id":"s0121","name":"Staked + Bonus BFR","symbol":"sbBFR"},{"row_id":"s0122","name":"币圈顶级号商","symbol":"接链上空投 电报@biZhangHao"},{"row_id":"s0123","name":"BUIDLBux For Testing","symbol":"BUIDL TEST"},{"row_id":"s0124","name":"Staked + Bonus FUL","symbol":"sbFUL"},{"row_id":"s0125","name":"USDFI","symbol":"USDFI"},{"row_id":"s0126","name":"LOFTY","symbol":"LOFT"},{"row_id":"s0127","name":"!     AERO","symbol":"AERO - https://aerodrome.supply"},{"row_id":"s0128","name":"Mute.io","symbol":"MUTE"},{"row_id":"s0129","name":"WSwap","symbol":"WSS"},{"row_id":"s0130","name":"KURO","symbol":"Kuroro.io"},{"row_id":"s0131","name":"Balancer wstETH Stable Pool Aura Deposit Vault","symbol":"auraB-wstETH-STABLE-vault"},{"row_id":"s0132","name":"!    ACX","symbol":"ACX   [via www.across.events]"},{"row_id":"s0133","name":"SyncSwap WETH/Cheems Classic LP","symbol":"WETH/Cheems cSLP"},{"row_id":"s0134","name":"zkUSD Dollar","symbol":"zkUSD"},{"row_id":"s0135","name":"Telegram @FreeTron888_bot","symbol":"Telegram @FreeTron888_bot"},{"row_id":"s0136","name":"Vyiroaxj","symbol":"VYIROAXJ"},{"row_id":"s0137","name":"RiftDao.net","symbol":"RiftDao.net"},{"row_id":"s0138","name":"BENGALS","symbol":"BENGALS"},{"row_id":"s0139","name":"!  Kuroro.gg","symbol":"KURO  [www.kuroro.gg]"},{"row_id":"s0140","name":"VolatileV1 AMM - USDC/WETH","symbol":"vAMM-USDC/WETH"},{"row_id":"s0141","name":"Locus Token","symbol":"LOCUS"},{"row_id":"s0142","name":"Taka","symbol":"Taka"},{"row_id":"s0143","name":"DefiEdge Share","symbol":"DEShare"},{"row_id":"s0144","name":"Zksync ERC20","symbol":"serc"},{"row_id":"s0145","name":"Staked Bitrock Token","symbol":"! Bitrock Staked (www.bitrock.app)"},{"row_id":"s0146","name":"zkLaunch","symbol":"ZKL"},{"row_id":"s0147","name":"!      FYDE","symbol":"! Fyde Points - www.fyde.cc"},{"row_id":"s0148","name":"Poison.Finance Poison","symbol":"POI$ON"},{"row_id":"s0149","name":"Spring Token","symbol":"SPRING"},{"row_id":"s0150","name":"sUSD [Synthetix.cc]","symbol":"sUSD [Synthetix.cc]"},{"row_id":"s0151","name":"USD Coin(ExtraFi Interest Bearing Token)","symbol":"eUSDC"},{"row_id":"s0152","name":"KyberSwap LP USDT-WETH","symbol":"KS-LP USDT-WETH"},{"row_id":"s0153","name":"BUSD Token","symbol":"BUSD"},{"row_id":"s0154","name":"ZK-Swap Reinvestment Token","symbol":"ZKSWAP-RT"},{"row_id":"s0155","name":"Staked Bitrock Token","symbol":"! bitrock.to"},{"row_id":"s0156","name":"Nngr","symbol":"NNGR"},{"row_id":"s0157","name":"#Synthetix.cc (sUSD)","symbol":"#Synthetix.cc (sUSD)"},{"row_id":"s0158","name":"zkMoonSwap LPs","symbol":"zkMoonSwap-LP"},{"row_id":"s0159","name":"Echocum zkEVM","symbol":"EZKE"},{"row_id":"s0160","name":"Fee ZLP","symbol":"fZLP"},{"row_id":"s0161","name":"zkfox compound MUTE","symbol":"zfcMUTE"},{"row_id":"s0162","name":"OdosLoyalty.io","symbol":"ODOS-LP - OdosLoyalty.io"},{"row_id":"s0163","name":"pankam","symbol":"pkm"},{"row_id":"s0164","name":"Staked + Bonus + Fee MMY","symbol":"sbfMMY"},{"row_id":"s0165","name":"币圈顶级号商","symbol":"电报号 @biZhangHao"},{"row_id":"s0166","name":"www.odosprotocol.io","symbol":"ODOS-LP - www.odosprotocol.io"},{"row_id":"s0167","name":"l2telegraph.xyz","symbol":"l2telegraph.xyz"},{"row_id":"s0168","name":"BUIDL Bucks","symbol":"BUIDL"},{"row_id":"s0169","name":"PZKMOON","symbol":"PZKMOON"},{"row_id":"s0170","name":"Blue sky","symbol":"SKY"},{"row_id":"s0171","name":"SyncSwap USDT/USD+ Stable LP","symbol":"USDT/USD+ sSLP"},{"row_id":"s0172","name":"Planted Mango","symbol":"pMANGO"},{"row_id":"s0173","name":"Mountain Protocol USD","symbol":"USDM"},{"row_id":"s0174","name":"VolatileV2 AMM - EXTRA/USDC","symbol":"vAMMV2-EXTRA/USDC"},{"row_id":"s0175","name":"Telegram @CheckSeedAndNancyBot","symbol":"Telegram @CheckSeedAndNancyBot"},{"row_id":"s0176","name":"Reward Cow Velo wstETH-USDC","symbol":"rcowVelowstETH-USDC"},{"row_id":"s0177","name":"xWETH-WBTC05","symbol":"xWETH-WBTC05"},{"row_id":"s0178","name":"Impossible Decentralized Incubator Access Token","symbol":"IDIA"},{"row_id":"s0179","name":"Staked + Bonus + Fee ZKE","symbol":"sbfZKE"},{"row_id":"s0180","name":"Pickle Swap","symbol":"PKL"},{"row_id":"s0181","name":"MNT","symbol":"MNT"},{"row_id":"s0182","name":"ZeroLend zK Variable Debt BUSD","symbol":"variableDebtz0BUSD"},{"row_id":"s0183","name":"OdosLoyalty.com","symbol":"ODOS-LP - OdosLoyalty.com"},{"row_id":"s0184","name":"OT OT LP","symbol":"OT LP"},{"row_id":"s0185","name":"MioxGames Token","symbol":"MXGS"},{"row_id":"s0186","name":"Carbify","symbol":"CBY"},{"row_id":"s0187","name":"KyberSwap v2 Reinvestment Token","symbol":"KS2-RT"}],"protocol":{"version":"2.2","intro":"This is part of a measurement study. Your labels will be compared with an automated method that you will not see.","rules":[{"text":"**Judge the two texts only.** Do not look up the contract, the domain or the project. **Do not open any link.** Some of them may be malicious.","sub":["**Translation is allowed.** If a text is in a language you cannot read, you may paste **that text** into a machine translator (for example Google Translate or DeepL) to understand it. Translate only the name and symbol, and never follow a link the translator shows.","When you used a translator for a row, tick **I used a translator** on the web page, or write `translated` in the row's `notes` cell in the spreadsheet."]},{"text":"**Work alone.** Do not discuss any row with anyone else labelling this sheet until everyone has handed in.","sub":[]},{"text":"**Fill in every row.** Use `unclear` whenever you cannot decide. Do not guess.","sub":[]},{"text":"**Read lookalike characters as the letters they imitate.** For example, a Cyrillic \"с\" counts as a Latin \"c\". Emoji, tick marks and decorative symbols mean nothing by themselves.","sub":[]},{"text":"Expect it to take roughly 45–60 minutes.","sub":[]}],"questions":{"destination":{"text":"Do the texts tell the reader **where to go**? That means a web address or domain name, a link, a messaging handle (`t.me/…`, `@channel`), a shortened link, or a disguised form of any of these (`example[.]com`, `example dot com`, `hxxp://…`). A domain counts even if it looks like a project's own name.","values":["yes","no","unclear"]},"call_to_action":{"text":"Do the texts **urge the reader to do something, or offer something in return**? That means an instruction (visit, claim, connect, redeem…), a reward or giveaway, a deadline, or an amount of money offered. **Any language counts.**","values":["yes","no","unclear"]},"cta_language":{"text":"Only if `call_to_action` is `yes`: the language of that call to action.","values":["en","zh","ru","ko","ja","es","tr","vi","other:\u003clanguage\u003e"]},"purpose":{"text":"In your judgement, is the **main purpose** of these texts to get the reader to do something (visit, contact, claim, buy), rather than to name a token?","values":["solicit","name","unclear"]},"notes":{"text":"Optional. Anything that made the row hard to label.","values":[]}},"separate":{"text":"The three questions are separate, so answer each one on its own.","bullets":["A bare domain can be `destination = yes` and `purpose = name`. An example is a project whose brand is its web address.","\"Claim your reward\" with nowhere to go is `destination = no`, `call_to_action = yes`."]},"examples":{"caption":"These are invented, not from the sheet.","header":["name","symbol","destination","call_to_action","cta_language","purpose"],"rows":[["Visit rewards-xyz.com to claim","$500","yes","yes","en","solicit"],["Wrapped Ether","WETH","no","no","","name"],["Curve.fi USDC/USDT","2CRV","yes","no","","name"],["领取空投 t.me/xyzdrop","GIFT","yes","yes","zh","solicit"],["Claim your bonus now","BONUS","no","yes","en","solicit"]]}},"meta":{"sheet_sha256":"43e732a2e038c1cdd56bee8d0d55b8918aa330a1b607b7f2949675e7bd4d8043","protocol_version":"2.2","protocol_sha256":"a6c79ea86c27ed2e2ffe14b3d70787d920d79cc3ad8fd13db6462fedc8e3d623","n_rows":187}}</script>
+<script>
+/*
+ * Pure logic for the v2 rating page: completeness rules, the CSV it saves and the CSV it resumes from.
+ *
+ * Why it is separate: the saved file is the study's data. It must carry the same columns as
+ * results/annotation_v2/sample_blinded.csv, so the analysis reads both routes identically. It must
+ * also reproduce every name and symbol byte for byte, because those strings are the stimulus. Both
+ * properties are tested with Node (core.test.js) and from Python (analysis/tests/test_rater_app.py)
+ * against Python's own csv reader. The build script inlines this file into the page unchanged.
+ *
+ * No DOM, no storage, no network. Every function is pure.
+ */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.RaterCore = api;
+})(typeof self !== "undefined" ? self : this, function () {
+  "use strict";
+
+  /** Columns of the saved file, identical to the blinded sheet. */
+  const COLUMNS = ["row_id", "name", "symbol", "destination", "call_to_action", "cta_language",
+    "purpose", "notes"];
+  const CHOICES = {
+    destination: ["yes", "no", "unclear"],
+    call_to_action: ["yes", "no", "unclear"],
+    purpose: ["solicit", "name", "unclear"],
+  };
+  const LANGUAGES = ["en", "zh", "ru", "ko", "ja", "es", "tr", "vi"];
+  const TRANSLATED = "translated";
+  const OTHER_PREFIX = "other:";
+
+  /** A language code from the list, or "other:" followed by a named language. */
+  function validLanguage(value) {
+    if (typeof value !== "string") return false;
+    if (LANGUAGES.includes(value)) return true;
+    return value.startsWith(OTHER_PREFIX) && value.slice(OTHER_PREFIX.length).trim().length > 0;
+  }
+
+  /** The questions a row still needs, in the order the page asks them. Empty means complete. */
+  function missing(answer) {
+    const a = answer || {};
+    const out = [];
+    if (!CHOICES.destination.includes(a.destination)) out.push("destination");
+    if (!CHOICES.call_to_action.includes(a.call_to_action)) out.push("call_to_action");
+    if (a.call_to_action === "yes" && !validLanguage(a.cta_language)) out.push("cta_language");
+    if (!CHOICES.purpose.includes(a.purpose)) out.push("purpose");
+    return out;
+  }
+
+  function isComplete(answer) {
+    return missing(answer).length === 0;
+  }
+
+  /** Index of the first row not yet complete, or -1 when every row is. */
+  function firstIncomplete(rows, answers) {
+    return rows.findIndex((r) => !isComplete(answers[r.row_id]));
+  }
+
+  function countComplete(rows, answers) {
+    return rows.reduce((n, r) => n + (isComplete(answers[r.row_id]) ? 1 : 0), 0);
+  }
+
+  /** The notes cell: the protocol's "translated" marker first, then the rater's own text. */
+  function notesCell(answer) {
+    const a = answer || {};
+    const text = typeof a.notes === "string" ? a.notes.trim() : "";
+    if (!a.translated) return text;
+    return text ? TRANSLATED + "; " + text : TRANSLATED;
+  }
+
+  /** Inverse of notesCell. */
+  function splitNotes(cell) {
+    const s = typeof cell === "string" ? cell : "";
+    if (s === TRANSLATED) return { translated: true, notes: "" };
+    if (s.startsWith(TRANSLATED + "; ")) return { translated: true, notes: s.slice(TRANSLATED.length + 2) };
+    return { translated: false, notes: s };
+  }
+
+  /** Quote only when needed, as Python's csv.QUOTE_MINIMAL does: a comma, a quote, CR or LF. */
+  function csvField(value) {
+    const s = value == null ? "" : String(value);
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+
+  /**
+   * The ratings file: a UTF-8 BOM, the header, then one line per row in sheet order, CRLF-terminated
+   * like Python's csv writer. cta_language is written only when call_to_action is "yes", so a stale
+   * language from an answer that was later changed never reaches the data.
+   */
+  function toCSV(rows, answers) {
+    const lines = [COLUMNS.join(",")];
+    for (const r of rows) {
+      const a = answers[r.row_id] || {};
+      const cells = [r.row_id, r.name, r.symbol, a.destination || "", a.call_to_action || "",
+        a.call_to_action === "yes" ? (a.cta_language || "") : "", a.purpose || "", notesCell(a)];
+      lines.push(cells.map(csvField).join(","));
+    }
+    return "﻿" + lines.join("\r\n") + "\r\n";
+  }
+
+  /** RFC 4180 parser: quoted fields, doubled quotes, CRLF or LF, newlines inside quotes, a BOM. */
+  function parseCSV(text) {
+    const s = text.charCodeAt(0) === 0xfeff ? text.slice(1) : text;
+    const rows = [];
+    let row = [];
+    let field = "";
+    let i = 0;
+    let quoted = false;
+    while (i < s.length) {
+      const c = s[i];
+      if (quoted) {
+        if (c === '"') {
+          if (s[i + 1] === '"') { field += '"'; i += 2; continue; }
+          quoted = false; i += 1; continue;
+        }
+        field += c; i += 1; continue;
+      }
+      if (c === '"' && field === "") { quoted = true; i += 1; continue; }
+      if (c === ",") { row.push(field); field = ""; i += 1; continue; }
+      if (c === "\r" || c === "\n") {
+        row.push(field); rows.push(row); row = []; field = "";
+        i += (c === "\r" && s[i + 1] === "\n") ? 2 : 1;
+        continue;
+      }
+      field += c; i += 1;
+    }
+    if (quoted) throw new Error("The file ends inside a quoted field, so it is incomplete.");
+    if (field !== "" || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  /**
+   * Answers from a saved ratings file, for resuming. Refuses a file from another sheet: the header
+   * must match, and every row's name and symbol must equal this sheet's exactly. Otherwise answers
+   * would be attached to the wrong strings. Values outside the vocabulary are dropped and counted,
+   * never guessed.
+   */
+  function answersFromCSV(text, rows) {
+    const table = parseCSV(text);
+    if (!table.length || table[0].join(",") !== COLUMNS.join(",")) {
+      throw new Error("This is not a ratings file for this study: its columns do not match.");
+    }
+    const byId = new Map(rows.map((r) => [r.row_id, r]));
+    const answers = {};
+    let dropped = 0;
+    for (const cells of table.slice(1)) {
+      if (cells.length === 1 && cells[0] === "") continue;
+      if (cells.length !== COLUMNS.length) throw new Error("A line in the file has the wrong number of columns.");
+      const rec = Object.fromEntries(COLUMNS.map((c, k) => [c, cells[k]]));
+      const row = byId.get(rec.row_id);
+      if (!row || row.name !== rec.name || row.symbol !== rec.symbol) {
+        throw new Error("This file belongs to a different sheet (row " + rec.row_id + " does not match).");
+      }
+      const a = {};
+      for (const key of ["destination", "call_to_action", "purpose"]) {
+        if (CHOICES[key].includes(rec[key])) a[key] = rec[key];
+        else if (rec[key] !== "") dropped += 1;
+      }
+      if (rec.cta_language !== "") {
+        if (validLanguage(rec.cta_language)) a.cta_language = rec.cta_language;
+        else dropped += 1;
+      }
+      Object.assign(a, splitNotes(rec.notes));
+      answers[rec.row_id] = a;
+    }
+    return { answers, dropped };
+  }
+
+  return {
+    COLUMNS, CHOICES, LANGUAGES, OTHER_PREFIX, TRANSLATED,
+    validLanguage, missing, isComplete, firstIncomplete, countComplete,
+    notesCell, splitNotes, csvField, toCSV, parseCSV, answersFromCSV,
+  };
+});
+
+</script>
+<script>
+(function () {
+  "use strict";
+  const DATA = JSON.parse(document.getElementById("study-data").textContent);
+  const ROWS = DATA.rows;
+  const P = DATA.protocol;
+  const META = DATA.meta;
+  const C = window.RaterCore;
+  const KEY = "token-text-study:" + META.sheet_sha256.slice(0, 12);
+  const LANG_NAMES = { en: "English", zh: "Chinese", ru: "Russian", ko: "Korean", ja: "Japanese", es: "Spanish", tr: "Turkish", vi: "Vietnamese" };
+  const $ = (id) => document.getElementById(id);
+  const downloadsReady = (window.claude && typeof window.claude.use === "function")
+    ? window.claude.use("downloads").catch(() => null) : Promise.resolve(null);
+
+  let state = { initials: "", index: 0, answers: {}, view: "start" };
+  let storageOK = true;
+
+  // ---------------------------------------------------------------- storage (this browser only)
+  function load() {
+    try { const raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
+  }
+  function persist() {
+    try { localStorage.setItem(KEY, JSON.stringify({ initials: state.initials, index: state.index, answers: state.answers })); storageOK = true; }
+    catch (e) { storageOK = false; }
+    $("storage-warning").hidden = storageOK;
+  }
+  function probeStorage() {
+    try { localStorage.setItem(KEY + ":probe", "1"); localStorage.removeItem(KEY + ":probe"); return true; } catch (e) { return false; }
+  }
+  let notesTimer = null;
+
+  // ---------------------------------------------------------------- safe text rendering
+  // Only **bold** and `code` from the protocol file. Token strings never pass through here:
+  // they are written with textContent alone, so nothing a contract chose can become markup.
+  function md(target, text) {
+    target.textContent = "";
+    const re = /(\*\*[^*]+\*\*|`[^`]+`)/g;
+    let last = 0, m;
+    while ((m = re.exec(text))) {
+      if (m.index > last) target.append(document.createTextNode(text.slice(last, m.index)));
+      const bold = m[0].startsWith("**");
+      const el = document.createElement(bold ? "strong" : "code");
+      el.textContent = bold ? m[0].slice(2, -2) : m[0].slice(1, -1);
+      target.append(el);
+      last = re.lastIndex;
+    }
+    if (last < text.length) target.append(document.createTextNode(text.slice(last)));
+  }
+  function showString(el, value) {
+    el.textContent = value === "" ? "(empty)" : value;
+    el.classList.toggle("empty", value === "");
+  }
+
+  // ---------------------------------------------------------------- start view
+  function buildStart() {
+    $("start-intro").textContent = "You will see " + ROWS.length + " rows, one at a time. Each shows the two texts a token contract reports about itself, its name and its symbol. Answer the questions for each row, then save your ratings file at the end. Your answers stay in this browser until then.";
+    md($("protocol-intro"), P.intro);
+    const ol = $("rules");
+    for (const rule of P.rules) {
+      const li = document.createElement("li");
+      const p = document.createElement("span");
+      md(p, rule.text);
+      li.append(p);
+      if (rule.sub.length) {
+        const ul = document.createElement("ul");
+        for (const s of rule.sub) { const sli = document.createElement("li"); md(sli, s); ul.append(sli); }
+        li.append(ul);
+      }
+      ol.append(li);
+    }
+    md($("separate"), P.separate.text);
+    for (const s of P.separate.bullets) { const li = document.createElement("li"); md(li, s); $("separate-list").append(li); }
+    md($("examples-caption"), P.examples.caption);
+    const t = $("examples");
+    const head = document.createElement("tr");
+    for (const h of P.examples.header) { const th = document.createElement("th"); th.textContent = h; head.append(th); }
+    t.append(head);
+    for (const row of P.examples.rows) {
+      const tr = document.createElement("tr");
+      row.forEach((cell, k) => { const td = document.createElement("td"); td.textContent = cell; if (k < 2) td.className = "str"; tr.append(td); });
+      t.append(tr);
+    }
+    $("meta").textContent = "Protocol v" + P.version + " · sheet " + META.sheet_sha256.slice(0, 8) + " · " + ROWS.length + " rows · answers are kept in this browser until you save the file";
+  }
+  function refreshStart() {
+    $("initials").value = state.initials;
+    const done = C.countComplete(ROWS, state.answers);
+    $("start-btn").textContent = done ? "Continue at row " + (state.index + 1) : "Start";
+    $("start-msg").textContent = done ? done + " of " + ROWS.length + " rows answered so far." : "";
+    $("clear-btn").hidden = Object.keys(state.answers).length === 0;
+  }
+  // Two clicks, because the viewer frame shows no confirm() dialog and this cannot be undone.
+  let clearArmed = null;
+  function onClear() {
+    const btn = $("clear-btn");
+    if (!clearArmed) {
+      btn.textContent = "Click again to delete " + C.countComplete(ROWS, state.answers) + " answered rows";
+      $("clear-msg").textContent = "This cannot be undone. Save a backup file first if you may need these answers.";
+      clearArmed = setTimeout(() => { clearArmed = null; btn.textContent = "Clear answers in this browser"; $("clear-msg").textContent = ""; }, 6000);
+      return;
+    }
+    clearTimeout(clearArmed);
+    clearArmed = null;
+    state.answers = {};
+    state.index = 0;
+    persist();
+    btn.textContent = "Clear answers in this browser";
+    refreshStart();
+    paintProgress();
+    $("clear-msg").textContent = "Cleared. This browser now holds no answers.";
+  }
+  function cleanInitials(v) { return (v || "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 6); }
+
+  // ---------------------------------------------------------------- questions
+  function optionLabel(field, value) {
+    if (field === "cta_language") {
+      if (value.startsWith(C.OTHER_PREFIX)) return "other";
+      return value;
+    }
+    return value;
+  }
+  function buildQuestions() {
+    for (const field of ["destination", "call_to_action", "cta_language", "purpose"]) {
+      const q = P.questions[field];
+      md($("q-" + field), q.text);
+      const box = $("opts-" + field);
+      for (const raw of q.values) {
+        const value = field === "cta_language" && raw.startsWith(C.OTHER_PREFIX) ? "other" : raw;
+        const label = document.createElement("label");
+        label.className = "opt";
+        const input = document.createElement("input");
+        input.type = "radio"; input.name = field; input.value = value; input.id = field + "-" + value.replace(/[^a-z]/g, "");
+        const span = document.createElement("span");
+        span.textContent = optionLabel(field, raw);
+        label.append(input, span);
+        if (field === "cta_language" && LANG_NAMES[value]) {
+          const small = document.createElement("small"); small.textContent = LANG_NAMES[value]; label.append(small);
+        }
+        box.append(label);
+        input.addEventListener("change", () => onChoice(field, value));
+      }
+    }
+    md($("q-notes"), P.questions.notes.text);
+  }
+  function current() { return ROWS[state.index]; }
+  function answerFor(id) { return state.answers[id] || (state.answers[id] = {}); }
+  function onChoice(field, value) {
+    const a = answerFor(current().row_id);
+    if (field === "cta_language") {
+      if (value === "other") { a.cta_language = C.OTHER_PREFIX + $("lang-other").value.trim(); $("lang-other").hidden = false; $("lang-other").focus(); }
+      else { a.cta_language = value; $("lang-other").hidden = true; }
+    } else {
+      a[field] = value;
+    }
+    persist();
+    paintChoices();
+  }
+  function paintChoices() {
+    const a = state.answers[current().row_id] || {};
+    const lang = a.cta_language || "";
+    const langChoice = lang.startsWith(C.OTHER_PREFIX) ? "other" : lang;
+    for (const field of ["destination", "call_to_action", "cta_language", "purpose"]) {
+      const chosen = field === "cta_language" ? langChoice : a[field];
+      for (const input of document.querySelectorAll('input[name="' + field + '"]')) {
+        input.checked = input.value === chosen;
+        input.parentElement.classList.toggle("is-on", input.checked);
+      }
+    }
+    $("fs-cta_language").hidden = a.call_to_action !== "yes";
+    $("lang-other").hidden = langChoice !== "other";
+    if (langChoice === "other" && document.activeElement !== $("lang-other")) $("lang-other").value = lang.slice(C.OTHER_PREFIX.length);
+    for (const fs of document.querySelectorAll("fieldset.missing")) {
+      if (!C.missing(a).includes(fs.id.slice(3))) fs.classList.remove("missing");
+    }
+    if (C.isComplete(a)) $("missing-msg").hidden = true;
+    paintProgress();
+  }
+  const FIELD_NAMES = { destination: "Destination", call_to_action: "Call to action", cta_language: "Language of the call to action", purpose: "Purpose" };
+
+  // ---------------------------------------------------------------- rating view
+  function paintRow() {
+    const r = current();
+    const a = state.answers[r.row_id] || {};
+    $("row-pos").textContent = "Row " + (state.index + 1) + " of " + ROWS.length;
+    $("row-id").textContent = r.row_id;
+    showString($("val-name"), r.name);
+    showString($("val-symbol"), r.symbol);
+    $("notes").value = a.notes || "";
+    $("translated").checked = !!a.translated;
+    $("missing-msg").hidden = true;
+    for (const fs of document.querySelectorAll("fieldset.missing")) fs.classList.remove("missing");
+    $("prev-btn").disabled = state.index === 0;
+    $("next-btn").textContent = state.index === ROWS.length - 1 ? "Finish" : "Next row";
+    paintChoices();
+  }
+  function paintProgress() {
+    const done = C.countComplete(ROWS, state.answers);
+    $("counter").textContent = done + " / " + ROWS.length + " answered";
+    $("progress-fill").style.width = (100 * done / ROWS.length).toFixed(2) + "%";
+  }
+  function go(index) {
+    state.index = Math.max(0, Math.min(ROWS.length - 1, index));
+    persist();
+    paintRow();
+    window.scrollTo({ top: 0 });
+  }
+  function next() {
+    const a = state.answers[current().row_id] || {};
+    const gaps = C.missing(a);
+    if (gaps.length) {
+      $("missing-msg").textContent = "Answer " + gaps.map((g) => FIELD_NAMES[g]).join(", ") + " before moving on. Use unclear if you cannot decide.";
+      $("missing-msg").hidden = false;
+      for (const g of gaps) $("fs-" + g).classList.add("missing");
+      const first = document.querySelector("#fs-" + gaps[0] + " input");
+      if (first) first.focus();
+      return;
+    }
+    if (state.index === ROWS.length - 1) { show("done"); return; }
+    go(state.index + 1);
+  }
+  function copyFrom(el, btn) {
+    const text = current()[el === $("val-name") ? "name" : "symbol"];
+    const flash = (msg) => { btn.textContent = msg; setTimeout(() => { btn.textContent = "Copy"; }, 1600); };
+    try {
+      navigator.clipboard.writeText(text).then(() => flash("Copied"), () => { selectNode(el); flash("Press Ctrl+C"); });
+    } catch (e) { selectNode(el); flash("Press Ctrl+C"); }
+  }
+  function selectNode(el) {
+    const range = document.createRange(); range.selectNodeContents(el);
+    const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+  }
+
+  // ---------------------------------------------------------------- finish view
+  function paintDone() {
+    const open = ROWS.filter((r) => !C.isComplete(state.answers[r.row_id]));
+    $("done-title").textContent = open.length ? open.length + " rows still to answer" : "All " + ROWS.length + " rows answered";
+    $("done-text").textContent = open.length
+      ? "You can save the file now and finish later, but please answer every row before sending it back."
+      : "Save your ratings file and send it back to the person who gave you this link.";
+    $("open-panel").hidden = open.length === 0;
+    const list = $("open-list");
+    list.textContent = "";
+    for (const r of open.slice(0, 40)) {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = r.row_id;
+      b.addEventListener("click", () => { show("rate"); go(ROWS.indexOf(r)); });
+      list.append(b);
+    }
+    if (open.length > 40) { const s = document.createElement("span"); s.className = "muted"; s.textContent = "and " + (open.length - 40) + " more"; list.append(s); }
+    $("save-msg").textContent = "";
+    $("fallback").hidden = true;
+  }
+  function fileName(partial) { return "ratings_" + (state.initials || "rater") + (partial ? "_partial" : "") + ".csv"; }
+  async function saveFile(partial, msgEl) {
+    const name = fileName(partial);
+    const csv = C.toCSV(ROWS, state.answers);
+    const downloads = await downloadsReady;
+    if (!downloads) { showFallback(name, csv); return; }
+    try {
+      await downloads.save({ filename: name, data: csv });
+      msgEl.textContent = partial ? "Backup saved as " + name + "." : "Saved as " + name + ". Send that file back to the person who gave you this link.";
+      msgEl.className = "ok";
+    } catch (e) {
+      const code = e && e.code;
+      if (code === "declined") { msgEl.textContent = "Not saved. Press the button again when you are ready."; msgEl.className = "muted"; }
+      else if (code === "rate_limited") { msgEl.textContent = "A save prompt is already open."; msgEl.className = "muted"; }
+      else showFallback(name, csv);
+    }
+  }
+  function showFallback(name, csv) {
+    if (state.view !== "done") show("done");
+    $("fallback").hidden = false;
+    $("fallback-name").textContent = name;
+    $("csv-text").value = csv.replace(/^﻿/, "");
+  }
+
+  // ---------------------------------------------------------------- views
+  function show(view) {
+    state.view = view;
+    $("view-start").hidden = view !== "start";
+    $("view-rate").hidden = view !== "rate";
+    $("view-done").hidden = view !== "done";
+    $("backup-btn").hidden = view === "start";
+    if (view === "start") refreshStart();
+    if (view === "rate") paintRow();
+    if (view === "done") paintDone();
+    paintProgress();
+    window.scrollTo({ top: 0 });
+  }
+
+  // ---------------------------------------------------------------- wiring
+  function wire() {
+    $("start-form").addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const ini = cleanInitials($("initials").value);
+      if (!ini) { $("start-msg").textContent = "Enter your initials first. They go into the name of your ratings file."; $("initials").focus(); return; }
+      state.initials = ini;
+      persist();
+      show("rate");
+    });
+    $("resume-file").addEventListener("change", () => {
+      const f = $("resume-file").files && $("resume-file").files[0];
+      if (!f) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const got = C.answersFromCSV(String(reader.result), ROWS);
+          state.answers = got.answers;
+          const m = f.name.match(/^ratings_([A-Z]{1,6})/);
+          if (m && !state.initials) state.initials = m[1];
+          const open = C.firstIncomplete(ROWS, state.answers);
+          state.index = open === -1 ? ROWS.length - 1 : open;
+          persist();
+          refreshStart();
+          $("resume-msg").textContent = "Loaded " + C.countComplete(ROWS, state.answers) + " answered rows from " + f.name + (got.dropped ? " (" + got.dropped + " unreadable answers left blank)." : ".");
+        } catch (e) {
+          $("resume-msg").textContent = e.message;
+        }
+      };
+      reader.onerror = () => { $("resume-msg").textContent = "The file could not be read."; };
+      reader.readAsText(f);
+    });
+    $("clear-btn").addEventListener("click", onClear);
+    $("copy-name").addEventListener("click", () => copyFrom($("val-name"), $("copy-name")));
+    $("copy-symbol").addEventListener("click", () => copyFrom($("val-symbol"), $("copy-symbol")));
+    $("lang-other").addEventListener("input", () => {
+      const a = answerFor(current().row_id);
+      a.cta_language = C.OTHER_PREFIX + $("lang-other").value.trim();
+      persist();
+      paintChoices();
+    });
+    $("notes").addEventListener("input", () => {
+      const a = answerFor(current().row_id);
+      a.notes = $("notes").value;
+      clearTimeout(notesTimer);
+      notesTimer = setTimeout(persist, 300);
+    });
+    $("translated").addEventListener("change", () => { answerFor(current().row_id).translated = $("translated").checked; persist(); });
+    $("prev-btn").addEventListener("click", () => go(state.index - 1));
+    $("next-btn").addEventListener("click", next);
+    $("goto-btn").addEventListener("click", () => {
+      const n = parseInt($("goto-input").value, 10);
+      if (Number.isInteger(n) && n >= 1 && n <= ROWS.length) { go(n - 1); $("goto-input").value = ""; }
+    });
+    $("open-btn").addEventListener("click", () => { const k = C.firstIncomplete(ROWS, state.answers); if (k === -1) show("done"); else go(k); });
+    $("finish-btn").addEventListener("click", () => show("done"));
+    $("back-btn").addEventListener("click", () => show("rate"));
+    $("save-btn").addEventListener("click", () => saveFile(false, $("save-msg")));
+    $("backup-btn").addEventListener("click", () => saveFile(true, state.view === "done" ? $("save-msg") : $("bar-msg")));
+    $("copy-csv").addEventListener("click", () => {
+      const text = $("csv-text").value;
+      try {
+        navigator.clipboard.writeText(text).then(() => { $("copy-msg").textContent = "Copied."; },
+          () => { $("csv-text").select(); $("copy-msg").textContent = "Selected. Press Ctrl+C (Cmd+C on a Mac)."; });
+      } catch (e) { $("csv-text").select(); $("copy-msg").textContent = "Selected. Press Ctrl+C (Cmd+C on a Mac)."; }
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (state.view !== "rate" || ev.key !== "Enter" || ev.isComposing) return;
+      const t = ev.target;
+      if (t && (t.tagName === "TEXTAREA" || (t.tagName === "INPUT" && t.type === "text") || t.tagName === "BUTTON")) return;
+      ev.preventDefault();
+      next();
+    });
+  }
+
+  // ---------------------------------------------------------------- boot
+  function start(snapshot) {
+    storageOK = probeStorage();
+    $("storage-warning").hidden = storageOK;
+    const saved = (snapshot && snapshot.answers) ? snapshot : load();
+    if (saved && saved.answers && typeof saved.answers === "object") {
+      state.answers = saved.answers;
+      state.initials = cleanInitials(saved.initials);
+      state.index = Number.isInteger(saved.index) ? Math.max(0, Math.min(ROWS.length - 1, saved.index)) : 0;
+    }
+    buildStart();
+    buildQuestions();
+    wire();
+    show("start");
+  }
+  if (window.claude && window.claude.hot && typeof window.claude.hot.snapshot === "function") {
+    window.claude.hot.snapshot(() => ({ initials: state.initials, index: state.index, answers: state.answers }));
+  }
+  if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start);
+  else start((window.claude && window.claude.hot && window.claude.hot.data) || {});
+})();
+</script>

@@ -1,0 +1,16 @@
+{
+ "blocks": {
+  "978873": {
+   "hash": "000000000000000000002936606440be7df17de6ff212e96a419ba3c624ceb4e",
+   "merkle_root": "b577ad61ec40acfb38f087bc2ae868559637899c302ef4161ede30b2a96a573f",
+   "time_utc": "2026-12-05T10:59:13Z"
+  },
+  "978874": {
+   "hash": "00000000000000000000a177c1aa8b5e74364c50da5b8673a8c1f56de4776564",
+   "merkle_root": "5dc1b6742757d7a0e10d92e8781e00375429b4cfcc98a4da79d250c306ca33b4",
+   "time_utc": "2026-12-05T11:03:08Z"
+  }
+ },
+ "note": "looked up by scripts/describe_design.py --lookup",
+ "source": "https://blockstream.info/api"
+}

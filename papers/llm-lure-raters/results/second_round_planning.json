@@ -1,0 +1,71 @@
+{
+ "assumption": "no lure among the added random rows, except in the column that says one is; rows spread by raising the lowest sampling fraction first; reference label with the tie-breaker",
+ "confidence": 0.95,
+ "unflagged_band": {
+  "by_budget": [
+   {
+    "added_random_rows": 0,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": null,
+    "exact_upper_bound_if_none_is_a_lure": 279,
+    "lowest_sampling_fraction_after": 0.00847457627118644,
+    "recall_if_band_at_that_bound": 0.7395500989459229,
+    "strata_receiving_rows": 0
+   },
+   {
+    "added_random_rows": 50,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 138,
+    "exact_upper_bound_if_none_is_a_lure": 69,
+    "lowest_sampling_fraction_after": 0.04076086956521739,
+    "recall_if_band_at_that_bound": 0.8998083632253943,
+    "strata_receiving_rows": 5
+   },
+   {
+    "added_random_rows": 100,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 96,
+    "exact_upper_bound_if_none_is_a_lure": 49,
+    "lowest_sampling_fraction_after": 0.057971014492753624,
+    "recall_if_band_at_that_bound": 0.9187697556570167,
+    "strata_receiving_rows": 9
+   },
+   {
+    "added_random_rows": 150,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 76,
+    "exact_upper_bound_if_none_is_a_lure": 38,
+    "lowest_sampling_fraction_after": 0.0728862973760933,
+    "recall_if_band_at_that_bound": 0.9295431472081218,
+    "strata_receiving_rows": 9
+   },
+   {
+    "added_random_rows": 200,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 64,
+    "exact_upper_bound_if_none_is_a_lure": 33,
+    "lowest_sampling_fraction_after": 0.08551483420593368,
+    "recall_if_band_at_that_bound": 0.9345241132942077,
+    "strata_receiving_rows": 13
+   },
+   {
+    "added_random_rows": 250,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 56,
+    "exact_upper_bound_if_none_is_a_lure": 28,
+    "lowest_sampling_fraction_after": 0.09765625,
+    "recall_if_band_at_that_bound": 0.9395587480759364,
+    "strata_receiving_rows": 13
+   },
+   {
+    "added_random_rows": 300,
+    "conservative_upper_bound_if_one_added_row_is_a_lure": 50,
+    "exact_upper_bound_if_none_is_a_lure": 25,
+    "lowest_sampling_fraction_after": 0.10869565217391304,
+    "recall_if_band_at_that_bound": 0.9426056519277295,
+    "strata_receiving_rows": 14
+   }
+  ],
+  "contracts": 4600,
+  "labelled_rows_now": 231
+ },
+ "weak_band": {
+  "contracts": 142,
+  "contracts_not_yet_sampled": 73,
+  "sampled_rows_now": 69
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "round": "second human round, docs/PREREG.md section 6",
+ "recorded_utc": "2026-12-12T11:22Z",
+ "ids": "neutral; no rater is named or identified by initials in this record",
+ "raters": [
+  {
+   "id": "P1",
+   "tier": "pair",
+   "author": false,
+   "sheet_sha256": "b00fce4f5b824dbc6b332fc43c5f3f2ca76860a70feeaf21cf65881885161edb",
+   "received_utc": "2026-12-12T11:20Z",
+   "minutes_reported": 50,
+   "note": "tier recorded after this sheet had been opened: it arrived without a stated rater, and the initials in its file name were not the rater's own; the tier was stated by the corresponding author from who rated it, not from its answers"
+  },
+  {
+   "id": "P2",
+   "tier": "pair",
+   "author": false,
+   "sheet_sha256": "495399432e924be864436446162c8f7a0ffa593ff34872f1dc94a30d733f4c23",
+   "received_utc": "2026-12-12T12:34Z",
+   "minutes_reported": 40,
+   "note": "tier recorded before this sheet arrived; the message that carried the sheet stated the same tier",
+   "minutes_note": "reported on 12 December, after the analysis of record had been run (about 40 minutes); not an input of any analysis"
+  },
+  {
+   "id": "T",
+   "tier": "tie-breaker",
+   "author": true,
+   "sheet_sha256": "fcbb3288126d981ecb096a813e7a86f2f0d9ab126473ab9cde41c6933fc992a6",
+   "received_utc": "2026-12-12T15:21Z",
+   "minutes_reported": 40,
+   "note": "tier recorded before this sheet arrived; blind to model answers, panel votes, development and seed reports until hand-in",
+   "minutes_note": "reported on 12 December, after the analysis of record had been run (about 40 minutes); not an input of any analysis",
+   "blindness_note": "stated by the corresponding author on 12 December, after hand-in: the tie-breaker saw no model answer, no panel vote, no development or seed report and no answer of the pair before handing in the sheet"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "models": {
+  "deepseek-r1:32b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "gemma4:31b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "mlx",
+   "same_content": 15,
+   "same_thinking": 0
+  },
+  "gpt-oss:20b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "llamacpp",
+   "same_content": 20,
+   "same_thinking": 1
+  },
+  "granite4.1:30b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "llama3.3:70b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "llama4:16x17b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "mistral-small3.1:24b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "mistral-small3.2:24b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "nemotron-3.5-lightning:30b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "mlx",
+   "same_content": 12,
+   "same_thinking": 0
+  },
+  "qwen3.6:27b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "",
+   "same_content": 20,
+   "same_thinking": 20
+  },
+  "qwen3.8:27b": {
+   "errors": 0,
+   "requests": 20,
+   "runner": "mlx",
+   "same_content": 15,
+   "same_thinking": 0
+  }
+ },
+ "note": "development rows only; registration item 3a"
+}

@@ -1,0 +1,25 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "119c8821d9693acf80cd1f06a2f2f5daeaf00630",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/comparators.py": "73aa8bdf88f73311f16467c9a9b6f1d89ec6a9766f36e3c9bd07b27dbccc3d24",
+  "papers/llm-lure-raters/llr/estimators.py": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+  "papers/llm-lure-raters/llr/exact_bound.py": "d0c912ff270ebf0bd906ac652ed595313c24b0d29d98775290fc87ef95e7f5f4",
+  "papers/llm-lure-raters/llr/frame.py": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+  "papers/llm-lure-raters/llr/posthoc_exact.py": "1c0eeb6fa65a5405023b66d0388e8ae83fd0d97f8784b75e20f950b26c1ef8fd",
+  "papers/llm-lure-raters/llr/posthoc_rounds_exact.py": "5c631f66a61b368c1d60f8ee91b475cd51f5d4ee48adb8ba819cfaedaa8d5161",
+  "papers/llm-lure-raters/llr/second_analysis.py": "5c125d041e13c6eb7f472936d7b9da045e1ea4b0eca5c1494ad27c835c42919f",
+  "papers/llm-lure-raters/llr/simulation.py": "74a095417ddcb0159bc93fc01d2b876147e14c4478f63b1d1e198f1d041352af",
+  "papers/llm-lure-raters/scripts/analyse_second_round.py": "dc94352ed358c12a22c194491b329c0cc5f0c8b32dae1cd976ec0300b0b5b1b5",
+  "papers/llm-lure-raters/scripts/posthoc_comparators.py": "13583cfeeb87fccad93736a9992858d940c68854a94140eaec9ce040403d2cc1",
+  "papers/llm-lure-raters/scripts/simulate_design.py": "6ad42d5f474b28f40961ce8f9c0f8a1c08aa11df32419d0f8a8de3831c73814b"
+ },
+ "inputs_sha256": {
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "results/design_simulation.json": "bf0184f5901f641a3b039e9bd8d971cbc50f99d44a3a64b4b30b2f6c9ecda0c6"
+ },
+ "note": "Post hoc analysis P8 (docs/DEVIATIONS.md), not a registered analysis. A Bonferroni combination of exact per-stratum bounds beside the bound of record, in the simulation of P5 (same band, cells, seed and replicates).",
+ "producer": "papers/llm-lure-raters/scripts/posthoc_comparators.py",
+ "seconds": 160.1,
+ "trial": false
+}

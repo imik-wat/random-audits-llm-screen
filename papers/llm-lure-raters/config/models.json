@@ -1,0 +1,167 @@
+{
+ "excluded": {
+  "qwen3.8:27b-mtp-q4_K_M": "second quantisation of a model that is included under its default tag"
+ },
+ "identity": "served_manifest_sha256 is the digest the pinned server reports and the runner checks; legacy_manifest_sha256 is the per-tag manifest file, which the first inventory (2026-11-18) recorded as manifest_sha256",
+ "models": {
+  "deepseek-r1:32b": {
+   "config_digest": "sha256:c7f3ea903b50b3c9a42221b265ade4375d1bb5e3b6b6731488712886a8c41ff0",
+   "default_params": {
+    "stop": [
+     "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+     "<\uff5cend\u2581of\u2581sentence\uff5c>",
+     "<\uff5cUser\uff5c>",
+     "<\uff5cAssistant\uff5c>"
+    ]
+   },
+   "format": "",
+   "layer_bytes": 19851337321,
+   "layers": 4,
+   "legacy_manifest_sha256": "901e4679cfde16c57f71a4b9756fda0959ef82ce1df104cea5d2b91b83cb35e1",
+   "runner": "",
+   "served_manifest_sha256": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c"
+  },
+  "gemma4:31b": {
+   "config_digest": "sha256:b72c5344f12daafb8d8706bd78268903363f8d7a30e16b40ffc16bc0e8b8a4c3",
+   "default_params": {
+    "temperature": 1,
+    "top_k": 64,
+    "top_p": 0.95
+   },
+   "format": "safetensors",
+   "layer_bytes": 19424434468,
+   "layers": 1248,
+   "legacy_manifest_sha256": "275d14d46a0b26216c78de5f8e91f264fec5d506cb44d4feff6f0e22127febc4",
+   "runner": "mlx",
+   "served_manifest_sha256": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49"
+  },
+  "gpt-oss:20b": {
+   "config_digest": "sha256:e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038",
+   "default_params": {
+    "temperature": 1
+   },
+   "format": "gguf",
+   "layer_bytes": 13793441427,
+   "layers": 4,
+   "legacy_manifest_sha256": "a0b38d0b19f7c5dd3589e5e6598edfed41c81969d73f9e4774011c1328e9dad8",
+   "runner": "llamacpp",
+   "served_manifest_sha256": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe"
+  },
+  "granite4.1:30b": {
+   "config_digest": "sha256:b3d67cae8cf7a6ffd6001c3e4620745c1a3eb793f8748c8a261a5e31f14fd33e",
+   "default_params": null,
+   "format": "",
+   "layer_bytes": 17490258936,
+   "layers": 3,
+   "legacy_manifest_sha256": "546c1c5748231105ef425e2a165747f95ee2736affbe71f97c7b87ec7f6997c1",
+   "runner": "",
+   "served_manifest_sha256": "3f3e5df8a021439fd6f867a0e526bdc303cac79c811201cb6bac193298cb9fcd"
+  },
+  "llama3.3:70b": {
+   "config_digest": "sha256:c7091aa45e9be6c15e1e5c8d5489d47f18183bf5077b3d3697924e1d18ad1b2a",
+   "default_params": {
+    "stop": [
+     "<|start_header_id|>",
+     "<|end_header_id|>",
+     "<|eot_id|>"
+    ]
+   },
+   "format": "",
+   "layer_bytes": 42520413354,
+   "layers": 5,
+   "legacy_manifest_sha256": "ffea59b27f0f5f05132ddb5795c520120ba77d9974979bb11947a576af02addb",
+   "runner": "",
+   "served_manifest_sha256": "a6eb4748fd2990ad2952b2335a95a7f952d1a06119a0aa6a2df6cd052a93a3fa"
+  },
+  "llama4:16x17b": {
+   "config_digest": "sha256:f7ce8f326f5d258f1cb6a21e5f5fed318d8e0d56151a8ed406a6b410e320f53c",
+   "default_params": {
+    "stop": [
+     "<|eom|>"
+    ]
+   },
+   "format": "",
+   "layer_bytes": 67436861440,
+   "layers": 12,
+   "legacy_manifest_sha256": "fae900f97698a5fe1f2f98c7d1feaf17e93d67e214acc8b1d232d885c2dbbcbc",
+   "runner": "",
+   "served_manifest_sha256": "bf31604e25c25d964e250bcf28a82bfbdbe88af5f236257fabb27629bb24c7f3"
+  },
+  "mistral-small3.1:24b": {
+   "config_digest": "sha256:9b6ac0d4e97e3f367b82ed5271ce22f33b7083a14907fdd839673bb85eb356c6",
+   "default_params": {
+    "num_ctx": 4096
+   },
+   "format": "",
+   "layer_bytes": 15486898622,
+   "layers": 4,
+   "legacy_manifest_sha256": "df62f987a8da262b5fb6b68af9f4a7d4ed6f3a059b7bffd5bc3be5d6092aed7c",
+   "runner": "",
+   "served_manifest_sha256": "b9aaf0c2586a8ed8105feab808c0f034bd4d346203822f048e2366165a13f4ea"
+  },
+  "mistral-small3.2:24b": {
+   "config_digest": "sha256:7ae301728ba8f217be575419ca950190a4d43cfa293ffa9732ce6eb6498d7f6d",
+   "default_params": {
+    "temperature": 0.15
+   },
+   "format": "",
+   "layer_bytes": 15177384294,
+   "layers": 5,
+   "legacy_manifest_sha256": "af88e9e6f4aa6bb56fee02aeb770e43b4df6032e524ff4bcecd8a94526a7aeba",
+   "runner": "",
+   "served_manifest_sha256": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b"
+  },
+  "nemotron-3.5-lightning:30b": {
+   "config_digest": "sha256:4888787ba64ca62b8d4bf51d8b73a2c934278610b2a5d23853dee0e5be814116",
+   "default_params": {
+    "temperature": 1,
+    "top_p": 0.95
+   },
+   "format": "safetensors",
+   "layer_bytes": 19072744340,
+   "layers": 6537,
+   "legacy_manifest_sha256": "9110ce53eebb26a6eee1e7d34697797b61a05dc5f284085bf298b6271213153c",
+   "runner": "mlx",
+   "served_manifest_sha256": "29a422b3cf50ca834b9c81222c565529c96305c5cbe2422aba1d73af088a6f34"
+  },
+  "qwen3.6:27b": {
+   "config_digest": "sha256:728c795c776272002ed455cf94ef825cbbe4cc04c9a925a1a78933bbf0c2b63b",
+   "default_params": {
+    "min_p": 0,
+    "presence_penalty": 1.5,
+    "repeat_penalty": 1,
+    "temperature": 1,
+    "top_k": 20,
+    "top_p": 0.95
+   },
+   "format": "",
+   "layer_bytes": 17420432283,
+   "layers": 3,
+   "legacy_manifest_sha256": "a50eda8ed977ab48a12431878896b27ffd5cef552c17af3317d9623b939a7f1e",
+   "runner": "",
+   "served_manifest_sha256": "a50eda8ed977ab48a12431878896b27ffd5cef552c17af3317d9623b939a7f1e"
+  },
+  "qwen3.8:27b": {
+   "config_digest": "sha256:25a98d24af806ec8c25c21df601953c6a42f154dfcd8637bc82ec581f1c849aa",
+   "default_params": {
+    "min_p": 0,
+    "presence_penalty": 0,
+    "repeat_penalty": 1,
+    "temperature": 1,
+    "top_k": 20,
+    "top_p": 0.95
+   },
+   "format": "safetensors",
+   "layer_bytes": 18174721596,
+   "layers": 1209,
+   "legacy_manifest_sha256": "b3f6f186092bf21a84c443c0e8c5069a8e4accb2b6b7a7b20baf9180d0ff0f11",
+   "runner": "mlx",
+   "served_manifest_sha256": "47951e4a666180bc2aedfc93c169472f2de783696fe196efbf063f5730ecf163"
+  }
+ },
+ "rule": "every model in the local store, one tag per model; tags listed under 'excluded' are left out for the reason given",
+ "server": {
+  "binary_sha256": "3501c7c3d9885269fb5b3d141a0a3789e868f6ad15150d4a07b195965be33a5d",
+  "runtime_version": "0.40.5"
+ }
+}

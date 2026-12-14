@@ -1,0 +1,13 @@
+Data licence
+
+The data files of this release (papers/llm-lure-raters/data/, the result files and manifests under
+papers/llm-lure-raters/results/, and the run records under runs/) are licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Kamil Kaczyński and Aleksander Wiącek
+
+Token names and symbols in these files were written by third parties (many of them attackers); they
+are reproduced as observed on chain, as data for research.
+
+The code, documents and other files are licensed under the MIT licence (LICENSE).

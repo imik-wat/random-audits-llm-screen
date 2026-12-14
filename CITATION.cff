@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the paper."
+title: "Exact Bounds on Missed Detections from Random Human Audits with a Language-Model Screen: release"
+type: dataset
+license:
+  - MIT
+  - CC-BY-4.0
+version: "1.0.0"
+repository-code: "https://github.com/imik-wat/random-audits-llm-screen"
+authors:
+  - family-names: "Kaczyński"
+    given-names: "Kamil"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0000-0002-8540-5538"
+  - family-names: "Wiącek"
+    given-names: "Aleksander"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0009-0005-7652-338X"
+preferred-citation:
+  type: conference-paper
+  title: "Exact Bounds on Missed Detections from Random Human Audits with a Language-Model Screen"
+  authors:
+    - family-names: "Kaczyński"
+      given-names: "Kamil"
+      affiliation: "Military University of Technology, Warsaw, Poland"
+      orcid: "https://orcid.org/0000-0002-8540-5538"
+    - family-names: "Wiącek"
+      given-names: "Aleksander"
+      affiliation: "Military University of Technology, Warsaw, Poland"
+      orcid: "https://orcid.org/0009-0005-7652-338X"
+  conference:
+    name: "International Conference on Computational Science (ICCS 2027)"
+  status: submitted

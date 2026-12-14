@@ -1,0 +1,16 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "1ab8361311edabc0221b87308bc402a676204fc6",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/registry_dates.py": "c70d071362a83c6866dc7adcd5dc0aaddd2bcfd25c5c7759bd8cc444c3aa5f78",
+  "papers/llm-lure-raters/scripts/registry_dates.py": "05b82e1da319a27acb8c0d01afdff8a1fb48e1753b5ae96f2cee02cc6789bd3a"
+ },
+ "inputs_sha256": {
+  "config/model_publication.json": "4bc83d93c4dc8371db2d1522d69fb94e99832ee495bc34cdfd602495687e8825",
+  "config/models.json": "b9467090bf70025c72d8f149c6e3b0465ae9db14958fe83febc979be5bd20167",
+  "config/registry_manifests.json": "b6efe9e0ac93fa98aff3599fbedde77b7e92a80c52a418fc7eeea68a453264a1",
+  "results/development_report.json": "ce07e1214292f2ade394fd7fc873d63ca3eb0e46b737b512c2fe03b1a153bc35"
+ },
+ "note": "Post hoc P11 (docs/DEVIATIONS.md). Push times of the registry's manifests with the digest that was served; not a statement about training data beyond the order of the dates. Not a registered analysis.",
+ "producer": "papers/llm-lure-raters/scripts/registry_dates.py"
+}

@@ -1,0 +1,25 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "b4bf3fcc6cd4af84075304cea505984724eacb79",
+ "code_equals_branch": true,
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/frame.py": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+  "papers/llm-lure-raters/llr/release.py": "95821e21f0dabd71e5138d7c8f719bba537dc1769b39f6c65fc6f520b12ea9c5",
+  "papers/llm-lure-raters/llr/second_description.py": "6e66d2cc3a8c2d55b7f9423688c84635fd6d636c008a1bbc6e784bbd610d6fe2",
+  "papers/llm-lure-raters/llr/second_round.py": "3c872b6f3a8b013fbab0263dadd1bc2ea3d4eb47dfeabad7cb13fafea07bdb48",
+  "papers/llm-lure-raters/scripts/analyse_second_round.py": "dc94352ed358c12a22c194491b329c0cc5f0c8b32dae1cd976ec0300b0b5b1b5",
+  "papers/llm-lure-raters/scripts/describe_second_round.py": "767fb17c737d70a87cd572c8540d9c32c60fe2270d35138fb4e9ea769bc1e8c6"
+ },
+ "inputs_sha256": {
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "results/second_round.manifest.json": "92e4bbd6974efb45c71f6e3c5e3d1372fa8a633e1082467a07861db053683a08",
+  "results/second_round_tiers.json": "a6ca6ed98308278366e08a21fa10bd505e326fc68c0b4ae81f7c9f29173e3bfc",
+  "returned:P1": "b00fce4f5b824dbc6b332fc43c5f3f2ca76860a70feeaf21cf65881885161edb",
+  "returned:P2": "495399432e924be864436446162c8f7a0ffa593ff34872f1dc94a30d733f4c23",
+  "returned:T": "2476944fc04e671a15b0842b58c3344202eb494c9b02482e03ef01be6da62055",
+  "runs:second_round/key.json": "47fab2812311ad8bee1a4290cb91217393104d0587906ab8413171ac7b005065",
+  "runs:second_round/sample_blinded.csv": "43e732a2e038c1cdd56bee8d0d55b8918aa330a1b607b7f2949675e7bd4d8043"
+ },
+ "note": "description added after the registered analyses B1 to B5 had been run and their result seen; not a registered analysis; counts only",
+ "producer": "papers/llm-lure-raters/scripts/describe_second_round.py"
+}

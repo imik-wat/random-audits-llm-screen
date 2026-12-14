@@ -1,0 +1,20 @@
+{
+ "frame_sha256": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+ "inputs_sha256": {
+  "release:analysis/config/token_metadata.json": "fdd3c067246ffa5088b596f307d0679f71f6d844418e74f5cf5ef48f7cd13a0c",
+  "release:analysis/src/metadata_lure.py": "1ca8089859254f23b865717a929d69a94fa9acf6a7101d6543fbf3a628cc3b16",
+  "release:papers/lure-broadcast/data/token_metadata_arbitrum-one.json": "ffbd25895640d9e7be95c95cf71dc517448e2bf9b281bee686144a9757c54c2f",
+  "release:papers/lure-broadcast/data/token_metadata_optimism.json": "a2ba14f44a11edd675c6aec8a97edf337a43b678de576ba9eb95071898fbfa9a",
+  "release:papers/lure-broadcast/data/token_metadata_polygon-zkevm.json": "0deeed5dbe96f8f1fb34bdd8fd5ad1e41bf5f947a56132d996e0800c3a789f6c",
+  "release:papers/lure-broadcast/data/token_metadata_zksync-era.json": "04a1ce7faae7871d4e19c4735096e8dff947e2af3a1b644b1d311b61e3b3cfa1",
+  "release:papers/lure-broadcast/results/annotation/base_answer_key.json": "85364bee58a2c66ce66aa936224a4094b7120a2c4ffbe65b0da3396cdcb6c995",
+  "release:papers/lure-broadcast/results/annotation_v2/answer_key.json": "fa9883ab582989575c24a25b370a4735250306b98c5c530a1a4939241843b69d",
+  "release:papers/lure-broadcast/results/polygon-zkevm_token_volumes.csv": "235f9242e2e62952910d7a9ab0b67d4d7c3e595ac317eb02f13b3654bad5bf02",
+  "repository:results/arbitrum-one_token_volumes.csv": "28ef7f0965987a9d2d7c888bab1dde33d54d45170e8b520f281217afacdde925",
+  "repository:results/base_token_volumes.csv": "3fedbb3f7479c2ca489585630d91571d771bcf25f9a2c0842754906a57cd036e",
+  "repository:results/optimism_token_volumes.csv": "60c80245bf3a3cf1e8b3a61a420cdd8742e3d3f14b9cdd987df1d94b1f90e1cb",
+  "repository:results/zksync-era_token_volumes.csv": "df785a612182df4693be1f85cc3dd551ae67580ecb9d4c54084a24b83efac5b9"
+ },
+ "note": "rank files of four chains are not part of the public release of the earlier study and were read from this repository",
+ "producer": "papers/llm-lure-raters/scripts/build_frame.py"
+}

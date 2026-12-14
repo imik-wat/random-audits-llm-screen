@@ -1,0 +1,208 @@
+{
+ "measures": {
+  "call_to_action": {
+   "humans": {
+    "highest": 0.862686567164179,
+    "lowest": 0.6812749003984063,
+    "lowest_pair": "R2~R3",
+    "pairs": {
+     "R1~R2": {
+      "interval": [
+       0.8173943173943176,
+       0.9049712497270544
+      ],
+      "kappa": 0.862686567164179,
+      "rows": 408
+     },
+     "R1~R3": {
+      "interval": [
+       0.7015136226034308,
+       0.7943548387096775
+      ],
+      "kappa": 0.7476808905380333,
+      "rows": 408
+     },
+     "R2~R3": {
+      "interval": [
+       0.6308265039683566,
+       0.7326693749180972
+      ],
+      "kappa": 0.6812749003984063,
+      "rows": 408
+     }
+    }
+   },
+   "rule": {
+    "difference_from_lowest_pair": 0.042632606927549666,
+    "difference_interval": [
+     -0.009258449850237382,
+     0.09278189238496126
+    ],
+    "mean_interval": [
+     0.6931575608931685,
+     0.7560459690055712
+    ],
+    "mean_kappa": 0.723907507325956,
+    "per_rater": {
+     "R1": {
+      "kappa": 0.7553756847355082,
+      "rows": 408
+     },
+     "R2": {
+      "kappa": 0.8029850746268655,
+      "rows": 408
+     },
+     "R3": {
+      "kappa": 0.6133617626154939,
+      "rows": 408
+     }
+    },
+    "reading": "inside the human range"
+   },
+   "rule_answers": {
+    "no": 277,
+    "yes": 131
+   }
+  },
+  "derived": {
+   "humans": {
+    "highest": 0.941840490797546,
+    "lowest": 0.8091473552064602,
+    "lowest_pair": "R2~R3",
+    "pairs": {
+     "R1~R2": {
+      "interval": [
+       0.9033577305701165,
+       0.9742625607779579
+      ],
+      "kappa": 0.941840490797546,
+      "rows": 395
+     },
+     "R1~R3": {
+      "interval": [
+       0.8552469558079081,
+       0.9349584803449873
+      ],
+      "kappa": 0.8961149547631718,
+      "rows": 366
+     },
+     "R2~R3": {
+      "interval": [
+       0.7607484350278598,
+       0.8577702821404728
+      ],
+      "kappa": 0.8091473552064602,
+      "rows": 375
+     }
+    }
+   },
+   "rule": {
+    "difference_from_lowest_pair": 0.10811267186147855,
+    "difference_interval": [
+     0.0709405319781512,
+     0.14399144194044644
+    ],
+    "mean_interval": [
+     0.8961357453635589,
+     0.9382697857921238
+    ],
+    "mean_kappa": 0.9172600270679387,
+    "per_rater": {
+     "R1": {
+      "kappa": 0.9680549939344927,
+      "rows": 395
+     },
+     "R2": {
+      "kappa": 0.9417475728155339,
+      "rows": 408
+     },
+     "R3": {
+      "kappa": 0.84197751445379,
+      "rows": 375
+     }
+    },
+    "reading": "inside the human range"
+   },
+   "rule_answers": {
+    "False": 303,
+    "True": 105
+   }
+  },
+  "destination": {
+   "humans": {
+    "highest": 0.8823529411764706,
+    "lowest": 0.7466788500738034,
+    "lowest_pair": "R1~R3",
+    "pairs": {
+     "R1~R2": {
+      "interval": [
+       0.8452767025839524,
+       0.9184282781968918
+      ],
+      "kappa": 0.8823529411764706,
+      "rows": 408
+     },
+     "R1~R3": {
+      "interval": [
+       0.6990040575433419,
+       0.7949159844894442
+      ],
+      "kappa": 0.7466788500738034,
+      "rows": 408
+     },
+     "R2~R3": {
+      "interval": [
+       0.7309594460929774,
+       0.8255174604726179
+      ],
+      "kappa": 0.7778100493755444,
+      "rows": 408
+     }
+    }
+   },
+   "rule": {
+    "difference_from_lowest_pair": 0.11974074805790558,
+    "difference_interval": [
+     0.08749931067838412,
+     0.15382209802770108
+    ],
+    "mean_interval": [
+     0.8404044850981246,
+     0.8921613039388488
+    ],
+    "mean_kappa": 0.866419598131709,
+    "per_rater": {
+     "R1": {
+      "kappa": 0.968586387434555,
+      "rows": 408
+     },
+     "R2": {
+      "kappa": 0.8914431673052362,
+      "rows": 408
+     },
+     "R3": {
+      "kappa": 0.7392292396553356,
+      "rows": 408
+     }
+    },
+    "reading": "inside the human range"
+   },
+   "rule_answers": {
+    "no": 260,
+    "yes": 148
+   }
+  }
+ },
+ "not_assessed": [
+  "purpose"
+ ],
+ "note": "Post hoc analysis P2 (docs/DEVIATIONS.md): the released rule scored as a rater with the statistics of A1. Not a registered analysis.",
+ "rows": 408,
+ "settings": {
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20270120,
+  "confidence": 0.95
+ },
+ "strata": 48,
+ "trial": false
+}

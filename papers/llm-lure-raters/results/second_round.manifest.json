@@ -1,0 +1,52 @@
+{
+ "h_size": 14,
+ "inputs_sha256": {
+  "config/models.json": "b9467090bf70025c72d8f149c6e3b0465ae9db14958fe83febc979be5bd20167",
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "episodes:frame/gemma4_31b": "3d4b6fbc1918a5c1bf3189b32b85814f302ee5b733c7bd95544d02dc7bae2931",
+  "episodes:frame/gpt-oss_20b": "4495652d8bbc5b64811bccb4c5aa7ac428f51a8ee8b4cce75f7152317132317c",
+  "episodes:frame/granite4.1_30b": "561bac43f0306f0cd34b0d204105f1edceee88f9aa6ab503bbec67b8e2eafab4",
+  "episodes:frame/llama3.3_70b": "8346f83d3814731e9fd4c83261dfa51f7f1595079db8dcf60bb6d4bb421a3edb",
+  "episodes:frame/llama4_16x17b": "c39060e97f519058061bbef9b98fc4cf8ca9e50aee6e689f018f8670257a0902",
+  "episodes:frame/mistral-small3.1_24b": "560ad9724faa6d6585fa913fae8852306874fb9205840166f18eab4e02f1d504",
+  "episodes:frame/mistral-small3.2_24b": "47849c36dbc5018c34d4582dec38c7ab0f00e6c0bb08c3c13efd9be987608817",
+  "episodes:frame/nemotron-3.5-lightning_30b": "dde6b9c736f62254b32b22acd84779082c0137427527679085e89e4de0500d21",
+  "episodes:frame/qwen3.8_27b": "40aa678c525ee4c110a99b92125a791138c156efcf53d5e002887fd06b03d0bd",
+  "episodes:sample/gemma4_31b": "b08bf7f54068b03644e68fd67e56dfcd12b07b391773529d6c27575f09d71101",
+  "episodes:sample/gpt-oss_20b": "b5be21ac4c0928cae9775b2ab84cf7afc5913bb1ab510eaabc9dd2580bcf5c86",
+  "episodes:sample/granite4.1_30b": "bf02ac8767f6ed871adcf103ce41179f383c9cfbe6501333a233c48f755a0d4c",
+  "episodes:sample/llama3.3_70b": "342ebf8a50fce44425f1d77613c68a3b1dd40c7a9f1917114b10f11c3935f79c",
+  "episodes:sample/llama4_16x17b": "c73182c0638cc0d9da377427e83faee5617edd31815a51b28a10d63451a31786",
+  "episodes:sample/mistral-small3.1_24b": "c2f211deaff6060c76073f355efecfc36792e6527cb322d816b62539d6325c2a",
+  "episodes:sample/mistral-small3.2_24b": "bc6bafe11b9a2ce35c02291e5f089f1314374ce8fece9f59e3c662034b4303c2",
+  "episodes:sample/nemotron-3.5-lightning_30b": "d142b9bff5a3ace1b1ba283f11dbc19cdfd4a802abf7158c3141711980b65a82",
+  "episodes:sample/qwen3.8_27b": "8babb8bc804a94e88ee2c5cbbfdd96ebadf847e772edef792cadbfa831411cd3",
+  "page:core.js": "a6243fbadd9a550b4263beafcd743beab5d7be33257daa6372fa17b709826460",
+  "page:protocol": "a6c79ea86c27ed2e2ffe14b3d70787d920d79cc3ad8fd13db6462fedc8e3d623",
+  "page:template": "9c8b12399858aed4d542b9b34882b701b9611a7f8ade9c1d0fcc793dd41e3450",
+  "release:answer_key": "fa9883ab582989575c24a25b370a4735250306b98c5c530a1a4939241843b69d",
+  "release:ratings_R1": "65ac805bff5b6620c03064cfaf684521fc360cafeed61fd92753981f41190e62",
+  "release:ratings_R2": "f9f39cea211c0a7ae7e77103ac71bec1f5d42edda34fcbaa4210f1af9debb131",
+  "release:ratings_R3": "4843b89a615f74fc9ab20ab652e2f93205ae28aa00acef721bf163b14d0f79d0",
+  "release:tier": "d5990448a1af7c70863b28f6ac823c8c2c4dc0a53ec3282c40e4857a3619ae32",
+  "results/development_report.json": "ce07e1214292f2ade394fd7fc873d63ca3eb0e46b737b512c2fe03b1a153bc35"
+ },
+ "outputs_kept_outside_the_repository": "/Volumes/Crucial X9/llr_runs/second_round",
+ "outputs_sha256": {
+  "index.html": "b2eed217f513500d90ed4578dd2b2e4360035a9b64ccc51b2295347febd34de5",
+  "key.json": "47fab2812311ad8bee1a4290cb91217393104d0587906ab8413171ac7b005065",
+  "sample_blinded.csv": "43e732a2e038c1cdd56bee8d0d55b8918aa330a1b607b7f2949675e7bd4d8043"
+ },
+ "producer": "papers/llm-lure-raters/scripts/build_second_round.py",
+ "rows": 187,
+ "rows_by_group": {
+  "model": 14,
+  "random": 100,
+  "weak": 73
+ },
+ "seeds": {
+  "h_ties": 20270108,
+  "random": 20270106,
+  "sheet": 20270107
+ }
+}

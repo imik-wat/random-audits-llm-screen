@@ -1,0 +1,584 @@
+{
+ "contracts_with_a_vote": 14,
+ "cost": {
+  "panel_frame_pass": {
+   "episodes": 46854,
+   "machine_hours": 68.24279686873508,
+   "models": {
+    "gemma4:31b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 15.022746565135119,
+     "records": 5206
+    },
+    "gpt-oss:20b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 3.6613890098416513,
+     "records": 5206
+    },
+    "granite4.1:30b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 2.83974512206342,
+     "records": 5206
+    },
+    "llama3.3:70b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 6.686885134339763,
+     "records": 5206
+    },
+    "llama4:16x17b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 3.160709725791999,
+     "records": 5206
+    },
+    "mistral-small3.1:24b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 2.4208582734529047,
+     "records": 5206
+    },
+    "mistral-small3.2:24b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 2.299404372546285,
+     "records": 5206
+    },
+    "nemotron-3.5-lightning:30b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 21.10676635220701,
+     "records": 5206
+    },
+    "qwen3.8:27b": {
+     "episodes": 5206,
+     "error_attempts": 0,
+     "machine_hours": 11.044292313356936,
+     "records": 5206
+    }
+   },
+   "records": 46854
+  },
+  "second_round_sheet": {
+   "minutes_reported": {
+    "P1": 50,
+    "P2": 40,
+    "T": 40
+   },
+   "minutes_reported_total": 130,
+   "rows": 187
+  }
+ },
+ "h": [
+  {
+   "labels": {
+    "pair": "unresolved",
+    "tiebreaker": "lure"
+   },
+   "models": [
+    "gemma4:31b",
+    "gpt-oss:20b",
+    "granite4.1:30b",
+    "llama3.3:70b",
+    "llama4:16x17b",
+    "mistral-small3.1:24b",
+    "mistral-small3.2:24b",
+    "nemotron-3.5-lightning:30b",
+    "qwen3.8:27b"
+   ],
+   "rank": 1,
+   "votes": 9
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "gemma4:31b",
+    "llama3.3:70b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 2,
+   "votes": 3
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama3.3:70b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 3,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "gemma4:31b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 4,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama3.3:70b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 5,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama3.3:70b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 6,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "unresolved",
+    "tiebreaker": "lure"
+   },
+   "models": [
+    "gemma4:31b",
+    "llama3.3:70b"
+   ],
+   "rank": 7,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama3.3:70b",
+    "mistral-small3.1:24b"
+   ],
+   "rank": 8,
+   "votes": 2
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama4:16x17b"
+   ],
+   "rank": 9,
+   "votes": 1
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "mistral-small3.1:24b"
+   ],
+   "rank": 10,
+   "votes": 1
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "mistral-small3.1:24b"
+   ],
+   "rank": 11,
+   "votes": 1
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "llama4:16x17b"
+   ],
+   "rank": 12,
+   "votes": 1
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "granite4.1:30b"
+   ],
+   "rank": 13,
+   "votes": 1
+  },
+  {
+   "labels": {
+    "pair": "not_a_lure",
+    "tiebreaker": "not_a_lure"
+   },
+   "models": [
+    "mistral-small3.1:24b"
+   ],
+   "rank": 14,
+   "votes": 1
+  }
+ ],
+ "models": {
+  "gemma4:31b": {
+   "labelled_lure": 4,
+   "readings": {
+    "pair": {
+     "contracts": 4,
+     "lures": 0,
+     "not_lures": 2,
+     "unresolved": 2
+    },
+    "tiebreaker": {
+     "contracts": 4,
+     "lures": 2,
+     "not_lures": 2,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 0
+  },
+  "gpt-oss:20b": {
+   "labelled_lure": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 1
+  },
+  "granite4.1:30b": {
+   "labelled_lure": 2,
+   "readings": {
+    "pair": {
+     "contracts": 2,
+     "lures": 0,
+     "not_lures": 1,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 2,
+     "lures": 1,
+     "not_lures": 1,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 0
+  },
+  "llama3.3:70b": {
+   "labelled_lure": 7,
+   "readings": {
+    "pair": {
+     "contracts": 7,
+     "lures": 0,
+     "not_lures": 5,
+     "unresolved": 2
+    },
+    "tiebreaker": {
+     "contracts": 7,
+     "lures": 2,
+     "not_lures": 5,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 0
+  },
+  "llama4:16x17b": {
+   "labelled_lure": 3,
+   "readings": {
+    "pair": {
+     "contracts": 3,
+     "lures": 0,
+     "not_lures": 2,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 3,
+     "lures": 1,
+     "not_lures": 2,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 1
+  },
+  "mistral-small3.1:24b": {
+   "labelled_lure": 10,
+   "readings": {
+    "pair": {
+     "contracts": 10,
+     "lures": 0,
+     "not_lures": 9,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 10,
+     "lures": 1,
+     "not_lures": 9,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 3
+  },
+  "mistral-small3.2:24b": {
+   "labelled_lure": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 0
+  },
+  "nemotron-3.5-lightning:30b": {
+   "labelled_lure": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 1
+  },
+  "qwen3.8:27b": {
+   "labelled_lure": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   },
+   "unresolved_or_invalid": 0
+  }
+ },
+ "note": "Post hoc description P9 (docs/DEVIATIONS.md), not a registered analysis. Counts from existing records; minutes are those the raters reported, not measured.",
+ "panel_size": 9,
+ "thresholds": [
+  {
+   "at_least_votes": 1,
+   "contracts": 14,
+   "readings": {
+    "pair": {
+     "contracts": 14,
+     "lures": 0,
+     "not_lures": 12,
+     "unresolved": 2
+    },
+    "tiebreaker": {
+     "contracts": 14,
+     "lures": 2,
+     "not_lures": 12,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 2,
+   "contracts": 8,
+   "readings": {
+    "pair": {
+     "contracts": 8,
+     "lures": 0,
+     "not_lures": 6,
+     "unresolved": 2
+    },
+    "tiebreaker": {
+     "contracts": 8,
+     "lures": 2,
+     "not_lures": 6,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 3,
+   "contracts": 2,
+   "readings": {
+    "pair": {
+     "contracts": 2,
+     "lures": 0,
+     "not_lures": 1,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 2,
+     "lures": 1,
+     "not_lures": 1,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 4,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 5,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 6,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 7,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 8,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "at_least_votes": 9,
+   "contracts": 1,
+   "readings": {
+    "pair": {
+     "contracts": 1,
+     "lures": 0,
+     "not_lures": 0,
+     "unresolved": 1
+    },
+    "tiebreaker": {
+     "contracts": 1,
+     "lures": 1,
+     "not_lures": 0,
+     "unresolved": 0
+    }
+   }
+  }
+ ],
+ "unflagged_contracts": 4600,
+ "votes_distribution": {
+  "1": 6,
+  "2": 6,
+  "3": 1,
+  "9": 1
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "confidence": 0.95,
+ "final": {
+  "contracts_outside_h": 4586,
+  "fraction_limit": 51.4624008421239,
+  "lowest_sampling_fraction": 0.058212058212058215,
+  "registered_b3_outside_h": 48,
+  "registered_b3_unresolved_as_lures_outside_h": 158,
+  "resolved_random_rows": 331,
+  "strata": 19,
+  "unresolved_as_lures": [
+   {
+    "conservative": 96,
+    "gap": 19,
+    "lower_limit": 77,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 96,
+    "gap": 19,
+    "lower_limit": 77,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 96,
+    "gap": 19,
+    "lower_limit": 77,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 128,
+    "gap": 25,
+    "lower_limit": 103,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 129,
+    "gap": 26,
+    "lower_limit": 103,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 128,
+    "gap": 25,
+    "lower_limit": 103,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 158,
+    "gap": 32,
+    "lower_limit": 126,
+    "lures_seen": 3,
+    "strata_with_counted_rows": 3,
+    "unresolved_counted_as_lures": 3
+   }
+  ],
+  "unresolved_random_rows": 3,
+  "zero_event_bound": 48
+ },
+ "note": "Post hoc analysis P6 (docs/DEVIATIONS.md), not a registered analysis. Tie-breaker reading.",
+ "published": {
+  "contracts_outside_h": 4600,
+  "fraction_limit": 353.4964082793708,
+  "lowest_sampling_fraction": 0.00847457627118644,
+  "proportional_allocation": {
+   "fraction_limit": 62.91037774463379,
+   "rows": 231,
+   "zero_event_bound": 59
+  },
+  "resolved_random_rows": 231,
+  "strata": 19,
+  "unresolved_as_lures": [
+   {
+    "conservative": 644,
+    "gap": 243,
+    "lower_limit": 401,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 655,
+    "gap": 236,
+    "lower_limit": 419,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 657,
+    "gap": 236,
+    "lower_limit": 421,
+    "lures_seen": 1,
+    "strata_with_counted_rows": 1,
+    "unresolved_counted_as_lures": 1
+   },
+   {
+    "conservative": 791,
+    "gap": 281,
+    "lower_limit": 510,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 793,
+    "gap": 281,
+    "lower_limit": 512,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 841,
+    "gap": 304,
+    "lower_limit": 537,
+    "lures_seen": 2,
+    "strata_with_counted_rows": 2,
+    "unresolved_counted_as_lures": 2
+   },
+   {
+    "conservative": 925,
+    "gap": 318,
+    "lower_limit": 607,
+    "lures_seen": 3,
+    "strata_with_counted_rows": 3,
+    "unresolved_counted_as_lures": 3
+   }
+  ],
+  "unresolved_random_rows": 3,
+  "zero_event_bound": 279
+ },
+ "trial": false
+}

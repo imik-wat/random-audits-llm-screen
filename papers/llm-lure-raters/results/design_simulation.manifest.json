@@ -1,0 +1,17 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "19b6ed5a10f55447102664ce9f1c91eae6a1c31c",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/estimators.py": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+  "papers/llm-lure-raters/llr/frame.py": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+  "papers/llm-lure-raters/llr/second_analysis.py": "5c125d041e13c6eb7f472936d7b9da045e1ea4b0eca5c1494ad27c835c42919f",
+  "papers/llm-lure-raters/llr/simulation.py": "74a095417ddcb0159bc93fc01d2b876147e14c4478f63b1d1e198f1d041352af",
+  "papers/llm-lure-raters/scripts/simulate_design.py": "6ad42d5f474b28f40961ce8f9c0f8a1c08aa11df32419d0f8a8de3831c73814b"
+ },
+ "inputs_sha256": {
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc"
+ },
+ "producer": "papers/llm-lure-raters/scripts/simulate_design.py",
+ "seconds": 144.6,
+ "trial": false
+}

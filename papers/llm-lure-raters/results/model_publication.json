@@ -1,0 +1,36 @@
+{
+ "accessed": "2026-12-13",
+ "after": [],
+ "before": [
+  "deepseek-r1:32b",
+  "gemma4:31b",
+  "gpt-oss:20b",
+  "granite4.1:30b",
+  "llama3.3:70b",
+  "llama4:16x17b",
+  "mistral-small3.1:24b",
+  "mistral-small3.2:24b",
+  "qwen3.6:27b",
+  "qwen3.8:27b"
+ ],
+ "inferred_repositories": [
+  "gemma4:31b",
+  "qwen3.6:27b",
+  "qwen3.8:27b"
+ ],
+ "labels_public": "2026-10-28",
+ "latest_before": "2026-08-05",
+ "models": 11,
+ "models_after": 0,
+ "models_before": 10,
+ "models_undated": [
+  "nemotron-3.5-lightning:30b"
+ ],
+ "months_between_latest_and_labels": 2,
+ "note": "Post hoc P4 (docs/DEVIATIONS.md). Creation dates of the vendors' repositories, not statements of training data. Not a registered analysis.",
+ "panel": 9,
+ "panel_before": 8,
+ "panel_undated": [
+  "nemotron-3.5-lightning:30b"
+ ]
+}

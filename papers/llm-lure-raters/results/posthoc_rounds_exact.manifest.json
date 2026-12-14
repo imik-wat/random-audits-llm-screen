@@ -1,0 +1,39 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "dafcc46208e8dd01f77316b0926ac4c2f2806fdb",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/adequacy.py": "074261399d2c758c3a5c1d218fe83139b83cb603ffa83ce1877c5e755a09b5ab",
+  "papers/llm-lure-raters/llr/estimators.py": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+  "papers/llm-lure-raters/llr/exact_bound.py": "d0c912ff270ebf0bd906ac652ed595313c24b0d29d98775290fc87ef95e7f5f4",
+  "papers/llm-lure-raters/llr/frame.py": "f3cf38181eec96d9e0322379d0e260e2e5d1acefd7195d6db2b89e593e43487c",
+  "papers/llm-lure-raters/llr/posthoc_exact.py": "1c0eeb6fa65a5405023b66d0388e8ae83fd0d97f8784b75e20f950b26c1ef8fd",
+  "papers/llm-lure-raters/llr/posthoc_rounds_exact.py": "5c631f66a61b368c1d60f8ee91b475cd51f5d4ee48adb8ba819cfaedaa8d5161",
+  "papers/llm-lure-raters/llr/release.py": "95821e21f0dabd71e5138d7c8f719bba537dc1769b39f6c65fc6f520b12ea9c5",
+  "papers/llm-lure-raters/llr/second_analysis.py": "5c125d041e13c6eb7f472936d7b9da045e1ea4b0eca5c1494ad27c835c42919f",
+  "papers/llm-lure-raters/llr/simulation.py": "74a095417ddcb0159bc93fc01d2b876147e14c4478f63b1d1e198f1d041352af",
+  "papers/llm-lure-raters/scripts/analyse_second_round.py": "dc94352ed358c12a22c194491b329c0cc5f0c8b32dae1cd976ec0300b0b5b1b5",
+  "papers/llm-lure-raters/scripts/posthoc_rounds_exact.py": "e0ee2eb3a237a0f8df44a4c42ff4bd61ce959c2620029a7db60fe8879592464c",
+  "papers/llm-lure-raters/scripts/simulate_design.py": "6ad42d5f474b28f40961ce8f9c0f8a1c08aa11df32419d0f8a8de3831c73814b"
+ },
+ "inputs_sha256": {
+  "data/frame.jsonl": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc",
+  "release:answer_key": "fa9883ab582989575c24a25b370a4735250306b98c5c530a1a4939241843b69d",
+  "release:ratings_R1": "65ac805bff5b6620c03064cfaf684521fc360cafeed61fd92753981f41190e62",
+  "release:ratings_R2": "f9f39cea211c0a7ae7e77103ac71bec1f5d42edda34fcbaa4210f1af9debb131",
+  "release:ratings_R3": "4843b89a615f74fc9ab20ab652e2f93205ae28aa00acef721bf163b14d0f79d0",
+  "release:tier": "d5990448a1af7c70863b28f6ac823c8c2c4dc0a53ec3282c40e4857a3619ae32",
+  "results/design_simulation.json": "bf0184f5901f641a3b039e9bd8d971cbc50f99d44a3a64b4b30b2f6c9ecda0c6",
+  "results/posthoc_exact.json": "ef55558b8ce68d37e113c599be5f47a4b1e40ca31d86993b4f576b1396b3bc40",
+  "results/second_round.manifest.json": "92e4bbd6974efb45c71f6e3c5e3d1372fa8a633e1082467a07861db053683a08",
+  "results/second_round_analysis.json": "3e520bac11dcfce574d2e28ce7210cdefa1821ddaffe62f642cc0f6477c6d03d",
+  "results/second_round_tiers.json": "a6ca6ed98308278366e08a21fa10bd505e326fc68c0b4ae81f7c9f29173e3bfc",
+  "returned:P1": "b00fce4f5b824dbc6b332fc43c5f3f2ca76860a70feeaf21cf65881885161edb",
+  "returned:P2": "495399432e924be864436446162c8f7a0ffa593ff34872f1dc94a30d733f4c23",
+  "returned:T": "2476944fc04e671a15b0842b58c3344202eb494c9b02482e03ef01be6da62055",
+  "runs:second_round/key.json": "47fab2812311ad8bee1a4290cb91217393104d0587906ab8413171ac7b005065",
+  "runs:second_round/sample_blinded.csv": "43e732a2e038c1cdd56bee8d0d55b8918aa330a1b607b7f2949675e7bd4d8043"
+ },
+ "note": "Post hoc analysis P7 (docs/DEVIATIONS.md), not a registered analysis. Timings are wall-clock seconds on the machine of the run and are not reproducible to the digit.",
+ "producer": "papers/llm-lure-raters/scripts/posthoc_rounds_exact.py",
+ "trial": false
+}

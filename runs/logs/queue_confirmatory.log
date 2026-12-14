@@ -1,0 +1,122 @@
+2026-12-05T12:03:53Z QUEUE STARTED confirmatory seed=20270105 anchored=True limit=None server=0.40.5 frame: 9 models x 5206 items x 1; sample: 11 models x 408 items x 5
+2026-12-05T12:03:53Z frame gpt-oss:20b begins
+2026-12-05T15:44:49Z frame gpt-oss:20b ended in 220.9 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-05T15:44:49Z frame mistral-small3.2:24b begins
+2026-12-05T18:03:56Z frame mistral-small3.2:24b ended in 139.1 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-05T18:03:56Z frame mistral-small3.1:24b begins
+2026-12-05T20:31:17Z frame mistral-small3.1:24b ended in 147.4 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-05T20:31:17Z frame granite4.1:30b begins
+2026-12-05T23:22:34Z frame granite4.1:30b ended in 171.3 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-05T23:22:34Z frame qwen3.8:27b begins
+2026-12-06T10:25:47Z frame qwen3.8:27b ended in 663.2 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-06T10:25:47Z frame nemotron-3.5-lightning:30b begins
+2026-12-07T04:00:21Z stop file STOP_confirmatory found; ending the pass between requests
+2026-12-07T04:00:21Z frame nemotron-3.5-lightning:30b ended in 1054.6 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 819, "error": 0, "invalid": 1, "ok": 4386, "requests_made": 4387, "skipped_already_answered": 0, "stopped": true}
+2026-12-07T04:00:21Z QUEUE STOPPED
+2026-12-07T13:55:41Z QUEUE STARTED confirmatory seed=20270105 anchored=True limit=None server=0.40.5 frame: 9 models x 5206 items x 1; sample: 11 models x 408 items x 5
+2026-12-07T13:55:41Z frame gpt-oss:20b begins
+2026-12-07T13:55:41Z frame gpt-oss:20b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-07T13:55:41Z frame mistral-small3.2:24b begins
+2026-12-07T13:55:41Z frame mistral-small3.2:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-07T13:55:41Z frame mistral-small3.1:24b begins
+2026-12-07T13:55:41Z frame mistral-small3.1:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-07T13:55:41Z frame granite4.1:30b begins
+2026-12-07T13:55:41Z frame granite4.1:30b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-07T13:55:41Z frame qwen3.8:27b begins
+2026-12-07T13:55:41Z frame qwen3.8:27b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-07T13:55:41Z frame nemotron-3.5-lightning:30b begins
+2026-12-07T17:28:15Z frame nemotron-3.5-lightning:30b ended in 212.6 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 819, "requests_made": 819, "skipped_already_answered": 4387, "stopped": false}
+2026-12-07T17:28:15Z frame gemma4:31b begins
+2026-12-08T05:24:41Z stop file STOP_confirmatory found; ending the pass between requests
+2026-12-08T05:24:41Z frame gemma4:31b ended in 716.4 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 941, "error": 0, "invalid": 0, "ok": 4265, "requests_made": 4265, "skipped_already_answered": 0, "stopped": true}
+2026-12-08T05:24:41Z QUEUE STOPPED
+2026-12-08T08:09:34Z QUEUE STARTED confirmatory seed=20270105 anchored=True limit=None server=0.40.5 frame: 9 models x 5206 items x 1; sample: 11 models x 408 items x 5
+2026-12-08T08:09:34Z frame gpt-oss:20b begins
+2026-12-08T08:09:34Z frame gpt-oss:20b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:34Z frame mistral-small3.2:24b begins
+2026-12-08T08:09:34Z frame mistral-small3.2:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:34Z frame mistral-small3.1:24b begins
+2026-12-08T08:09:35Z frame mistral-small3.1:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:35Z frame granite4.1:30b begins
+2026-12-08T08:09:35Z frame granite4.1:30b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:35Z frame qwen3.8:27b begins
+2026-12-08T08:09:35Z frame qwen3.8:27b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:35Z frame nemotron-3.5-lightning:30b begins
+2026-12-08T08:09:35Z frame nemotron-3.5-lightning:30b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-08T08:09:35Z frame gemma4:31b begins
+2026-12-08T11:18:05Z frame gemma4:31b ended in 188.5 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 941, "requests_made": 941, "skipped_already_answered": 4265, "stopped": false}
+2026-12-08T11:18:05Z frame llama3.3:70b begins
+2026-12-08T18:13:35Z frame llama3.3:70b ended in 415.5 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-08T18:13:35Z waiting for memory: 48.6 GiB available, 96.2 GiB needed
+2026-12-08T18:14:35Z memory available again
+2026-12-08T18:14:35Z frame llama4:16x17b begins
+2026-12-08T21:26:50Z frame llama4:16x17b ended in 192.2 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 5206, "requests_made": 5206, "skipped_already_answered": 0, "stopped": false}
+2026-12-08T21:26:50Z sample gpt-oss:20b begins
+2026-12-08T23:02:57Z sample gpt-oss:20b ended in 96.1 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-08T23:02:57Z sample mistral-small3.2:24b begins
+2026-12-09T00:01:05Z sample mistral-small3.2:24b ended in 58.1 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-09T00:01:05Z sample mistral-small3.1:24b begins
+2026-12-09T00:57:22Z sample mistral-small3.1:24b ended in 56.3 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-09T00:57:22Z sample qwen3.6:27b begins
+2026-12-10T07:37:26Z sample qwen3.6:27b ended in 1840.1 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-10T07:37:26Z sample granite4.1:30b begins
+2026-12-10T09:07:50Z sample granite4.1:30b ended in 90.4 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-10T09:07:50Z sample qwen3.8:27b begins
+2026-12-10T18:44:06Z sample qwen3.8:27b ended in 576.3 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-10T18:44:07Z sample nemotron-3.5-lightning:30b begins
+2026-12-11T08:44:13Z sample nemotron-3.5-lightning:30b ended in 840.1 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-11T08:44:13Z sample gemma4:31b begins
+2026-12-11T16:50:57Z sample gemma4:31b ended in 486.7 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-11T16:50:57Z sample deepseek-r1:32b begins
+2026-12-12T05:44:12Z sample deepseek-r1:32b ended in 773.2 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 1, "error": 1, "invalid": 0, "ok": 2039, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-12T05:44:12Z sample llama3.3:70b begins
+2026-12-12T08:25:05Z sample llama3.3:70b ended in 160.9 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-12T08:25:05Z waiting for memory: 51.2 GiB available, 96.2 GiB needed
+2026-12-12T08:26:05Z memory available again
+2026-12-12T08:26:05Z sample llama4:16x17b begins
+2026-12-12T09:50:46Z sample llama4:16x17b ended in 84.7 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 2040, "requests_made": 2040, "skipped_already_answered": 0, "stopped": false}
+2026-12-12T09:50:46Z QUEUE FINISHED refused=0
+2026-12-12T09:51:39Z QUEUE STARTED confirmatory seed=20270105 anchored=True limit=None server=0.40.5 frame: 9 models x 5206 items x 1; sample: 11 models x 408 items x 5
+2026-12-12T09:51:39Z frame gpt-oss:20b begins
+2026-12-12T09:51:39Z frame gpt-oss:20b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:39Z frame mistral-small3.2:24b begins
+2026-12-12T09:51:39Z frame mistral-small3.2:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:39Z frame mistral-small3.1:24b begins
+2026-12-12T09:51:39Z frame mistral-small3.1:24b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:39Z frame granite4.1:30b begins
+2026-12-12T09:51:39Z frame granite4.1:30b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:39Z frame qwen3.8:27b begins
+2026-12-12T09:51:40Z frame qwen3.8:27b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:40Z frame nemotron-3.5-lightning:30b begins
+2026-12-12T09:51:40Z frame nemotron-3.5-lightning:30b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:40Z frame gemma4:31b begins
+2026-12-12T09:51:40Z frame gemma4:31b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:40Z frame llama3.3:70b begins
+2026-12-12T09:51:40Z frame llama3.3:70b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:40Z frame llama4:16x17b begins
+2026-12-12T09:51:40Z frame llama4:16x17b ended in 0.0 min, pauses=0: {"episodes": 5206, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 5206, "stopped": false}
+2026-12-12T09:51:40Z sample gpt-oss:20b begins
+2026-12-12T09:51:40Z sample gpt-oss:20b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:40Z sample mistral-small3.2:24b begins
+2026-12-12T09:51:40Z sample mistral-small3.2:24b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:40Z sample mistral-small3.1:24b begins
+2026-12-12T09:51:40Z sample mistral-small3.1:24b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:40Z sample qwen3.6:27b begins
+2026-12-12T09:51:41Z sample qwen3.6:27b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:41Z sample granite4.1:30b begins
+2026-12-12T09:51:41Z sample granite4.1:30b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:41Z sample qwen3.8:27b begins
+2026-12-12T09:51:41Z sample qwen3.8:27b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:41Z sample nemotron-3.5-lightning:30b begins
+2026-12-12T09:51:41Z sample nemotron-3.5-lightning:30b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:41Z sample gemma4:31b begins
+2026-12-12T09:51:41Z sample gemma4:31b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T09:51:41Z sample deepseek-r1:32b begins
+2026-12-12T10:01:41Z sample deepseek-r1:32b ended in 10.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 1, "error": 1, "invalid": 0, "ok": 0, "requests_made": 1, "skipped_already_answered": 2039, "stopped": false}
+2026-12-12T10:01:41Z sample llama3.3:70b begins
+2026-12-12T10:01:41Z sample llama3.3:70b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T10:01:41Z waiting for memory: 74.2 GiB available, 96.2 GiB needed
+2026-12-12T10:02:41Z memory available again
+2026-12-12T10:02:41Z sample llama4:16x17b begins
+2026-12-12T10:02:41Z sample llama4:16x17b ended in 0.0 min, pauses=0: {"episodes": 2040, "episodes_without_answer": 0, "error": 0, "invalid": 0, "ok": 0, "requests_made": 0, "skipped_already_answered": 2040, "stopped": false}
+2026-12-12T10:02:41Z QUEUE FINISHED refused=0

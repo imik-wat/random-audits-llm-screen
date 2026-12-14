@@ -1,0 +1,1076 @@
+{
+ "cells": [
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1013.0,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 968.0,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 45.0,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1014.7425,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 966.5895,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 48.153,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1016.24,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 965.415,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.825,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1021.1755,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 962.0595,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 59.116,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1029.8925,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 956.8235,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 73.069,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1047.846,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 949.157,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 98.689,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1096.772,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 938.6205,
+   "bound": {
+    "coverage": 0.9785,
+    "mean": 158.1515,
+    "monte_carlo_se": 0.003243281517229114
+   },
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1013.0,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 968.0,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 45.0,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1014.7045,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 966.925,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.7795,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1016.3835,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 965.9265,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.457,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1021.2055,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 963.5645,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 57.641,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1030.4245,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 959.345,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 71.0795,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1046.763,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 954.3885,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 92.3745,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1097.057,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 947.83,
+   "bound": {
+    "coverage": 0.9625,
+    "mean": 149.227,
+    "monte_carlo_se": 0.004248161366991606
+   },
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": null,
+   "strategy": "random"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1046.0875,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.8535,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.234,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1048.0975,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 997.2155,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.882,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1049.0925,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 995.897,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 53.1955,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1053.9865,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 991.751,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 62.2355,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1062.441,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 986.8915,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 75.5495,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1080.5125,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 978.38,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 102.1325,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1128.031,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 965.882,
+   "bound": {
+    "coverage": 0.9705,
+    "mean": 162.149,
+    "monte_carlo_se": 0.0037835003634200943
+   },
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1046.1205,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.8975,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.223,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1048.6465,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.097,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.5495,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1052.572,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.447,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 54.125,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1061.313,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.9405,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 62.3725,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1077.9725,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 999.788,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 78.1845,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1110.821,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1004.86,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 105.961,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1215.336,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1027.9445,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 187.3915,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1046.013,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.7905,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.2225,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1050.4405,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 999.876,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.5645,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1054.5475,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1000.7595,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 53.788,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1067.906,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1004.3855,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 63.5205,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1090.8935,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1011.084,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 79.8095,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1139.609,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1028.935,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 110.674,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1299.706,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1087.0655,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 212.6405,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1045.9555,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.744,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.2115,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1048.043,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 997.648,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.395,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1049.283,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 996.281,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 53.002,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1054.27,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 993.8285,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 60.4415,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1064.0215,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 989.1985,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 74.823,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1079.9975,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 983.7935,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 96.204,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1129.199,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 976.688,
+   "bound": {
+    "coverage": 0.961,
+    "mean": 152.511,
+    "monte_carlo_se": 0.004328914413568374
+   },
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.0,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1045.763,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.562,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.201,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1049.094,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.8955,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.1985,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1052.277,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 999.7105,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 52.5665,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1061.762,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1000.72,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 61.042,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1078.0595,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1004.2945,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 73.765,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1111.017,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1012.251,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 98.766,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1215.49,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1045.7545,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 169.7355,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.5,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1045.6155,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 998.4175,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 47.198,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1050.474,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1000.2805,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 50.1935,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1054.694,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1001.974,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 52.72,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1067.307,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1006.9005,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 60.4065,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1089.3525,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1016.363,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 72.9895,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1139.5755,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1037.5855,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 101.99,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "mean": 1297.756,
+    "monte_carlo_se": 0.0
+   },
+   "bonferroni_below_bound": 0,
+   "bonferroni_minus_bound_mean": 1109.788,
+   "bound": {
+    "coverage": 1.0,
+    "mean": 187.968,
+    "monte_carlo_se": 0.0
+   },
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 2000,
+   "sensitivity": 0.9,
+   "strategy": "screen"
+  }
+ ],
+ "note": "Post hoc analysis P8 (docs/DEVIATIONS.md), not a registered analysis. A Bonferroni combination of exact per-stratum bounds beside the bound of record, in the simulation of P5 (same band, cells, seed and replicates).",
+ "settings": {
+  "budget": 114,
+  "confidence": 0.95,
+  "replicates": 2000,
+  "seed": 20270122
+ },
+ "trial": false
+}

@@ -1,0 +1,222 @@
+{
+ "answers": {
+  "deepseek-r1:32b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+      "ollama-push-time": "1748483789"
+     },
+     "requested_utc": "2026-12-13T14:03:30Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+    "ollama-push-time": "1748483789"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/deepseek-r1/manifests/32b"
+  },
+  "gemma4:31b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+      "ollama-push-time": "1790735782"
+     },
+     "requested_utc": "2026-12-13T14:03:31Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+    "ollama-push-time": "1790735782"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/gemma4/manifests/31b"
+  },
+  "gpt-oss:20b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+      "ollama-push-time": "1791558991"
+     },
+     "requested_utc": "2026-12-13T14:03:31Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "ollama-push-time": "1791558991"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/20b"
+  },
+  "granite4.1:30b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "3f3e5df8a021439fd6f867a0e526bdc303cac79c811201cb6bac193298cb9fcd",
+      "ollama-push-time": "1777470706"
+     },
+     "requested_utc": "2026-12-13T14:03:32Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "3f3e5df8a021439fd6f867a0e526bdc303cac79c811201cb6bac193298cb9fcd",
+    "ollama-push-time": "1777470706"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/granite4.1/manifests/30b"
+  },
+  "llama3.3:70b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "a6eb4748fd2990ad2952b2335a95a7f952d1a06119a0aa6a2df6cd052a93a3fa",
+      "ollama-push-time": "1733504388"
+     },
+     "requested_utc": "2026-12-13T14:03:32Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "a6eb4748fd2990ad2952b2335a95a7f952d1a06119a0aa6a2df6cd052a93a3fa",
+    "ollama-push-time": "1733504388"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/llama3.3/manifests/70b"
+  },
+  "llama4:16x17b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "bf31604e25c25d964e250bcf28a82bfbdbe88af5f236257fabb27629bb24c7f3",
+      "ollama-push-time": "1750106723"
+     },
+     "requested_utc": "2026-12-13T14:03:32Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "bf31604e25c25d964e250bcf28a82bfbdbe88af5f236257fabb27629bb24c7f3",
+    "ollama-push-time": "1750106723"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/llama4/manifests/16x17b"
+  },
+  "mistral-small3.1:24b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "b9aaf0c2586a8ed8105feab808c0f034bd4d346203822f048e2366165a13f4ea",
+      "ollama-push-time": "1744045064"
+     },
+     "requested_utc": "2026-12-13T14:03:33Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "b9aaf0c2586a8ed8105feab808c0f034bd4d346203822f048e2366165a13f4ea",
+    "ollama-push-time": "1744045064"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/mistral-small3.1/manifests/24b"
+  },
+  "mistral-small3.2:24b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b",
+      "ollama-push-time": "1750460328"
+     },
+     "requested_utc": "2026-12-13T14:03:34Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b",
+    "ollama-push-time": "1750460328"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/mistral-small3.2/manifests/24b"
+  },
+  "nemotron-3.5-lightning:30b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "e6905fffe2e2d9bbe325a9a2d2e074e3bd32683721bc6dfba409dede2f17f4dc",
+      "ollama-push-time": "1792189599"
+     },
+     "requested_utc": "2026-12-13T14:03:34Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "e6905fffe2e2d9bbe325a9a2d2e074e3bd32683721bc6dfba409dede2f17f4dc",
+    "ollama-push-time": "1792189599"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/nemotron-3.5-lightning/manifests/30b"
+  },
+  "qwen3.6:27b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "bcbdbd4bcf86f2c4a56cd1698fb31f9434f7dd99752f71b636c750aaa67a49a5",
+      "ollama-push-time": "1790797510"
+     },
+     "requested_utc": "2026-12-13T14:03:34Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "bcbdbd4bcf86f2c4a56cd1698fb31f9434f7dd99752f71b636c750aaa67a49a5",
+    "ollama-push-time": "1790797510"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/qwen3.6/manifests/27b"
+  },
+  "qwen3.8:27b": {
+   "attempts": [
+    {
+     "error": null,
+     "headers": {
+      "ollama-content-digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "ollama-push-time": "1790304216"
+     },
+     "requested_utc": "2026-12-13T14:03:35Z",
+     "status": 200
+    }
+   ],
+   "headers": {
+    "ollama-content-digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+    "ollama-push-time": "1790304216"
+   },
+   "status": 200,
+   "url": "https://registry.ollama.ai/v2/library/qwen3.8/manifests/27b"
+  }
+ },
+ "branch_commit": "1ab8361311edabc0221b87308bc402a676204fc6",
+ "note": "Answers of the model registry to one HEAD request per model for the manifest of its tag; only the two headers named are kept. Entry P11 of docs/DEVIATIONS.md.",
+ "requested": {
+  "accept": "application/vnd.docker.distribution.manifest.v2+json",
+  "attempts_at_most": 3,
+  "method": "HEAD",
+  "url_template": "https://registry.ollama.ai/v2/library/{name}/manifests/{tag}",
+  "user_agent": "llr-registry-check/1"
+ }
+}
