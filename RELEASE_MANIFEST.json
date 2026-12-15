@@ -1,8 +1,8 @@
 {
  "files": {
   "CITATION.cff": {
-   "bytes": 1313,
-   "sha256": "57fd4a5d63050c6a1aedde196da3135a3120f8d7dc6758b35ef0fe4452643511"
+   "bytes": 1303,
+   "sha256": "1dacd5afbba462a842c733d7689bde8e567b9928012f95c6da143ef749361e6f"
   },
   "LICENSE": {
    "bytes": 1096,
@@ -797,5 +797,5 @@
    "sha256": "951e895e5cdcd1142491721d4ea0b4459d3134ae3b9eb16c99d00da3b1b8e37e"
   }
  },
- "source_commit": "308ac6cf3476ad72ab33b46027f12da62eb0d0a5"
+ "source_commit": "08260f92bb674d26d7bba763daf9200c3de93981"
 }
