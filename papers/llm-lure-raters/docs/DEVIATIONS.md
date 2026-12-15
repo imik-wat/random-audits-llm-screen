@@ -517,3 +517,55 @@ not finish within 600 s (500.84 s in the first run); with them in the most sampl
 took 13.23 s (0.09 s). The largest t that finishes within the time limit therefore depends on the
 load near the limit, and the text says so. The result of record is not changed and no run is
 repeated.
+
+Timer of this study (found 15 December 2026, while P13 was written). The seconds of the programme
+in P7 and P12 start after the search that gives its admissible split. The search was then timed on
+the cases of P12 with one or two positives and on the frame cases up to five: at most 4.0 s (40
+strata, two positives), at most 0.8 s on the frame. No statement of the text on P12 depends on it.
+P13 times the whole computation.
+
+### P13. The exact bound by a general solver (15 December 2026)
+
+Added after P12, to compare the programme of Proposition 5 with an integer programming
+formulation. Not a
+registered analysis. Committed with this entry before it was run. Definitions:
+`llr/solver_baseline.py`; script `scripts/posthoc_solver.py`, which writes
+`results/posthoc_solver.json` and its manifest. `llr/exact_bound.py` is not changed.
+
+- Formulation: the maximisation is written as a mixed-integer linear programme (one binary per
+  stratum and value of `k_h`; continuous variables that carry the distribution function of the
+  sampled positives from stratum to stratum), derived in the module. It is exact up to the
+  solver's tolerances, and the tests compare it with enumeration in rationals.
+- Solver: HiGHS, as shipped with scipy, with a relative gap of zero and its other options at
+  their defaults. No other solver is tried.
+- Configurations: the programme of record; the solver with the formulation and the conservative
+  bound as a cap, which the programme has too; the solver with, in addition, the linear inequality
+  of the conservative bound for each exponent of its grid, the total found by the search as a
+  lower limit, and an order among identical strata (the programme does not use that order).
+- Inputs: the 68 cases of P12, in the same order. Design shapes and made-up positives only.
+- Running: one run at a time, each in its own process, at most 600 s and 4 GiB for every
+  configuration. Within a sequence of P12 the positives rise, and after a run that did not finish
+  the larger counts are not run. No run starts after ten hours. The times are wall-clock seconds
+  of the whole computation on a machine shared with other work.
+- Reported: per case and configuration whether it finished, the bound, the seconds and, for a
+  solver run that did not finish, the upper limit it had proved; whether a solver's split, checked
+  by the code of record, is admissible with the stated total; whether all bounds agree. The text
+  gives the number of cases each configuration finished and how the times compare where more than
+  one finished, whichever way the comparison goes. A bound that differs is an error and is
+  reported as such. The result says nothing about other formulations or solvers.
+
+Known before: P12; while the module was written, strata of 60 units with 3 sampled: the three
+configurations agreed on one to three strata (the solver took up to 5.9 s, the programme at most
+0.01 s), and on four strata with one positive neither solver configuration finished in 60 s (the
+programme took 0.02 s). The order among identical strata was added to the third configuration
+after that, to favour the solver. The unit tests on small made-up strata had passed.
+
+Outcome (run of 15 December 2026, 5.6 hours, code of commit `c9ced69`). The programme finished 39 of
+the 68 cases, the solver 16, the solver with the added rows 18; the 18 include the 16, and the 39
+include the 18. No run ended in an error and the total budget cut none. The bounds differ in one
+case, two strata of 60 units with 3 sampled and five positives: the programme gives 118, both
+solver configurations 119. The programme is right. The only splits of total 119 have a chance of
+exactly 1/20 in rational arithmetic, and the definition admits a chance above alpha only; the
+solver's numerical tolerance admitted the tie, and the check of its split by the code of record
+failed, as recorded in the result. In every other case that more than one configuration
+finished the bounds agree and the solver's splits passed the check.

@@ -2,7 +2,7 @@
  "files": {
   "CITATION.cff": {
    "bytes": 1303,
-   "sha256": "1dacd5afbba462a842c733d7689bde8e567b9928012f95c6da143ef749361e6f"
+   "sha256": "b31f4c7cf2a957dcd7ba70a92c64275e0bd9baec8132fda9b1e9f6519287236b"
   },
   "LICENSE": {
    "bytes": 1096,
@@ -13,12 +13,12 @@
    "sha256": "9857dd98365abe5ee3ff293b7b0538cbd6daa65e8214c185b6541f28271a80b2"
   },
   "README.md": {
-   "bytes": 8386,
-   "sha256": "3c5a205825393ee5a7f34d7f39f6c01d609696f8f3cd451c33c08f9f69e1efde"
+   "bytes": 8499,
+   "sha256": "1b3719761cf0fef26b2d3fdfe3fd1e024bf5b3cc7f4fc95965eba1c8c33e151c"
   },
   "RELEASE_EDITS.json": {
-   "bytes": 24516,
-   "sha256": "f24f2e130a2eb3a0f81df33ac46da4a89625b2f01938248903791e9920dac185"
+   "bytes": 25275,
+   "sha256": "09b660883fcf31083e3f68766adcaf4a405ec7a2e7b34cfa4007a0639afb0343"
   },
   "analysis/src/__init__.py": {
    "bytes": 1,
@@ -45,8 +45,8 @@
    "sha256": "6c940942ff0295a69b36a41a4a366b0bf89ce5b2b35229ea6ce310caf12300bc"
   },
   "papers/llm-lure-raters/docs/DEVIATIONS.md": {
-   "bytes": 38997,
-   "sha256": "0b2741d259e2895b7d6b886ef990ff830a2fdabb2326a7e9dbe803cb1e6ec997"
+   "bytes": 43015,
+   "sha256": "9d1b3e220a1c01c132ebc064d9d2f2c1228e03788a94ab93a4d6ca15b04f3877"
   },
   "papers/llm-lure-raters/docs/PREREG.md": {
    "bytes": 15385,
@@ -192,6 +192,10 @@
    "bytes": 8087,
    "sha256": "b9a4760cd2b09828004de95b52e03669fdaaf6718737dd8dcfe80f9a365206bb"
   },
+  "papers/llm-lure-raters/llr/solver_baseline.py": {
+   "bytes": 9244,
+   "sha256": "c2c480836633a852625d9aea19ac01eb202bb373538f5f55bcb076e472435194"
+  },
   "papers/llm-lure-raters/results/design_record.json": {
    "bytes": 26249,
    "sha256": "58e9c95ab51b84e9d7cf185b111b77b2acd3aa51f8a2adfa31899fa9ee603d5d"
@@ -291,6 +295,14 @@
   "papers/llm-lure-raters/results/posthoc_scaling.manifest.json": {
    "bytes": 1749,
    "sha256": "ef82649cca06bd6d99b1dd6c3f0883f73c7d72db553693fbc5a5ef4f31849862"
+  },
+  "papers/llm-lure-raters/results/posthoc_solver.json": {
+   "bytes": 56035,
+   "sha256": "04a858f901afa05c053404edd17b37f73db1e93c34b8d0d2d64e984498eb7c63"
+  },
+  "papers/llm-lure-raters/results/posthoc_solver.manifest.json": {
+   "bytes": 2048,
+   "sha256": "4f7efa0ccb32e00f6670e87ad38c9a6159f63c5cfbbb5ce8e8b8e53f4d19994d"
   },
   "papers/llm-lure-raters/results/registry_dates.json": {
    "bytes": 4440,
@@ -443,6 +455,10 @@
   "papers/llm-lure-raters/scripts/posthoc_scaling.py": {
    "bytes": 6456,
    "sha256": "adc961fea0537caac4fc16e1409b2c6f0ce47eb46f679817aa163e3be9ce7cb5"
+  },
+  "papers/llm-lure-raters/scripts/posthoc_solver.py": {
+   "bytes": 5943,
+   "sha256": "603c9ddbe0858ba7826006f35012e5e0c6dd903742108b0073397de58be7529c"
   },
   "papers/llm-lure-raters/scripts/queue_confirmatory.py": {
    "bytes": 6824,
@@ -797,5 +813,5 @@
    "sha256": "951e895e5cdcd1142491721d4ea0b4459d3134ae3b9eb16c99d00da3b1b8e37e"
   }
  },
- "source_commit": "08260f92bb674d26d7bba763daf9200c3de93981"
+ "source_commit": "a52a79f6895da734982b42beb46f047ca1b739c3"
 }

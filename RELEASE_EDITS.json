@@ -1,10 +1,10 @@
 {
  "files": [
   {
-   "edits": 8,
+   "edits": 9,
    "path": "papers/llm-lure-raters/docs/DEVIATIONS.md",
-   "sha256_of_record": "1622b883e0c2b7be2919db87672277629a4d6639f45a3b840112a8862457e972",
-   "sha256_shipped": "0b2741d259e2895b7d6b886ef990ff830a2fdabb2326a7e9dbe803cb1e6ec997"
+   "sha256_of_record": "28f23c67fff50db191c5e38c25f16e88f9d57cbc98c56c1dcb429c287c18bfa3",
+   "sha256_shipped": "9d1b3e220a1c01c132ebc064d9d2f2c1228e03788a94ab93a4d6ca15b04f3877"
   },
   {
    "code_digest": "e5f11ad5d624727deb7694aa8487303648c9ec1365bc5e9a22821a4d5cc65dfb",
@@ -277,6 +277,14 @@
    "sha256_shipped": "b9a4760cd2b09828004de95b52e03669fdaaf6718737dd8dcfe80f9a365206bb"
   },
   {
+   "code_digest": "a1f23c4752ea61a174e6c5a1886b747601f0fda2d19de96531d6a9737f0b2401",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/llr/solver_baseline.py",
+   "sha256_of_record": "6cac0145316d37f82d0e0847b33f56d45e53164e42e4c523eaea3a666f999be4",
+   "sha256_shipped": "c2c480836633a852625d9aea19ac01eb202bb373538f5f55bcb076e472435194"
+  },
+  {
    "code_digest": "1a7f608d77e7b7f244624fe395673995c7e5adf2ce1dcb5e52f8ad67af5448ca",
    "comments_removed": true,
    "edits": 0,
@@ -435,6 +443,14 @@
    "path": "papers/llm-lure-raters/scripts/posthoc_scaling.py",
    "sha256_of_record": "83ddda38e0a093615bf632d14ecda6e3d322860478a5dbab0223c75a08d1e8a1",
    "sha256_shipped": "adc961fea0537caac4fc16e1409b2c6f0ce47eb46f679817aa163e3be9ce7cb5"
+  },
+  {
+   "code_digest": "552a312665a8908ecc51cb949d520d96b2f6a6b81d349463d793454c098197ac",
+   "comments_removed": true,
+   "edits": 0,
+   "path": "papers/llm-lure-raters/scripts/posthoc_solver.py",
+   "sha256_of_record": "6a5879f51dfb2c4a30a4290ad8974f9ae9309a494137b9bc16493dcd7405084a",
+   "sha256_shipped": "603c9ddbe0858ba7826006f35012e5e0c6dd903742108b0073397de58be7529c"
   },
   {
    "code_digest": "946be07b62cc852e8904355d2680dfaa43690ccca6bcf3b859f56ac75eb5b296",

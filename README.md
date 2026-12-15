@@ -13,7 +13,7 @@ proofs and the record of every later deviation are part of this release.
 
 | Path | Contents |
 |---|---|
-| `papers/llm-lure-raters/llr/` | The package: rating instrument, model runner and server pins, frame and sample handling, the registered analyses (A1 to A3, B1 to B5), the post hoc analyses (P1 to P12) |
+| `papers/llm-lure-raters/llr/` | The package: rating instrument, model runner and server pins, frame and sample handling, the registered analyses (A1 to A3, B1 to B5), the post hoc analyses (P1 to P13) |
 | `papers/llm-lure-raters/scripts/` | The producer of every result file, the model runs, and `check_release.py` |
 | `papers/llm-lure-raters/results/` | Every result file, each with a `.manifest.json` naming its producer, the SHA-256 of its code and of its inputs |
 | `papers/llm-lure-raters/data/frame.jsonl` | The frame: every contract of the earlier study's frame with its band and stratum |
@@ -105,6 +105,7 @@ cmp results/second_round_analysis.json ../../previous/second_round_analysis.json
 | `posthoc_alttest.json` | `posthoc_alttest.py` | P10 |
 | `registry_dates.json` | `registry_dates.py` | P11, from the registry's answers in `config/registry_manifests.json` |
 | `posthoc_scaling.json` | `posthoc_scaling.py` | P12, up to four hours; its times are wall-clock seconds on the machine of the run and depend on its load, so a recomputation reproduces the bounds and the configurations that finished only where a run is far from the time limit |
+| `posthoc_solver.json` | `posthoc_solver.py` | P13, up to ten hours; the note on P12 applies to its times too |
 
 Not recomputable from this release alone: `frame.json` (needs the volume files), `seed_check.json`
 and the model runs (need the models and the pinned server), `model_publication.json`, `timestamp_blocks.json` and `config/registry_manifests.json` (read public services at the time of the run), `second_round.manifest.json`

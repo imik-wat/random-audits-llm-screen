@@ -1,0 +1,2369 @@
+{
+ "cases": [
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 401,
+     "largest_front": 1302,
+     "peak_rss_bytes": 215220224,
+     "run": true,
+     "seconds": 0.6039373749954393,
+     "seconds_after_search": 0.466859916006797
+    },
+    "solver": {
+     "best_chance": 0.06930847318013093,
+     "best_total": 359,
+     "binaries": 1681,
+     "cap": 644,
+     "nodes": 20259,
+     "peak_rss_bytes": 1924644864,
+     "proved_upper": 643.9999999980464,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 3417,
+     "run": false,
+     "seconds": 600.0121772920029,
+     "seconds_before_solving": 0.010640792002959643,
+     "status": 1,
+     "variables": 5041,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05009505345794637,
+     "best_total": 401,
+     "binaries": 1681,
+     "cap": 644,
+     "nodes": 10197,
+     "peak_rss_bytes": 1608318976,
+     "proved_upper": 489.0,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 3818,
+     "run": false,
+     "seconds": 600.1566110000058,
+     "seconds_before_solving": 0.31434695800271584,
+     "status": 1,
+     "variables": 5041,
+     "verified": true
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 512,
+     "largest_front": 4816,
+     "peak_rss_bytes": 912441344,
+     "run": true,
+     "seconds": 30.101074707999942,
+     "seconds_after_search": 29.708024874998955
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "least sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 20
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 330,
+     "largest_front": 275,
+     "peak_rss_bytes": 104382464,
+     "run": true,
+     "seconds": 0.2498945000115782,
+     "seconds_after_search": 0.11901208299968857
+    },
+    "solver": {
+     "best_chance": 0.0504730162767944,
+     "best_total": 325,
+     "binaries": 1682,
+     "cap": 548,
+     "nodes": 9269,
+     "peak_rss_bytes": 821133312,
+     "proved_upper": 547.9999999999947,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 3419,
+     "run": false,
+     "seconds": 600.0140809579898,
+     "seconds_before_solving": 0.011207749994355254,
+     "status": 1,
+     "variables": 5044,
+     "verified": true
+    },
+    "solver with rows": {
+     "binaries": 1682,
+     "cap": 548,
+     "nodes": null,
+     "peak_rss_bytes": 1892876288,
+     "proved_upper": null,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "rows": 3820,
+     "run": false,
+     "seconds": 600.0843523749936,
+     "seconds_before_solving": 0.2851178749988321,
+     "status": 1,
+     "variables": 5044
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 377,
+     "largest_front": 764,
+     "peak_rss_bytes": 172130304,
+     "run": true,
+     "seconds": 0.3870479159959359,
+     "seconds_after_search": 0.22498129100131337
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 416,
+     "largest_front": 1349,
+     "peak_rss_bytes": 262897664,
+     "run": true,
+     "seconds": 0.7940309580008034,
+     "seconds_after_search": 0.5764777500007767
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 476,
+     "largest_front": 2841,
+     "peak_rss_bytes": 669122560,
+     "run": true,
+     "seconds": 4.565466166008264,
+     "seconds_after_search": 4.220794708002359
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4306665472,
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "frame",
+   "placement": "most sampled",
+   "shape": "unflagged band, published rows",
+   "strata": 19,
+   "t": 20
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 51,
+     "largest_front": 0,
+     "peak_rss_bytes": 71925760,
+     "run": true,
+     "seconds": 0.0006440410070354119,
+     "seconds_after_search": 0.0005360000068321824
+    },
+    "solver": {
+     "best_chance": 0.056107539450613676,
+     "best_total": 51,
+     "binaries": 51,
+     "bound": 51,
+     "cap": 58,
+     "nodes": 1,
+     "peak_rss_bytes": 73269248,
+     "proved_upper": 51.0,
+     "rows": 3,
+     "run": true,
+     "seconds": 0.0025112919975072145,
+     "seconds_before_solving": 0.0007498750055674464,
+     "status": 0,
+     "variables": 51,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.056107539450613676,
+     "best_total": 51,
+     "binaries": 51,
+     "bound": 51,
+     "cap": 58,
+     "nodes": 0,
+     "peak_rss_bytes": 76185600,
+     "proved_upper": 51.0,
+     "rows": 403,
+     "run": true,
+     "seconds": 0.013641917001223192,
+     "seconds_before_solving": 0.005059292001533322,
+     "status": 0,
+     "variables": 51,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=1",
+   "strata": 1,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 58,
+     "largest_front": 0,
+     "peak_rss_bytes": 72351744,
+     "run": true,
+     "seconds": 0.0006886669871164486,
+     "seconds_after_search": 0.0005465839931275696
+    },
+    "solver": {
+     "best_chance": 0.09830508474576272,
+     "best_total": 58,
+     "binaries": 57,
+     "bound": 58,
+     "cap": 59,
+     "nodes": 1,
+     "peak_rss_bytes": 73728000,
+     "proved_upper": 58.0,
+     "rows": 3,
+     "run": true,
+     "seconds": 0.003269000008003786,
+     "seconds_before_solving": 0.0008282080088974908,
+     "status": 0,
+     "variables": 57,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.09830508474576272,
+     "best_total": 58,
+     "binaries": 57,
+     "bound": 58,
+     "cap": 59,
+     "nodes": 0,
+     "peak_rss_bytes": 76349440,
+     "proved_upper": 58.0,
+     "rows": 403,
+     "run": true,
+     "seconds": 0.017516541003715247,
+     "seconds_before_solving": 0.007605833001434803,
+     "status": 0,
+     "variables": 57,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=1",
+   "strata": 1,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 60,
+     "largest_front": 0,
+     "peak_rss_bytes": 72040448,
+     "run": true,
+     "seconds": 0.0007692079961998388,
+     "seconds_after_search": 0.0006050000083632767
+    },
+    "solver": {
+     "best_chance": 1.0,
+     "best_total": 60,
+     "binaries": 58,
+     "bound": 60,
+     "cap": 60,
+     "nodes": 1,
+     "peak_rss_bytes": 73613312,
+     "proved_upper": 60.0,
+     "rows": 3,
+     "run": true,
+     "seconds": 0.0027596250001806766,
+     "seconds_before_solving": 0.00082562500028871,
+     "status": 0,
+     "variables": 58,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 1.0,
+     "best_total": 60,
+     "binaries": 58,
+     "bound": 60,
+     "cap": 60,
+     "nodes": 0,
+     "peak_rss_bytes": 76300288,
+     "proved_upper": 60.0,
+     "rows": 403,
+     "run": true,
+     "seconds": 0.012563917000079527,
+     "seconds_before_solving": 0.006138959011877887,
+     "status": 0,
+     "variables": 58,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=1",
+   "strata": 1,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 69,
+     "largest_front": 33,
+     "peak_rss_bytes": 71991296,
+     "run": true,
+     "seconds": 0.0034178329951828346,
+     "seconds_after_search": 0.0030407499871216714
+    },
+    "solver": {
+     "best_chance": 0.05012346623645056,
+     "best_total": 69,
+     "binaries": 103,
+     "bound": 69,
+     "cap": 112,
+     "nodes": 7,
+     "peak_rss_bytes": 89374720,
+     "proved_upper": 69.0,
+     "rows": 108,
+     "run": true,
+     "seconds": 0.1898788329999661,
+     "seconds_before_solving": 0.0014251249958761036,
+     "status": 0,
+     "variables": 205,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05012346623645056,
+     "best_total": 69,
+     "binaries": 103,
+     "bound": 69,
+     "cap": 112,
+     "nodes": 0,
+     "peak_rss_bytes": 91734016,
+     "proved_upper": 68.99999999999996,
+     "rows": 508,
+     "run": true,
+     "seconds": 0.1158631250000326,
+     "seconds_before_solving": 0.010680999999749474,
+     "status": 0,
+     "variables": 205,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=2",
+   "strata": 2,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 86,
+     "largest_front": 27,
+     "peak_rss_bytes": 72515584,
+     "run": true,
+     "seconds": 0.0038520829984918237,
+     "seconds_after_search": 0.003255333998822607
+    },
+    "solver": {
+     "best_chance": 0.051890298993585354,
+     "best_total": 86,
+     "binaries": 116,
+     "bound": 86,
+     "cap": 116,
+     "nodes": 1,
+     "peak_rss_bytes": 99975168,
+     "proved_upper": 86.0,
+     "rows": 181,
+     "run": true,
+     "seconds": 0.3286716250004247,
+     "seconds_before_solving": 0.0018876659887610003,
+     "status": 0,
+     "variables": 290,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.050559282068343835,
+     "best_total": 86,
+     "binaries": 116,
+     "bound": 86,
+     "cap": 116,
+     "nodes": 0,
+     "peak_rss_bytes": 92848128,
+     "proved_upper": 86.0,
+     "rows": 582,
+     "run": true,
+     "seconds": 0.09648824999749195,
+     "seconds_before_solving": 0.013807541996357031,
+     "status": 0,
+     "variables": 290,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=2",
+   "strata": 2,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 101,
+     "largest_front": 16,
+     "peak_rss_bytes": 72122368,
+     "run": true,
+     "seconds": 0.0037857080023968592,
+     "seconds_after_search": 0.0029936670034658164
+    },
+    "solver": {
+     "best_chance": 0.05073537474197452,
+     "best_total": 101,
+     "binaries": 116,
+     "bound": 101,
+     "cap": 117,
+     "nodes": 1,
+     "peak_rss_bytes": 86867968,
+     "proved_upper": 100.99999999999842,
+     "rows": 240,
+     "run": true,
+     "seconds": 0.10022187500726432,
+     "seconds_before_solving": 0.0013947080005891621,
+     "status": 0,
+     "variables": 348,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05029910630871648,
+     "best_total": 101,
+     "binaries": 116,
+     "bound": 101,
+     "cap": 117,
+     "nodes": 0,
+     "peak_rss_bytes": 90488832,
+     "proved_upper": 101.0,
+     "rows": 640,
+     "run": true,
+     "seconds": 0.10852275000070222,
+     "seconds_before_solving": 0.012445207990822382,
+     "status": 0,
+     "variables": 348,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=2",
+   "strata": 2,
+   "t": 3
+  },
+  {
+   "bounds_agree": false,
+   "configurations": {
+    "programme": {
+     "bound": 118,
+     "largest_front": 1,
+     "peak_rss_bytes": 72302592,
+     "run": true,
+     "seconds": 0.00494104198878631,
+     "seconds_after_search": 0.003936875000363216
+    },
+    "solver": {
+     "best_chance": 0.05,
+     "best_total": 119,
+     "binaries": 116,
+     "bound": 119,
+     "cap": 119,
+     "nodes": 1,
+     "peak_rss_bytes": 77365248,
+     "proved_upper": 119.0,
+     "rows": 358,
+     "run": true,
+     "seconds": 0.010703334002755582,
+     "seconds_before_solving": 0.0016381669993279502,
+     "status": 0,
+     "variables": 464,
+     "verified": false
+    },
+    "solver with rows": {
+     "best_chance": 0.05,
+     "best_total": 119,
+     "binaries": 116,
+     "bound": 119,
+     "cap": 119,
+     "nodes": 1,
+     "peak_rss_bytes": 83673088,
+     "proved_upper": 119.0,
+     "rows": 758,
+     "run": true,
+     "seconds": 0.03859024999837857,
+     "seconds_before_solving": 0.013158374989870936,
+     "status": 0,
+     "variables": 464,
+     "verified": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=2",
+   "strata": 2,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 76,
+     "largest_front": 83,
+     "peak_rss_bytes": 72646656,
+     "run": true,
+     "seconds": 0.008091291994787753,
+     "seconds_after_search": 0.007245499989949167
+    },
+    "solver": {
+     "best_chance": 0.05099551729429817,
+     "best_total": 76,
+     "binaries": 155,
+     "bound": 76,
+     "cap": 112,
+     "nodes": 1019,
+     "peak_rss_bytes": 193380352,
+     "proved_upper": 76.0,
+     "rows": 215,
+     "run": true,
+     "seconds": 3.1691392499924405,
+     "seconds_before_solving": 0.0015532499965047464,
+     "status": 0,
+     "variables": 361,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05033937358778459,
+     "best_total": 76,
+     "binaries": 155,
+     "bound": 76,
+     "cap": 112,
+     "nodes": 896,
+     "peak_rss_bytes": 192135168,
+     "proved_upper": 76.0,
+     "rows": 616,
+     "run": true,
+     "seconds": 2.1374295829882612,
+     "seconds_before_solving": 0.016649665994918905,
+     "status": 0,
+     "variables": 361,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=3",
+   "strata": 3,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 98,
+     "largest_front": 139,
+     "peak_rss_bytes": 74448896,
+     "run": true,
+     "seconds": 0.012598333996720612,
+     "seconds_after_search": 0.010567457997240126
+    },
+    "solver": {
+     "best_chance": 0.05002733535121635,
+     "best_total": 98,
+     "binaries": 174,
+     "bound": 98,
+     "cap": 150,
+     "nodes": 1174,
+     "peak_rss_bytes": 161120256,
+     "proved_upper": 98.0,
+     "rows": 359,
+     "run": true,
+     "seconds": 4.533721500003594,
+     "seconds_before_solving": 0.0025730000052135438,
+     "status": 0,
+     "variables": 522,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05002733535121635,
+     "best_total": 98,
+     "binaries": 174,
+     "bound": 98,
+     "cap": 150,
+     "nodes": 4144,
+     "peak_rss_bytes": 184467456,
+     "proved_upper": 98.0,
+     "rows": 760,
+     "run": true,
+     "seconds": 6.933398041001055,
+     "seconds_before_solving": 0.02172900000005029,
+     "status": 0,
+     "variables": 522,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=3",
+   "strata": 3,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 117,
+     "largest_front": 420,
+     "peak_rss_bytes": 78036992,
+     "run": true,
+     "seconds": 0.01575024999328889,
+     "seconds_after_search": 0.012270833991351537
+    },
+    "solver": {
+     "best_chance": 0.05010380679096442,
+     "best_total": 117,
+     "binaries": 174,
+     "bound": 117,
+     "cap": 174,
+     "nodes": 2905,
+     "peak_rss_bytes": 213123072,
+     "proved_upper": 117.0,
+     "rows": 477,
+     "run": true,
+     "seconds": 7.236441541987006,
+     "seconds_before_solving": 0.002176416994188912,
+     "status": 0,
+     "variables": 638,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.050181906833595566,
+     "best_total": 117,
+     "binaries": 174,
+     "bound": 117,
+     "cap": 174,
+     "nodes": 73,
+     "peak_rss_bytes": 156532736,
+     "proved_upper": 117.0,
+     "rows": 879,
+     "run": true,
+     "seconds": 1.364403792002122,
+     "seconds_before_solving": 0.02106975000060629,
+     "status": 0,
+     "variables": 638,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=3",
+   "strata": 3,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 148,
+     "largest_front": 263,
+     "peak_rss_bytes": 77381632,
+     "run": true,
+     "seconds": 0.01327058399328962,
+     "seconds_after_search": 0.009764917005668394
+    },
+    "solver": {
+     "best_chance": 0.050931481151188944,
+     "best_total": 148,
+     "binaries": 174,
+     "bound": 148,
+     "cap": 176,
+     "nodes": 249,
+     "peak_rss_bytes": 162136064,
+     "proved_upper": 148.0,
+     "rows": 713,
+     "run": true,
+     "seconds": 2.160223083003075,
+     "seconds_before_solving": 0.0024322079989360645,
+     "status": 0,
+     "variables": 870,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05054135313893281,
+     "best_total": 148,
+     "binaries": 174,
+     "bound": 148,
+     "cap": 176,
+     "nodes": 145,
+     "peak_rss_bytes": 156205056,
+     "proved_upper": 148.0,
+     "rows": 1114,
+     "run": true,
+     "seconds": 2.7217689590033842,
+     "seconds_before_solving": 0.02237487499951385,
+     "status": 0,
+     "variables": 870,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=3",
+   "strata": 3,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 80,
+     "largest_front": 189,
+     "peak_rss_bytes": 74039296,
+     "run": true,
+     "seconds": 0.016782874998170882,
+     "seconds_after_search": 0.015211082994937897
+    },
+    "solver": {
+     "best_chance": 0.05009493830430904,
+     "best_total": 80,
+     "binaries": 207,
+     "bound": 80,
+     "cap": 112,
+     "nodes": 277874,
+     "peak_rss_bytes": 390660096,
+     "proved_upper": 80.0,
+     "rows": 322,
+     "run": true,
+     "seconds": 269.88806745799957,
+     "seconds_before_solving": 0.0019540000066626817,
+     "status": 0,
+     "variables": 517,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05038577191746882,
+     "best_total": 80,
+     "binaries": 207,
+     "bound": 80,
+     "cap": 112,
+     "nodes": 28773,
+     "peak_rss_bytes": 310886400,
+     "proved_upper": 80.0,
+     "rows": 724,
+     "run": true,
+     "seconds": 65.43332916600048,
+     "seconds_before_solving": 0.036399666001670994,
+     "status": 0,
+     "variables": 517,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=4",
+   "strata": 4,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 104,
+     "largest_front": 578,
+     "peak_rss_bytes": 80265216,
+     "run": true,
+     "seconds": 0.09127345899469219,
+     "seconds_after_search": 0.08419804100412875
+    },
+    "solver": {
+     "best_chance": 0.05008706259562708,
+     "best_total": 104,
+     "binaries": 232,
+     "bound": 104,
+     "cap": 150,
+     "nodes": 242093,
+     "peak_rss_bytes": 490749952,
+     "proved_upper": 104.0,
+     "rows": 537,
+     "run": true,
+     "seconds": 351.5667559160065,
+     "seconds_before_solving": 0.0037619999930029735,
+     "status": 0,
+     "variables": 754,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05013974462884303,
+     "best_total": 104,
+     "binaries": 232,
+     "bound": 104,
+     "cap": 150,
+     "nodes": 130970,
+     "peak_rss_bytes": 405979136,
+     "proved_upper": 104.0,
+     "rows": 939,
+     "run": true,
+     "seconds": 188.61898337499588,
+     "seconds_before_solving": 0.026222624990623444,
+     "status": 0,
+     "variables": 754,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=4",
+   "strata": 4,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 125,
+     "largest_front": 1385,
+     "peak_rss_bytes": 94453760,
+     "run": true,
+     "seconds": 0.13612887500494253,
+     "seconds_after_search": 0.12992858300276566
+    },
+    "solver": {
+     "best_chance": 0.050288416074836306,
+     "best_total": 125,
+     "binaries": 232,
+     "bound": 125,
+     "cap": 185,
+     "nodes": 216843,
+     "peak_rss_bytes": 400818176,
+     "proved_upper": 125.0,
+     "rows": 714,
+     "run": true,
+     "seconds": 347.5273789999919,
+     "seconds_before_solving": 0.0025655420031398535,
+     "status": 0,
+     "variables": 928,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05021526333537305,
+     "best_total": 125,
+     "binaries": 232,
+     "bound": 125,
+     "cap": 185,
+     "nodes": 40228,
+     "peak_rss_bytes": 297369600,
+     "proved_upper": 125.0,
+     "rows": 1116,
+     "run": true,
+     "seconds": 77.82136095799797,
+     "seconds_before_solving": 0.02803499999572523,
+     "status": 0,
+     "variables": 928,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=4",
+   "strata": 4,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 163,
+     "largest_front": 1650,
+     "peak_rss_bytes": 112197632,
+     "run": true,
+     "seconds": 0.2955769580003107,
+     "seconds_after_search": 0.2871811249933671
+    },
+    "solver": {
+     "best_chance": 0.05009256611783935,
+     "best_total": 163,
+     "binaries": 232,
+     "bound": 163,
+     "cap": 233,
+     "nodes": 101929,
+     "peak_rss_bytes": 453902336,
+     "proved_upper": 163.0,
+     "rows": 1068,
+     "run": true,
+     "seconds": 304.30837958300253,
+     "seconds_before_solving": 0.003068958001676947,
+     "status": 0,
+     "variables": 1276,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.051363618501633665,
+     "best_total": 163,
+     "binaries": 232,
+     "bound": 163,
+     "cap": 233,
+     "nodes": 37241,
+     "peak_rss_bytes": 313425920,
+     "proved_upper": 163.0,
+     "rows": 1470,
+     "run": true,
+     "seconds": 102.92140583299624,
+     "seconds_before_solving": 0.030005332999280654,
+     "status": 0,
+     "variables": 1276,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=4",
+   "strata": 4,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 232,
+     "largest_front": 23,
+     "peak_rss_bytes": 73678848,
+     "run": true,
+     "seconds": 0.019971625006292015,
+     "seconds_after_search": 0.00816875000600703
+    },
+    "solver": {
+     "best_chance": 0.0505302454704851,
+     "best_total": 232,
+     "binaries": 232,
+     "bound": 232,
+     "cap": 238,
+     "nodes": 20,
+     "peak_rss_bytes": 138641408,
+     "proved_upper": 232.0,
+     "rows": 1953,
+     "run": true,
+     "seconds": 0.8414934999891557,
+     "seconds_before_solving": 0.004701541998656467,
+     "status": 0,
+     "variables": 2146,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.0505302454704851,
+     "best_total": 232,
+     "binaries": 232,
+     "bound": 232,
+     "cap": 238,
+     "nodes": 22,
+     "peak_rss_bytes": 166658048,
+     "proved_upper": 232.0,
+     "rows": 2355,
+     "run": true,
+     "seconds": 0.8356904579995899,
+     "seconds_before_solving": 0.036574207988451235,
+     "status": 0,
+     "variables": 2146,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=4",
+   "strata": 4,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 84,
+     "largest_front": 672,
+     "peak_rss_bytes": 80117760,
+     "run": true,
+     "seconds": 0.07957016699947417,
+     "seconds_after_search": 0.074835167004494
+    },
+    "solver": {
+     "best_chance": 0.050023134565927614,
+     "best_total": 84,
+     "binaries": 311,
+     "cap": 112,
+     "nodes": 612585,
+     "peak_rss_bytes": 956383232,
+     "proved_upper": 111.99999999945958,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 536,
+     "run": false,
+     "seconds": 600.0310193330079,
+     "seconds_before_solving": 0.0021785420103697106,
+     "status": 1,
+     "variables": 829,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05026251831659563,
+     "best_total": 84,
+     "binaries": 311,
+     "cap": 112,
+     "nodes": 618354,
+     "peak_rss_bytes": 643465216,
+     "proved_upper": 111.99999999969418,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 940,
+     "run": false,
+     "seconds": 600.0258907499956,
+     "seconds_before_solving": 0.03174320900870953,
+     "status": 1,
+     "variables": 829,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=6",
+   "strata": 6,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 110,
+     "largest_front": 6819,
+     "peak_rss_bytes": 212385792,
+     "run": true,
+     "seconds": 1.8801835000049323,
+     "seconds_after_search": 1.868495292001171
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=6",
+   "strata": 6,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 134,
+     "largest_front": 40623,
+     "peak_rss_bytes": 1583529984,
+     "run": true,
+     "seconds": 34.10680091599352,
+     "seconds_after_search": 34.085740750000696
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=6",
+   "strata": 6,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=6",
+   "strata": 6,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=6",
+   "strata": 6,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 87,
+     "largest_front": 1480,
+     "peak_rss_bytes": 112869376,
+     "run": true,
+     "seconds": 0.6625334170093993,
+     "seconds_after_search": 0.6413225829892326
+    },
+    "solver": {
+     "best_chance": 0.05007208604237945,
+     "best_total": 86,
+     "binaries": 519,
+     "cap": 112,
+     "nodes": 206611,
+     "peak_rss_bytes": 955219968,
+     "proved_upper": 111.9999999996917,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 964,
+     "run": false,
+     "seconds": 600.0076850000041,
+     "seconds_before_solving": 0.0032096659997478127,
+     "status": 1,
+     "variables": 1453,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05067947997661392,
+     "best_total": 87,
+     "binaries": 519,
+     "cap": 112,
+     "nodes": 577418,
+     "peak_rss_bytes": 829964288,
+     "proved_upper": 111.99999999998819,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 1372,
+     "run": false,
+     "seconds": 600.035193417003,
+     "seconds_before_solving": 0.06533500000659842,
+     "status": 1,
+     "variables": 1453,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=10",
+   "strata": 10,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 115,
+     "largest_front": 42966,
+     "peak_rss_bytes": 1599242240,
+     "run": true,
+     "seconds": 266.77236145798815,
+     "seconds_after_search": 266.7180234999978
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=10",
+   "strata": 10,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4305600512,
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=10",
+   "strata": 10,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=10",
+   "strata": 10,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=10",
+   "strata": 10,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 90,
+     "largest_front": 1620,
+     "peak_rss_bytes": 271089664,
+     "run": true,
+     "seconds": 3.2647304169950075,
+     "seconds_after_search": 3.097652458003722
+    },
+    "solver": {
+     "best_chance": 0.050182409009649834,
+     "best_total": 89,
+     "binaries": 1039,
+     "cap": 112,
+     "nodes": 29914,
+     "peak_rss_bytes": 1275805696,
+     "proved_upper": 111.99999999988152,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 2034,
+     "run": false,
+     "seconds": 600.0172521659988,
+     "seconds_before_solving": 0.005722833011532202,
+     "status": 1,
+     "variables": 3013,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.050202171039555286,
+     "best_total": 90,
+     "binaries": 1039,
+     "cap": 112,
+     "nodes": 323515,
+     "peak_rss_bytes": 1067810816,
+     "proved_upper": 111.9999999999803,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 2452,
+     "run": false,
+     "seconds": 600.0506160000077,
+     "seconds_before_solving": 0.2577106660028221,
+     "status": 1,
+     "variables": 3013,
+     "verified": true
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=20",
+   "strata": 20,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=20",
+   "strata": 20,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=20",
+   "strata": 20,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=20",
+   "strata": 20,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=20",
+   "strata": 20,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 92,
+     "largest_front": 1623,
+     "peak_rss_bytes": 718635008,
+     "run": true,
+     "seconds": 9.434088499998325,
+     "seconds_after_search": 8.12643879200914
+    },
+    "solver": {
+     "best_chance": 0.05004596757861597,
+     "best_total": 90,
+     "binaries": 2079,
+     "cap": 112,
+     "nodes": 11138,
+     "peak_rss_bytes": 836927488,
+     "proved_upper": 111.99999999982234,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 4174,
+     "run": false,
+     "seconds": 600.0258328330092,
+     "seconds_before_solving": 0.010473750007804483,
+     "status": 1,
+     "variables": 6133,
+     "verified": true
+    },
+    "solver with rows": {
+     "binaries": 2079,
+     "cap": 112,
+     "nodes": null,
+     "peak_rss_bytes": 915210240,
+     "proved_upper": null,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "rows": 4612,
+     "run": false,
+     "seconds": 600.070995874994,
+     "seconds_before_solving": 1.4991073749988573,
+     "status": 1,
+     "variables": 6133
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=40",
+   "strata": 40,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=40",
+   "strata": 40,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=40",
+   "strata": 40,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=40",
+   "strata": 40,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "strata",
+   "placement": "spread",
+   "shape": "L=40",
+   "strata": 40,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 236,
+     "largest_front": 29088,
+     "peak_rss_bytes": 984334336,
+     "run": true,
+     "seconds": 167.63588724999863,
+     "seconds_after_search": 167.5778975830035
+    },
+    "solver": {
+     "best_chance": 0.05388937011988454,
+     "best_total": 218,
+     "binaries": 600,
+     "cap": 342,
+     "nodes": 208667,
+     "peak_rss_bytes": 627228672,
+     "proved_upper": 341.9999999998548,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 1110,
+     "run": false,
+     "seconds": 600.018846166,
+     "seconds_before_solving": 0.0037676250067306682,
+     "status": 1,
+     "variables": 1680,
+     "verified": true
+    },
+    "solver with rows": {
+     "binaries": 600,
+     "cap": 342,
+     "nodes": null,
+     "peak_rss_bytes": 606273536,
+     "proved_upper": null,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "rows": 1518,
+     "run": false,
+     "seconds": 600.0310948330007,
+     "seconds_before_solving": 0.11179987499781419,
+     "status": 1,
+     "variables": 1680
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=1",
+   "strata": 10,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "did not finish within 600 s",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=1",
+   "strata": 10,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=1",
+   "strata": 10,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=1",
+   "strata": 10,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=1",
+   "strata": 10,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 87,
+     "largest_front": 1480,
+     "peak_rss_bytes": 112558080,
+     "run": true,
+     "seconds": 0.6686037920007948,
+     "seconds_after_search": 0.6471126670076046
+    },
+    "solver": {
+     "best_chance": 0.05007208604237945,
+     "best_total": 86,
+     "binaries": 519,
+     "cap": 112,
+     "nodes": 195333,
+     "peak_rss_bytes": 947060736,
+     "proved_upper": 111.9999999996917,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 964,
+     "run": false,
+     "seconds": 600.0073866250023,
+     "seconds_before_solving": 0.0034389579959679395,
+     "status": 1,
+     "variables": 1453,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05067947997661392,
+     "best_total": 87,
+     "binaries": 519,
+     "cap": 112,
+     "nodes": 544527,
+     "peak_rss_bytes": 804765696,
+     "proved_upper": 111.99999999998819,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 1372,
+     "run": false,
+     "seconds": 600.045510625001,
+     "seconds_before_solving": 0.06695566698908806,
+     "status": 1,
+     "variables": 1453,
+     "verified": true
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=3",
+   "strata": 10,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 115,
+     "largest_front": 42966,
+     "peak_rss_bytes": 1561985024,
+     "run": true,
+     "seconds": 267.6981063330022,
+     "seconds_after_search": 267.64268729100877
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=3",
+   "strata": 10,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4358488064,
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=3",
+   "strata": 10,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=3",
+   "strata": 10,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=3",
+   "strata": 10,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 44,
+     "largest_front": 191,
+     "peak_rss_bytes": 73957376,
+     "run": true,
+     "seconds": 0.05554212500283029,
+     "seconds_after_search": 0.04387924999173265
+    },
+    "solver": {
+     "best_chance": 0.050015244767963124,
+     "best_total": 44,
+     "binaries": 339,
+     "cap": 55,
+     "nodes": 371943,
+     "peak_rss_bytes": 750878720,
+     "proved_upper": 54.999999999991296,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 640,
+     "run": false,
+     "seconds": 600.029569958002,
+     "seconds_before_solving": 0.002754792003543116,
+     "status": 1,
+     "variables": 949,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.050169877949170126,
+     "best_total": 44,
+     "binaries": 339,
+     "cap": 55,
+     "nodes": 804837,
+     "peak_rss_bytes": 470171648,
+     "proved_upper": 53.0,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 1048,
+     "run": false,
+     "seconds": 600.0222912089957,
+     "seconds_before_solving": 0.04304470900387969,
+     "status": 1,
+     "variables": 949,
+     "verified": true
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=6",
+   "strata": 10,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 59,
+     "largest_front": 3140,
+     "peak_rss_bytes": 152322048,
+     "run": true,
+     "seconds": 2.4846309999993537,
+     "seconds_after_search": 2.4516740840044804
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=6",
+   "strata": 10,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 72,
+     "largest_front": 29960,
+     "peak_rss_bytes": 998604800,
+     "run": true,
+     "seconds": 182.215037499991,
+     "seconds_after_search": 182.16489437498967
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=6",
+   "strata": 10,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 5013815296,
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=6",
+   "strata": 10,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=6",
+   "strata": 10,
+   "t": 10
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 21,
+     "largest_front": 36,
+     "peak_rss_bytes": 72253440,
+     "run": true,
+     "seconds": 0.025623415989684872,
+     "seconds_after_search": 0.019876042002579197
+    },
+    "solver": {
+     "best_chance": 0.051932522723800806,
+     "best_total": 21,
+     "binaries": 189,
+     "cap": 26,
+     "nodes": 734299,
+     "peak_rss_bytes": 776585216,
+     "proved_upper": 25.999999999747534,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 370,
+     "run": false,
+     "seconds": 600.0309490830114,
+     "seconds_before_solving": 0.002213125000707805,
+     "status": 1,
+     "variables": 529,
+     "verified": true
+    },
+    "solver with rows": {
+     "best_chance": 0.05078345773565295,
+     "best_total": 21,
+     "binaries": 189,
+     "bound": 21,
+     "cap": 26,
+     "nodes": 15146,
+     "peak_rss_bytes": 185352192,
+     "proved_upper": 21.0,
+     "rows": 778,
+     "run": true,
+     "seconds": 9.060868791988469,
+     "seconds_before_solving": 0.02338716699159704,
+     "status": 0,
+     "variables": 529,
+     "verified": true
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=12",
+   "strata": 10,
+   "t": 1
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 28,
+     "largest_front": 201,
+     "peak_rss_bytes": 73220096,
+     "run": true,
+     "seconds": 0.05964249999669846,
+     "seconds_after_search": 0.04487399999925401
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "best_chance": 0.0534408768872508,
+     "best_total": 28,
+     "binaries": 248,
+     "bound": 28,
+     "cap": 35,
+     "nodes": 315185,
+     "peak_rss_bytes": 302923776,
+     "proved_upper": 28.0,
+     "rows": 1116,
+     "run": true,
+     "seconds": 275.1323428750038,
+     "seconds_before_solving": 0.03919924999354407,
+     "status": 0,
+     "variables": 917,
+     "verified": true
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=12",
+   "strata": 10,
+   "t": 2
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 35,
+     "largest_front": 1276,
+     "peak_rss_bytes": 90963968,
+     "run": true,
+     "seconds": 0.6266827089857543,
+     "seconds_after_search": 0.600325541003258
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "best_chance": 0.05050204498591677,
+     "best_total": 35,
+     "binaries": 307,
+     "cap": 43,
+     "nodes": 335208,
+     "peak_rss_bytes": 452968448,
+     "proved_upper": 42.99999999999849,
+     "reason": "the solver stopped: Time limit reached. (HiGHS Status 13: Time limit reached)",
+     "rows": 1560,
+     "run": false,
+     "seconds": 600.0272091670049,
+     "seconds_before_solving": 0.05697345800581388,
+     "status": 1,
+     "variables": 1411,
+     "verified": true
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=12",
+   "strata": 10,
+   "t": 3
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "bound": 48,
+     "largest_front": 29330,
+     "peak_rss_bytes": 1071661056,
+     "run": true,
+     "seconds": 134.47327045899874,
+     "seconds_after_search": 134.41502237498935
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=12",
+   "strata": 10,
+   "t": 5
+  },
+  {
+   "bounds_agree": true,
+   "configurations": {
+    "programme": {
+     "reason": "stopped at the memory cap of 4294967296 bytes",
+     "resident_bytes": 4393664512,
+     "run": false
+    },
+    "solver": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    },
+    "solver with rows": {
+     "reason": "a smaller t of this sequence did not finish",
+     "run": false
+    }
+   },
+   "grid": "fraction",
+   "placement": "spread",
+   "shape": "n=12",
+   "strata": 10,
+   "t": 10
+  }
+ ],
+ "cases_where_bounds_disagree": 1,
+ "confidence": 0.95,
+ "elapsed_seconds": 20173.055682459002,
+ "note": "Post hoc analysis P13 (docs/DEVIATIONS.md), not a registered analysis: the exact bound by the programme and by a general mixed-integer solver. Inputs are design shapes and made-up positives; no label or model answer is read. Times are wall-clock seconds on the machine of the run and are not reproducible to the digit.",
+ "settings": {
+  "configurations": [
+   "programme",
+   "solver",
+   "solver with rows"
+  ],
+  "limit_seconds": 600.0,
+  "memory_cap_bytes": 4294967296,
+  "total_budget_seconds": 36000.0
+ },
+ "trial": false
+}
