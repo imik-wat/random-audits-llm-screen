@@ -13,13 +13,14 @@ proofs and the record of every later deviation are part of this release.
 
 | Path | Contents |
 |---|---|
-| `papers/llm-lure-raters/llr/` | The package: rating instrument, model runner and server pins, frame and sample handling, the registered analyses (A1 to A3, B1 to B5), the post hoc analyses (P1 to P13) |
+| `papers/llm-lure-raters/llr/` | The package: rating instrument, model runner and server pins, frame and sample handling, the registered analyses (A1 to A3, B1 to B5), the post hoc analyses (P1 to P20) |
 | `papers/llm-lure-raters/scripts/` | The producer of every result file, the model runs, and `check_release.py` |
 | `papers/llm-lure-raters/results/` | Every result file, each with a `.manifest.json` naming its producer, the SHA-256 of its code and of its inputs |
 | `papers/llm-lure-raters/data/frame.jsonl` | The frame: every contract of the earlier study's frame with its band and stratum |
 | `papers/llm-lure-raters/config/` | The models (tag, digest, default parameters) and their publication record |
 | `papers/llm-lure-raters/docs/` | The registration (`PREREG.md`), its freeze record (`prereg_freeze.json`), the OpenTimestamps proofs of both, and the record of deviations and post hoc analyses (`DEVIATIONS.md`) |
 | `runs/development/`, `runs/frame/`, `runs/sample/` | Every model answer: one `episodes.jsonl` and one `run.json` per model and pass |
+| `runs/screening/` | Every model answer of the experiment on labelled reviews (P19): one `episodes.jsonl` per model and review, with the identifier of the record and without its title or abstract |
 | `runs/seedcheck/` | The repeated requests of the seed check |
 | `runs/second_round/` | The second human round: the blinded sheet, its key, the rating page as served, and the three returned sheets named by role (`P1`, `P2`: the pair; `T`: the tie-breaker, an author), with their free-text notes column emptied |
 | `runs/logs/queue_confirmatory.log` | The log of the confirmatory queue (starts and stops) |
@@ -39,6 +40,9 @@ rater's role, tier, sheet digest and hand-in time.
   `papers/lure-broadcast/release_repo/`; the manifests give the SHA-256 of every file read from it.
 - The per-chain token volume files from which `scripts/build_frame.py` rebuilt the frame; the frame
   itself is shipped and `results/frame.json` records the comparison with the published design.
+- The records of the four systematic reviews of P19: SYNERGY, DOI 10.34894/HE6NAQ, and the table of
+  SYNERGY+, DOI 10.34894/DDCVCV, both CC0 1.0. `config/screening_data.json` gives the path and the
+  SHA-256 of every file read.
 - The model weights. `config/models.json` gives each model's tag and digest as served by Ollama
   0.40.5; the runner refused any other digest.
 - The manuscript, the code that formats results for it, and the tests.
@@ -106,6 +110,13 @@ cmp results/second_round_analysis.json ../../previous/second_round_analysis.json
 | `registry_dates.json` | `registry_dates.py` | P11, from the registry's answers in `config/registry_manifests.json` |
 | `posthoc_scaling.json` | `posthoc_scaling.py` | P12, up to four hours; its times are wall-clock seconds on the machine of the run and depend on its load, so a recomputation reproduces the bounds and the configurations that finished only where a run is far from the time limit |
 | `posthoc_solver.json` | `posthoc_solver.py` | P13, up to ten hours; the note on P12 applies to its times too |
+| `posthoc_design.json` | `posthoc_design.py` | P14, about 50 minutes with six processes; the simulation that the paper reports |
+| `weak_votes.json` | `describe_weak_votes.py` | P15 |
+| `posthoc_union.json` | `posthoc_union.py` | P16 |
+| `posthoc_missed.json` | `posthoc_missed.py` | P17 |
+| `posthoc_screens.json` | `posthoc_screens.py` | P18 |
+| `screening.json` | `posthoc_screening.py` | P19; needs the files named in `config/screening_data.json`, placed under `runs/synergy/` |
+| `posthoc_simple_audit.json` | `posthoc_simple_audit.py` | P20 |
 
 Not recomputable from this release alone: `frame.json` (needs the volume files), `seed_check.json`
 and the model runs (need the models and the pinned server), `model_publication.json`, `timestamp_blocks.json` and `config/registry_manifests.json` (read public services at the time of the run), `second_round.manifest.json`

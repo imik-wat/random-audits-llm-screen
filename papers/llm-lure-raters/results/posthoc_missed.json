@@ -1,0 +1,63 @@
+{
+ "confidence": 0.95,
+ "contracts_in_h": 14,
+ "levels": [
+  {
+   "outside_h": 48,
+   "q": 1.0,
+   "with_h_at_least": 50,
+   "with_h_at_most": 51
+  },
+  {
+   "outside_h": 54,
+   "q": 0.9,
+   "with_h_at_least": 66,
+   "with_h_at_most": 87
+  },
+  {
+   "outside_h": 61,
+   "q": 0.8,
+   "with_h_at_least": 84,
+   "with_h_at_most": 111
+  },
+  {
+   "outside_h": 70,
+   "q": 0.7,
+   "with_h_at_least": 106,
+   "with_h_at_most": 139
+  },
+  {
+   "outside_h": 82,
+   "q": 0.6,
+   "with_h_at_least": 133,
+   "with_h_at_most": 174
+  },
+  {
+   "outside_h": 99,
+   "q": 0.5,
+   "with_h_at_least": 170,
+   "with_h_at_most": 220
+  },
+  {
+   "outside_h": 124,
+   "q": 0.4,
+   "with_h_at_least": 225,
+   "with_h_at_most": 288
+  },
+  {
+   "outside_h": 166,
+   "q": 0.3,
+   "with_h_at_least": 314,
+   "with_h_at_most": 400
+  },
+  {
+   "outside_h": 250,
+   "q": 0.2,
+   "with_h_at_least": 491,
+   "with_h_at_most": 621
+  }
+ ],
+ "lures_found_in_h": 2,
+ "note": "Post hoc analysis P17 (docs/DEVIATIONS.md), not a registered analysis. The probability of recognising a positive is assumed, not estimated.",
+ "trial": false
+}

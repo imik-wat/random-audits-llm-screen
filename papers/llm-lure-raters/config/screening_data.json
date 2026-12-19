@@ -1,0 +1,17 @@
+{
+ "sha256": {
+  "data/reviews.csv": "c27a7da84a21e5ec859973bc3fa1f906f5942de174cee6f14023bcb78a771c72",
+  "data_v1/Bos_2018/labels.csv": "3712e45718bc3ef487fd36308b879541f52ef39b292702219a5d21e807f16989",
+  "data_v1/Bos_2018/works_1.zip": "62a0d7d65ca2b0cd16aa0bd1f2168e6e5e745729f02ced83737a69ea615f88ca",
+  "data_v1/Leenaars_2019/labels.csv": "ef7ee7191c9ced5b67dc2b3f8b1b8e256f428f07568d4b9b0a2a93a33d8bc456",
+  "data_v1/Leenaars_2019/works_1.zip": "cffa279798b8d11a3b09c129f61509b163b2d685565ced722ee23a3fb7d85ed4",
+  "data_v1/Wolters_2018/labels.csv": "42cae40307aa5e5ffa9565181da74b6aaea21a0361de78ec6c213ae788da2ee1",
+  "data_v1/Wolters_2018/works_1.zip": "a10dc461d33f013372d9d1c486255c1a3ef023d81c680674e8642632e18a8587",
+  "data_v1/van_Dis_2020/labels.csv": "cc6bbb6673c4efdc898dde34dba18f9603e6484f15df6dbb2d82a995d92208e4",
+  "data_v1/van_Dis_2020/works_1.zip": "a246c635488be353ea3eba50a6bd2e815f361f87e7b51e383cc37b49d1d91a8f"
+ },
+ "sources": {
+  "data/": "SYNERGY+ 4.0, doi:10.34894/DDCVCV, CC0 1.0 (table of reviews)",
+  "data_v1/": "SYNERGY 1.0, doi:10.34894/HE6NAQ, CC0 1.0 (records and labels)"
+ }
+}

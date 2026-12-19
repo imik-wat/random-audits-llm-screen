@@ -1,0 +1,17 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "56a166239979279a3b07438c0e82641420101e1b",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/estimators.py": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+  "papers/llm-lure-raters/llr/exact_bound.py": "d0c912ff270ebf0bd906ac652ed595313c24b0d29d98775290fc87ef95e7f5f4",
+  "papers/llm-lure-raters/llr/missed_positives.py": "4b506ad89a1e56c932a4975191c7b9bf9feabbe57edda484e6b16ea46dd6a19d",
+  "papers/llm-lure-raters/llr/posthoc_exact.py": "1c0eeb6fa65a5405023b66d0388e8ae83fd0d97f8784b75e20f950b26c1ef8fd",
+  "papers/llm-lure-raters/scripts/posthoc_missed.py": "3b792f0c0e026786b709f2b9be9dcc1c1deca8c6ec1cd585e608c0f33f0bd22f"
+ },
+ "inputs_sha256": {
+  "results/second_round_analysis.json": "3e520bac11dcfce574d2e28ce7210cdefa1821ddaffe62f642cc0f6477c6d03d"
+ },
+ "note": "Post hoc analysis P17 (docs/DEVIATIONS.md), not a registered analysis. The probability of recognising a positive is assumed, not estimated.",
+ "producer": "papers/llm-lure-raters/scripts/posthoc_missed.py",
+ "trial": false
+}

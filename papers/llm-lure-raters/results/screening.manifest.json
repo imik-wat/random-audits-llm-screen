@@ -1,0 +1,35 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "1d3cb94edf2b769c1c528291fa88becda22ef090",
+ "code_sha256": {
+  "papers/llm-lure-raters/config/screening_data.json": "65935fd28eb4a914e45809908251f0701d541297e982ee8b63193008c9b63be1",
+  "papers/llm-lure-raters/llr/estimators.py": "8b4b531b42d551f16d09acc6f09a5ab4c99edcb43560071034b403d7af6492dc",
+  "papers/llm-lure-raters/llr/posthoc_exact.py": "1c0eeb6fa65a5405023b66d0388e8ae83fd0d97f8784b75e20f950b26c1ef8fd",
+  "papers/llm-lure-raters/llr/screening.py": "5cb01d67de9fad72946b38fca433fe8cb3f7278ae7506ffb5d15a2b9f4e94e04",
+  "papers/llm-lure-raters/llr/screening_analysis.py": "eb46e298bee4a72b7450527fe03bdf0819a80f399a6b45ed105863b029ad153d",
+  "papers/llm-lure-raters/llr/simulation.py": "74a095417ddcb0159bc93fc01d2b876147e14c4478f63b1d1e198f1d041352af",
+  "papers/llm-lure-raters/scripts/posthoc_screening.py": "b2d388dc74dd27a2e9a1fde6c2adaae42baf7f068a2f61387d2358fc5c650301"
+ },
+ "inputs_sha256": {
+  "data:data/reviews.csv": "c27a7da84a21e5ec859973bc3fa1f906f5942de174cee6f14023bcb78a771c72",
+  "data:data_v1/Bos_2018/labels.csv": "3712e45718bc3ef487fd36308b879541f52ef39b292702219a5d21e807f16989",
+  "data:data_v1/Bos_2018/works_1.zip": "62a0d7d65ca2b0cd16aa0bd1f2168e6e5e745729f02ced83737a69ea615f88ca",
+  "data:data_v1/Leenaars_2019/labels.csv": "ef7ee7191c9ced5b67dc2b3f8b1b8e256f428f07568d4b9b0a2a93a33d8bc456",
+  "data:data_v1/Leenaars_2019/works_1.zip": "cffa279798b8d11a3b09c129f61509b163b2d685565ced722ee23a3fb7d85ed4",
+  "data:data_v1/Wolters_2018/labels.csv": "42cae40307aa5e5ffa9565181da74b6aaea21a0361de78ec6c213ae788da2ee1",
+  "data:data_v1/Wolters_2018/works_1.zip": "a10dc461d33f013372d9d1c486255c1a3ef023d81c680674e8642632e18a8587",
+  "data:data_v1/van_Dis_2020/labels.csv": "cc6bbb6673c4efdc898dde34dba18f9603e6484f15df6dbb2d82a995d92208e4",
+  "data:data_v1/van_Dis_2020/works_1.zip": "a246c635488be353ea3eba50a6bd2e815f361f87e7b51e383cc37b49d1d91a8f",
+  "episodes:screening/gpt-oss_20b/Bos_2018": "fc260f9ee3da293e4a9d4d4244a3c515cdfe1c1a911b7d160b73c51cb721f42b",
+  "episodes:screening/gpt-oss_20b/Leenaars_2019": "93dba553bf0862bfbfd78d5f7663795d13c7277983a1e67ff2d01da143548e2d",
+  "episodes:screening/gpt-oss_20b/Wolters_2018": "8320ccb583612628b821ab51c96f5229c3505eaa2db35735bb6b5d49738fe839",
+  "episodes:screening/gpt-oss_20b/van_Dis_2020": "bbea1ca237027e47315f7fdcebc7364a7f756465a7b9be92fdc54e5b0f81369d",
+  "episodes:screening/mistral-small3.2_24b/Bos_2018": "2859e7739a9e3efc7089e182cea799b59308e995c1f84fd663d893c46996f8f4",
+  "episodes:screening/mistral-small3.2_24b/Leenaars_2019": "901b3e4e86b2f2fa8df0986f5a193f4312d9f4a0dcd8c33c938166db02af38d4",
+  "episodes:screening/mistral-small3.2_24b/Wolters_2018": "5f4b43bdedbb319936b5f28ab47df26524516b67fe1d2d5fe81c5d32631a6056",
+  "episodes:screening/mistral-small3.2_24b/van_Dis_2020": "9fb02cec4397cf9b7205af0b5a35e98a66d4d2206bfc3bab7022a97c3aa11bcf"
+ },
+ "note": "Post hoc experiment P19 (docs/DEVIATIONS.md), not a registered analysis. The labels are those of the published reviews, taken as the truth.",
+ "producer": "papers/llm-lure-raters/scripts/posthoc_screening.py",
+ "trial": false
+}

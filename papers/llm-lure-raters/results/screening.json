@@ -1,0 +1,7394 @@
+{
+ "note": "Post hoc experiment P19 (docs/DEVIATIONS.md), not a registered analysis. The labels are those of the published reviews, taken as the truth.",
+ "reviews": {
+  "Bos_2018": {
+   "error_attempts": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "included": 10,
+   "included_by_fifth": [
+    8,
+    1,
+    1,
+    0,
+    0
+   ],
+   "invalid_answers": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "machine_hours": {
+    "gpt-oss:20b": 2.483252380528684,
+    "mistral-small3.2:24b": 1.3948566779283567
+   },
+   "records": 4878,
+   "screens": {
+    "either model": {
+     "audits": [
+      {
+       "labels": 445,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.992,
+         "coverage_se": 0.003983967871356396,
+         "draws": 500,
+         "mean": 83.196,
+         "median": 84.0,
+         "se": 1.3146390072711511
+        },
+        "ppi_normal": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 70.37048545829252,
+         "median": 72.25880193805635,
+         "se": 0.6201468005609231
+        },
+        "ppi_tuned": {
+         "coverage": 0.5955,
+         "coverage_se": 0.010974510239641676,
+         "draws": 2000,
+         "mean": 21.100827181424577,
+         "median": 26.29098774641144,
+         "se": 0.4340879072118855
+        },
+        "seen_mean": 0.8735
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 1.679,
+         "se": 0.5380327305188363
+        },
+        "normal": {
+         "mean": -11.087548074500829,
+         "se": 0.49967547744082774
+        },
+        "search": {
+         "mean": 8.634,
+         "se": 0.37418916441471506
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 56.6875,
+         "median": 54.0,
+         "se": 0.23280253517776087
+        },
+        "normal": {
+         "coverage": 0.0625,
+         "coverage_se": 0.005412658773652742,
+         "draws": 2000,
+         "mean": 11.560711568625361,
+         "median": 9.0,
+         "se": 0.22181958885023448
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 55.6875,
+         "median": 54.0,
+         "se": 0.14617833604184985
+        },
+        "seen_mean": 9.0625
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 55.0085,
+         "median": 60.0,
+         "se": 0.4814520868486972
+        },
+        "normal": {
+         "coverage": 0.625,
+         "coverage_se": 0.010825317547305483,
+         "draws": 2000,
+         "mean": 22.648259643126188,
+         "median": 28.162154836959154,
+         "se": 0.44429838197822047
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 47.0535,
+         "median": 49.0,
+         "se": 0.3421598391874423
+        },
+        "seen_mean": 0.9115
+       }
+      },
+      {
+       "labels": 745,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.974,
+         "coverage_se": 0.007116740827092135,
+         "draws": 500,
+         "mean": 63.158,
+         "median": 64.0,
+         "se": 1.0467480283572257
+        },
+        "ppi_normal": {
+         "coverage": 0.962,
+         "coverage_se": 0.004275277768753747,
+         "draws": 2000,
+         "mean": 55.02454541894223,
+         "median": 57.81149466994825,
+         "se": 0.5189943647534152
+        },
+        "ppi_tuned": {
+         "coverage": 0.8025,
+         "coverage_se": 0.00890207138816579,
+         "draws": 2000,
+         "mean": 20.11385928422227,
+         "median": 18.153326882734035,
+         "se": 0.2868025521298185
+        },
+        "seen_mean": 1.509
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.9745,
+         "se": 0.35614020103941957
+        },
+        "normal": {
+         "mean": -9.674858377838303,
+         "se": 0.32801013287669994
+        },
+        "search": {
+         "mean": -1.31,
+         "se": 0.26557336953712746
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 33.4675,
+         "median": 31.0,
+         "se": 0.15124784239755276
+        },
+        "normal": {
+         "coverage": 0.1175,
+         "coverage_se": 0.007200477414727443,
+         "draws": 2000,
+         "mean": 11.356273767600591,
+         "median": 9.0,
+         "se": 0.14443012095138485
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 32.5275,
+         "median": 31.0,
+         "se": 0.09362961672229457
+        },
+        "seen_mean": 9.1175
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 40.442,
+         "median": 35.0,
+         "se": 0.3246706385119478
+        },
+        "normal": {
+         "coverage": 0.819,
+         "coverage_se": 0.008609268261588787,
+         "draws": 2000,
+         "mean": 21.031132145438896,
+         "median": 16.468211064524574,
+         "se": 0.2967196719889081
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 33.8375,
+         "median": 29.0,
+         "se": 0.24963314128459346
+        },
+        "seen_mean": 1.5575
+       }
+      },
+      {
+       "labels": 1345,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 47.306,
+         "median": 48.0,
+         "se": 0.7509891459899999
+        },
+        "ppi_normal": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 40.56515040664112,
+         "median": 41.27477811171943,
+         "se": 0.3687322654437966
+        },
+        "ppi_tuned": {
+         "coverage": 0.8035,
+         "coverage_se": 0.008885036578427801,
+         "draws": 2000,
+         "mean": 17.65541646702418,
+         "median": 18.1650870993656,
+         "se": 0.16243776177820862
+        },
+        "seen_mean": 2.7335
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.604,
+         "se": 0.21814877135391253
+        },
+        "normal": {
+         "mean": -6.458751663738794,
+         "se": 0.19880093086884143
+        },
+        "search": {
+         "mean": -3.0895,
+         "se": 0.17312201041532854
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 21.56,
+         "median": 19.0,
+         "se": 0.09761129023832742
+        },
+        "normal": {
+         "coverage": 0.256,
+         "coverage_se": 0.00975868843646522,
+         "draws": 2000,
+         "mean": 11.449792887647343,
+         "median": 9.0,
+         "se": 0.09340915803903714
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 20.536,
+         "median": 19.0,
+         "se": 0.05856677414299645
+        },
+        "seen_mean": 9.256
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9555,
+         "coverage_se": 0.004610843198374891,
+         "draws": 2000,
+         "mean": 28.164,
+         "median": 30.0,
+         "se": 0.194810234622714
+        },
+        "normal": {
+         "coverage": 0.799,
+         "coverage_se": 0.008960998828255698,
+         "draws": 2000,
+         "mean": 17.90854455138614,
+         "median": 19.649591272846067,
+         "se": 0.17522862990234833
+        },
+        "search": {
+         "coverage": 0.9555,
+         "coverage_se": 0.004610843198374891,
+         "draws": 2000,
+         "mean": 23.6255,
+         "median": 25.0,
+         "se": 0.16272788653924306
+        },
+        "seen_mean": 2.742
+       }
+      }
+     ],
+     "included_in_h": 9,
+     "size": 145
+    },
+    "gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 354,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 500,
+         "mean": 68.792,
+         "median": 67.0,
+         "se": 0.8127598841346175
+        },
+        "ppi_normal": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 48.11055151723975,
+         "median": 50.360294160380896,
+         "se": 0.3067029488011965
+        },
+        "ppi_tuned": {
+         "coverage": 0.531,
+         "coverage_se": 0.011158830583891844,
+         "draws": 2000,
+         "mean": 20.697811968396245,
+         "median": 28.95399440820807,
+         "se": 0.4651392019581053
+        },
+        "seen_mean": 0.727
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -5.9365,
+         "se": 0.6236254390410237
+        },
+        "normal": {
+         "mean": -11.039671259686243,
+         "se": 0.5663145990347273
+        },
+        "search": {
+         "mean": 1.4415,
+         "se": 0.4234553649418661
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 57.816,
+         "median": 55.0,
+         "se": 0.24086527362826715
+        },
+        "normal": {
+         "coverage": 0.064,
+         "coverage_se": 0.005472842040475863,
+         "draws": 2000,
+         "mean": 11.643557241372925,
+         "median": 9.0,
+         "se": 0.22611546104235677
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 56.792,
+         "median": 55.0,
+         "se": 0.15327790139980638
+        },
+        "seen_mean": 9.064
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 63.7525,
+         "median": 77.0,
+         "se": 0.5834709427602395
+        },
+        "normal": {
+         "coverage": 0.525,
+         "coverage_se": 0.011166355717063647,
+         "draws": 2000,
+         "mean": 22.683228501059165,
+         "median": 35.48220254945866,
+         "se": 0.5270346450914108
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 55.3505,
+         "median": 63.0,
+         "se": 0.399820275875925
+        },
+        "seen_mean": 0.7065
+       }
+      },
+      {
+       "labels": 654,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.994,
+         "coverage_se": 0.0034536936748935927,
+         "draws": 500,
+         "mean": 46.178,
+         "median": 46.5,
+         "se": 0.6394610644173823
+        },
+        "ppi_normal": {
+         "coverage": 0.9705,
+         "coverage_se": 0.0037835003634200943,
+         "draws": 2000,
+         "mean": 37.52690594652661,
+         "median": 37.10499856456947,
+         "se": 0.2703270227231177
+        },
+        "ppi_tuned": {
+         "coverage": 0.762,
+         "coverage_se": 0.00952249967182987,
+         "draws": 2000,
+         "mean": 19.962207321193628,
+         "median": 19.42975295780205,
+         "se": 0.29881220087220695
+        },
+        "seen_mean": 1.353
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -10.076,
+         "se": 0.3952305853648018
+        },
+        "normal": {
+         "mean": -10.157527970443317,
+         "se": 0.3577230173500658
+        },
+        "search": {
+         "mean": -3.8915,
+         "se": 0.2927152284687094
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 33.436,
+         "median": 31.0,
+         "se": 0.15040699163125953
+        },
+        "normal": {
+         "coverage": 0.116,
+         "coverage_se": 0.0071604469134265636,
+         "draws": 2000,
+         "mean": 11.366166006413119,
+         "median": 9.0,
+         "se": 0.1460952014469413
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 32.624,
+         "median": 31.0,
+         "se": 0.10027132775417302
+        },
+        "seen_mean": 9.116
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 43.512,
+         "median": 40.0,
+         "se": 0.3676595092709812
+        },
+        "normal": {
+         "coverage": 0.775,
+         "coverage_se": 0.009337424698491548,
+         "draws": 2000,
+         "mean": 21.523693976856435,
+         "median": 18.853121747437434,
+         "se": 0.3287500236612293
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 36.5155,
+         "median": 33.0,
+         "se": 0.276230033469743
+        },
+        "seen_mean": 1.3645
+       }
+      },
+      {
+       "labels": 1254,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 32.744,
+         "median": 33.0,
+         "se": 0.41991139441353176
+        },
+        "ppi_normal": {
+         "coverage": 0.9755,
+         "coverage_se": 0.0034568591235397466,
+         "draws": 2000,
+         "mean": 28.87805926141871,
+         "median": 29.428542526940177,
+         "se": 0.20664632121155666
+        },
+        "ppi_tuned": {
+         "coverage": 0.8285,
+         "coverage_se": 0.00842875287334965,
+         "draws": 2000,
+         "mean": 17.658707519622546,
+         "median": 17.77875475662725,
+         "se": 0.16346247474798156
+        },
+        "seen_mean": 2.58
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -8.148,
+         "se": 0.22752897115830806
+        },
+        "normal": {
+         "mean": -7.005650795754322,
+         "se": 0.2040805044223938
+        },
+        "search": {
+         "mean": -3.9305,
+         "se": 0.17566235654446108
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 21.555,
+         "median": 19.0,
+         "se": 0.09754868206534799
+        },
+        "normal": {
+         "coverage": 0.2555,
+         "coverage_se": 0.009752429184567299,
+         "draws": 2000,
+         "mean": 11.489253850126467,
+         "median": 9.0,
+         "se": 0.09503852540349508
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 20.7885,
+         "median": 19.0,
+         "se": 0.0682840774457436
+        },
+        "seen_mean": 9.2555
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 29.703,
+         "median": 33.0,
+         "se": 0.20349963525956352
+        },
+        "normal": {
+         "coverage": 0.786,
+         "coverage_se": 0.009170714257897256,
+         "draws": 2000,
+         "mean": 18.494904645880787,
+         "median": 21.174975019564876,
+         "se": 0.17857257888797146
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 24.719,
+         "median": 27.0,
+         "se": 0.16044123595602705
+        },
+        "seen_mean": 2.5965
+       }
+      }
+     ],
+     "included_in_h": 9,
+     "size": 54
+    },
+    "mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 422,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.998,
+         "coverage_se": 0.001997998998998749,
+         "draws": 500,
+         "mean": 80.564,
+         "median": 81.0,
+         "se": 1.224422406058021
+        },
+        "ppi_normal": {
+         "coverage": 0.9745,
+         "coverage_se": 0.00352489361541593,
+         "draws": 2000,
+         "mean": 66.6418514133549,
+         "median": 68.80737369799074,
+         "se": 0.5801329801063982
+        },
+        "ppi_tuned": {
+         "coverage": 0.58,
+         "coverage_se": 0.011036303729057116,
+         "draws": 2000,
+         "mean": 21.66750077206827,
+         "median": 27.585906232236873,
+         "se": 0.46109927889972707
+        },
+        "seen_mean": 0.8565
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.7925,
+         "se": 0.6081444250306401
+        },
+        "normal": {
+         "mean": -9.845864230535295,
+         "se": 0.5588380671219834
+        },
+        "search": {
+         "mean": 7.044,
+         "se": 0.41406612681875987
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 58.128,
+         "median": 53.0,
+         "se": 0.3210129789686597
+        },
+        "normal": {
+         "coverage": 0.1145,
+         "coverage_se": 0.007120033356663436,
+         "draws": 2000,
+         "mean": 12.79056567418329,
+         "median": 8.0,
+         "se": 0.2996262941598382
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 56.1665,
+         "median": 53.0,
+         "se": 0.19925923064063494
+        },
+        "seen_mean": 8.1175
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 57.3355,
+         "median": 64.0,
+         "se": 0.5158735626501135
+        },
+        "normal": {
+         "coverage": 0.5935,
+         "coverage_se": 0.01098311772676593,
+         "draws": 2000,
+         "mean": 22.636429904718586,
+         "median": 29.527984744473272,
+         "se": 0.471335807581706
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 49.1225,
+         "median": 52.0,
+         "se": 0.3621723778681159
+        },
+        "seen_mean": 0.8695
+       }
+      },
+      {
+       "labels": 722,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.986,
+         "coverage_se": 0.0052543315464481325,
+         "draws": 500,
+         "mean": 59.802,
+         "median": 60.0,
+         "se": 1.002740529318665
+        },
+        "ppi_normal": {
+         "coverage": 0.9645,
+         "coverage_se": 0.0041376170678302255,
+         "draws": 2000,
+         "mean": 51.72640885993118,
+         "median": 51.41337249333843,
+         "se": 0.47408114498261794
+        },
+        "ppi_tuned": {
+         "coverage": 0.799,
+         "coverage_se": 0.008960998828255698,
+         "draws": 2000,
+         "mean": 20.36063685258057,
+         "median": 18.050054026378376,
+         "se": 0.2965877564415614
+        },
+        "seen_mean": 1.476
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -5.6965,
+         "se": 0.4017597532414892
+        },
+        "normal": {
+         "mean": -7.906843979833036,
+         "se": 0.365265897274989
+        },
+        "search": {
+         "mean": -1.0315,
+         "se": 0.29114195110434776
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 35.2035,
+         "median": 30.0,
+         "se": 0.2156891392198242
+        },
+        "normal": {
+         "coverage": 0.2335,
+         "coverage_se": 0.009459855971419438,
+         "draws": 2000,
+         "mean": 12.96254024517416,
+         "median": 8.0,
+         "se": 0.20485996706079365
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 33.2755,
+         "median": 30.0,
+         "se": 0.13760729544206382
+        },
+        "seen_mean": 8.2535
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 40.9,
+         "median": 36.0,
+         "se": 0.33650649073852135
+        },
+        "normal": {
+         "coverage": 0.8095,
+         "coverage_se": 0.008780938161722813,
+         "draws": 2000,
+         "mean": 20.8693842250072,
+         "median": 16.94712366029926,
+         "se": 0.2999663742256853
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 34.307,
+         "median": 30.0,
+         "se": 0.2554378588813235
+        },
+        "seen_mean": 1.4875
+       }
+      },
+      {
+       "labels": 1322,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.968,
+         "coverage_se": 0.007870959280799264,
+         "draws": 500,
+         "mean": 43.298,
+         "median": 44.0,
+         "se": 0.7101118995057323
+        },
+        "ppi_normal": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 38.5884945471774,
+         "median": 39.373802824135225,
+         "se": 0.3377292770307681
+        },
+        "ppi_tuned": {
+         "coverage": 0.8115,
+         "coverage_se": 0.008745505988792188,
+         "draws": 2000,
+         "mean": 17.896500927611054,
+         "median": 18.499076510340267,
+         "se": 0.167655052803327
+        },
+        "seen_mean": 2.7265
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.163,
+         "se": 0.2306519361675269
+        },
+        "normal": {
+         "mean": -5.623494384769116,
+         "se": 0.2086038143302943
+        },
+        "search": {
+         "mean": -3.0715,
+         "se": 0.18208314312562063
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 22.722,
+         "median": 18.0,
+         "se": 0.12570305735866036
+        },
+        "normal": {
+         "coverage": 0.433,
+         "coverage_se": 0.011079508111825181,
+         "draws": 2000,
+         "mean": 12.5160992253538,
+         "median": 8.0,
+         "se": 0.1196884026437701
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 20.934,
+         "median": 18.0,
+         "se": 0.08072843699880566
+        },
+        "seen_mean": 8.489
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 28.885,
+         "median": 31.0,
+         "se": 0.193434991788001
+        },
+        "normal": {
+         "coverage": 0.808,
+         "coverage_se": 0.008807269724494646,
+         "draws": 2000,
+         "mean": 18.139593610122915,
+         "median": 19.97081383712812,
+         "se": 0.17099877366427113
+        },
+        "search": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 24.0055,
+         "median": 26.0,
+         "se": 0.16282810374958415
+        },
+        "seen_mean": 2.7225
+       }
+      }
+     ],
+     "included_in_h": 8,
+     "size": 122
+    },
+    "words, size of either model": {
+     "audits": [
+      {
+       "labels": 445,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.974,
+         "coverage_se": 0.007116740827092135,
+         "draws": 500,
+         "mean": 84.812,
+         "median": 86.0,
+         "se": 1.4832455449767536
+        },
+        "ppi_normal": {
+         "coverage": 0.9705,
+         "coverage_se": 0.0037835003634200943,
+         "draws": 2000,
+         "mean": 72.05894497641523,
+         "median": 72.25880193805635,
+         "se": 0.6799657600267308
+        },
+        "ppi_tuned": {
+         "coverage": 0.622,
+         "coverage_se": 0.01084241670477574,
+         "draws": 2000,
+         "mean": 22.670387680650574,
+         "median": 28.068476437946337,
+         "se": 0.451027923205771
+        },
+        "seen_mean": 0.9235
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 11.5765,
+         "se": 0.7522765674218131
+        },
+        "normal": {
+         "mean": -2.4039117642516663,
+         "se": 0.6925042899219424
+        },
+        "search": {
+         "mean": 12.783,
+         "se": 0.5127688772348906
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 66.6195,
+         "median": 48.0,
+         "se": 0.5827994401753783
+        },
+        "normal": {
+         "coverage": 0.3655,
+         "coverage_se": 0.010768234534964402,
+         "draws": 2000,
+         "mean": 20.26517602310518,
+         "median": 3.0,
+         "se": 0.5362188102740316
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 59.8855,
+         "median": 48.0,
+         "se": 0.38376338027620677
+        },
+        "seen_mean": 3.45
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 55.043,
+         "median": 60.0,
+         "se": 0.48701814014923217
+        },
+        "normal": {
+         "coverage": 0.622,
+         "coverage_se": 0.01084241670477574,
+         "draws": 2000,
+         "mean": 22.66908778735685,
+         "median": 28.162154836959154,
+         "se": 0.4490817280648436
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 47.1025,
+         "median": 49.0,
+         "se": 0.347042816138177
+        },
+        "seen_mean": 0.915
+       }
+      },
+      {
+       "labels": 745,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 66.098,
+         "median": 66.0,
+         "se": 1.1213257934561838
+        },
+        "ppi_normal": {
+         "coverage": 0.9575,
+         "coverage_se": 0.004510751046111944,
+         "draws": 2000,
+         "mean": 56.73980730321221,
+         "median": 57.811494669948274,
+         "se": 0.5445345082964476
+        },
+        "ppi_tuned": {
+         "coverage": 0.801,
+         "coverage_se": 0.008927457644816915,
+         "draws": 2000,
+         "mean": 20.284985692386876,
+         "median": 16.532745497100326,
+         "se": 0.2972903852125533
+        },
+        "seen_mean": 1.504
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 3.167,
+         "se": 0.4847081869674337
+        },
+        "normal": {
+         "mean": -0.6989693280735098,
+         "se": 0.4440612262773161
+        },
+        "search": {
+         "mean": 3.6345,
+         "se": 0.35577906662298664
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 42.9135,
+         "median": 46.0,
+         "se": 0.3514922221986328
+        },
+        "normal": {
+         "coverage": 0.6365,
+         "coverage_se": 0.010755643867291257,
+         "draws": 2000,
+         "mean": 19.694559624922437,
+         "median": 23.081937707250646,
+         "se": 0.322118187146114
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 36.9515,
+         "median": 38.0,
+         "se": 0.2490413312430964
+        },
+        "seen_mean": 3.9485
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 39.7465,
+         "median": 35.0,
+         "se": 0.32526530345829524
+        },
+        "normal": {
+         "coverage": 0.803,
+         "coverage_se": 0.008893565089434044,
+         "draws": 2000,
+         "mean": 20.393528952995943,
+         "median": 16.468211064524574,
+         "se": 0.2977121323457221
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 33.317,
+         "median": 29.0,
+         "se": 0.24890205225310597
+        },
+        "seen_mean": 1.5045
+       }
+      },
+      {
+       "labels": 1345,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.98,
+         "coverage_se": 0.006260990336999414,
+         "draws": 500,
+         "mean": 50.648,
+         "median": 52.0,
+         "se": 0.8520211688357798
+        },
+        "ppi_normal": {
+         "coverage": 0.9665,
+         "coverage_se": 0.004023540107914917,
+         "draws": 2000,
+         "mean": 42.84104501826806,
+         "median": 42.92351009332393,
+         "se": 0.39912669046771737
+        },
+        "ppi_tuned": {
+         "coverage": 0.8195,
+         "coverage_se": 0.008599992732555068,
+         "draws": 2000,
+         "mean": 18.15737333451162,
+         "median": 19.35411171334048,
+         "se": 0.16423871863832423
+        },
+        "seen_mean": 2.782
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -0.1885,
+         "se": 0.2611351750814746
+        },
+        "normal": {
+         "mean": -0.9202299258863219,
+         "se": 0.23828194991522253
+        },
+        "search": {
+         "mean": 0.212,
+         "se": 0.21527819292760492
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 27.706,
+         "median": 30.0,
+         "se": 0.18458010973139607
+        },
+        "normal": {
+         "coverage": 0.8675,
+         "coverage_se": 0.007581020709640621,
+         "draws": 2000,
+         "mean": 16.75107355014532,
+         "median": 18.771186773444953,
+         "se": 0.1706419873723899
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 23.5875,
+         "median": 25.0,
+         "se": 0.151370830873123
+        },
+        "seen_mean": 4.779
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 27.8945,
+         "median": 30.0,
+         "se": 0.1825125757178052
+        },
+        "normal": {
+         "coverage": 0.801,
+         "coverage_se": 0.008927457644816915,
+         "draws": 2000,
+         "mean": 17.67130347603164,
+         "median": 19.649591272846067,
+         "se": 0.16408490994211247
+        },
+        "search": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 23.3755,
+         "median": 25.0,
+         "se": 0.15204377175427025
+        },
+        "seen_mean": 2.688
+       }
+      }
+     ],
+     "included_in_h": 3,
+     "size": 145
+    },
+    "words, size of gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 354,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.992,
+         "coverage_se": 0.003983967871356396,
+         "draws": 500,
+         "mean": 76.53,
+         "median": 72.0,
+         "se": 1.3807356959694523
+        },
+        "ppi_normal": {
+         "coverage": 0.984,
+         "coverage_se": 0.00280570846668003,
+         "draws": 2000,
+         "mean": 54.87835100927116,
+         "median": 52.22149473181118,
+         "se": 0.4774515792829283
+        },
+        "ppi_tuned": {
+         "coverage": 0.5315,
+         "coverage_se": 0.011158130443761625,
+         "draws": 2000,
+         "mean": 22.769146416085597,
+         "median": 35.493245064579995,
+         "se": 0.5249483183958866
+        },
+        "seen_mean": 0.7105
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 5.5005,
+         "se": 0.8849474933056501
+        },
+        "normal": {
+         "mean": -0.9174406586349335,
+         "se": 0.8049289358620332
+        },
+        "search": {
+         "mean": 6.2415,
+         "se": 0.6045579658246353
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 71.191,
+         "median": 47.0,
+         "se": 0.6478727722821297
+        },
+        "normal": {
+         "coverage": 0.4525,
+         "coverage_se": 0.011129774256470793,
+         "draws": 2000,
+         "mean": 23.512859516666353,
+         "median": 1.0,
+         "se": 0.5941604450358672
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.925,
+         "median": 47.0,
+         "se": 0.4385519939821421
+        },
+        "seen_mean": 1.589
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 65.6905,
+         "median": 77.0,
+         "se": 0.5963964279106744
+        },
+        "normal": {
+         "coverage": 0.5575,
+         "coverage_se": 0.01110616382915361,
+         "draws": 2000,
+         "mean": 24.43030017530129,
+         "median": 35.51947054782777,
+         "se": 0.5374364175896771
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 56.6835,
+         "median": 63.0,
+         "se": 0.4113128407933561
+        },
+        "seen_mean": 0.766
+       }
+      },
+      {
+       "labels": 654,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.98,
+         "coverage_se": 0.006260990336999414,
+         "draws": 500,
+         "mean": 51.128,
+         "median": 51.0,
+         "se": 0.9765626355551007
+        },
+        "ppi_normal": {
+         "coverage": 0.9625,
+         "coverage_se": 0.004248161366991606,
+         "draws": 2000,
+         "mean": 41.774854061371,
+         "median": 41.451745264084636,
+         "se": 0.37322949005239536
+        },
+        "ppi_tuned": {
+         "coverage": 0.755,
+         "coverage_se": 0.00961704216482386,
+         "draws": 2000,
+         "mean": 20.711171292213738,
+         "median": 18.883867712537853,
+         "se": 0.3322395658913734
+        },
+        "seen_mean": 1.3115
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.8,
+         "se": 0.5243276263271514
+        },
+        "normal": {
+         "mean": -0.7360578308135637,
+         "se": 0.4725026999059483
+        },
+        "search": {
+         "mean": 1.407,
+         "se": 0.38629300620555074
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 43.9495,
+         "median": 44.0,
+         "se": 0.3799692924521708
+        },
+        "normal": {
+         "coverage": 0.6905,
+         "coverage_se": 0.010337063170939801,
+         "draws": 2000,
+         "mean": 20.46015005372102,
+         "median": 21.35501853512885,
+         "se": 0.3438421993089664
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 37.6445,
+         "median": 37.0,
+         "se": 0.27699715447418116
+        },
+        "seen_mean": 2.1145
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 43.1495,
+         "median": 40.0,
+         "se": 0.3632396542204596
+        },
+        "normal": {
+         "coverage": 0.767,
+         "coverage_se": 0.009452803816857726,
+         "draws": 2000,
+         "mean": 21.196207884534584,
+         "median": 18.853121747437434,
+         "se": 0.3251566313440176
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 36.2375,
+         "median": 33.0,
+         "se": 0.2712809310415559
+        },
+        "seen_mean": 1.34
+       }
+      },
+      {
+       "labels": 1254,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 37.53,
+         "median": 38.0,
+         "se": 0.5994738842316248
+        },
+        "ppi_normal": {
+         "coverage": 0.963,
+         "coverage_se": 0.004220841148396847,
+         "draws": 2000,
+         "mean": 31.49082620180643,
+         "median": 31.923262887772687,
+         "se": 0.2584840250116303
+        },
+        "ppi_tuned": {
+         "coverage": 0.775,
+         "coverage_se": 0.009337424698491548,
+         "draws": 2000,
+         "mean": 18.14952046501689,
+         "median": 15.620971917618453,
+         "se": 0.1793683576099062
+        },
+        "seen_mean": 2.538
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -0.501,
+         "se": 0.29240853420418106
+        },
+        "normal": {
+         "mean": -0.5176769839798946,
+         "se": 0.2595532676670827
+        },
+        "search": {
+         "mean": 0.177,
+         "se": 0.23383043821735108
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 29.165,
+         "median": 28.0,
+         "se": 0.20568432249508012
+        },
+        "normal": {
+         "coverage": 0.917,
+         "coverage_se": 0.006168914004912047,
+         "draws": 2000,
+         "mean": 17.94222789306074,
+         "median": 17.154254674590106,
+         "se": 0.18515038427261174
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 24.868,
+         "median": 24.0,
+         "se": 0.16642156130752414
+        },
+        "seen_mean": 3.234
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 29.666,
+         "median": 33.0,
+         "se": 0.2081691360278879
+        },
+        "normal": {
+         "coverage": 0.7725,
+         "coverage_se": 0.009373999946660978,
+         "draws": 2000,
+         "mean": 18.459904877040632,
+         "median": 21.174975019564876,
+         "se": 0.18261810016077692
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 24.691,
+         "median": 27.0,
+         "se": 0.16418354856321446
+        },
+        "seen_mean": 2.594
+       }
+      }
+     ],
+     "included_in_h": 1,
+     "size": 54
+    },
+    "words, size of mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 422,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.986,
+         "coverage_se": 0.0052543315464481325,
+         "draws": 500,
+         "mean": 84.332,
+         "median": 84.0,
+         "se": 1.4554064614175215
+        },
+        "ppi_normal": {
+         "coverage": 0.971,
+         "coverage_se": 0.0037522659820433853,
+         "draws": 2000,
+         "mean": 68.55482747290827,
+         "median": 71.96306570472504,
+         "se": 0.6237560689984964
+        },
+        "ppi_tuned": {
+         "coverage": 0.598,
+         "coverage_se": 0.010963484847437881,
+         "draws": 2000,
+         "mean": 22.356159395727428,
+         "median": 29.577249926964313,
+         "se": 0.4609708420747061
+        },
+        "seen_mean": 0.855
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 8.994,
+         "se": 0.7713906298055972
+        },
+        "normal": {
+         "mean": -2.7399834326565804,
+         "se": 0.7053183737864441
+        },
+        "search": {
+         "mean": 10.8605,
+         "se": 0.5279501733760334
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 66.404,
+         "median": 48.0,
+         "se": 0.5694458062565142
+        },
+        "normal": {
+         "coverage": 0.368,
+         "coverage_se": 0.010783691390242954,
+         "draws": 2000,
+         "mean": 19.970716543201664,
+         "median": 3.0,
+         "se": 0.5210463984800991
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 60.031,
+         "median": 48.0,
+         "se": 0.3805376774538639
+        },
+        "seen_mean": 3.4405
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 57.41,
+         "median": 64.0,
+         "se": 0.5161619528605246
+        },
+        "normal": {
+         "coverage": 0.596,
+         "coverage_se": 0.010972328832112169,
+         "draws": 2000,
+         "mean": 22.710699975858244,
+         "median": 29.527984744473272,
+         "se": 0.47165219961808985
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 49.1705,
+         "median": 52.0,
+         "se": 0.36292019840483536
+        },
+        "seen_mean": 0.872
+       }
+      },
+      {
+       "labels": 722,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 63.304,
+         "median": 63.0,
+         "se": 1.0410373121895014
+        },
+        "ppi_normal": {
+         "coverage": 0.9695,
+         "coverage_se": 0.0038451105315712303,
+         "draws": 2000,
+         "mean": 53.43658308401493,
+         "median": 54.50190391955683,
+         "se": 0.4865027463761291
+        },
+        "ppi_tuned": {
+         "coverage": 0.8,
+         "coverage_se": 0.008944271909999158,
+         "draws": 2000,
+         "mean": 20.618032702926847,
+         "median": 17.071179068941408,
+         "se": 0.30103371145653646
+        },
+        "seen_mean": 1.4725
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 1.7335,
+         "se": 0.48197913940378184
+        },
+        "normal": {
+         "mean": -1.396823681716672,
+         "se": 0.4363456511959547
+        },
+        "search": {
+         "mean": 2.4585,
+         "se": 0.3523822150559586
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 42.445,
+         "median": 46.0,
+         "se": 0.3481157563080059
+        },
+        "normal": {
+         "coverage": 0.626,
+         "coverage_se": 0.010819519397829092,
+         "draws": 2000,
+         "mean": 19.3003548769996,
+         "median": 23.06371975375142,
+         "se": 0.31996672636891554
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 36.615,
+         "median": 38.0,
+         "se": 0.2457907525661279
+        },
+        "seen_mean": 3.921
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 40.7115,
+         "median": 36.0,
+         "se": 0.3327822198945415
+        },
+        "normal": {
+         "coverage": 0.8065,
+         "coverage_se": 0.008833395440033238,
+         "draws": 2000,
+         "mean": 20.69717855871627,
+         "median": 16.94712366029926,
+         "se": 0.29673227371599376
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 34.1565,
+         "median": 30.0,
+         "se": 0.2517313810773491
+        },
+        "seen_mean": 1.472
+       }
+      },
+      {
+       "labels": 1322,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.992,
+         "coverage_se": 0.003983967871356396,
+         "draws": 500,
+         "mean": 47.256,
+         "median": 48.0,
+         "se": 0.7044753359756436
+        },
+        "ppi_normal": {
+         "coverage": 0.957,
+         "coverage_se": 0.004536022486716751,
+         "draws": 2000,
+         "mean": 39.87957590477597,
+         "median": 40.31539319729801,
+         "se": 0.3595661602511827
+        },
+        "ppi_tuned": {
+         "coverage": 0.8025,
+         "coverage_se": 0.00890207138816579,
+         "draws": 2000,
+         "mean": 17.948498982196394,
+         "median": 19.47185891548525,
+         "se": 0.16892656771677536
+        },
+        "seen_mean": 2.687
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -1.4715,
+         "se": 0.2704231095969833
+        },
+        "normal": {
+         "mean": -1.8016084002833408,
+         "se": 0.24058346354769203
+        },
+        "search": {
+         "mean": -0.8995,
+         "se": 0.22142541516781927
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 27.7515,
+         "median": 30.0,
+         "se": 0.189646663043149
+        },
+        "normal": {
+         "coverage": 0.8685,
+         "coverage_se": 0.007556710593902613,
+         "draws": 2000,
+         "mean": 16.63532677608378,
+         "median": 18.838178864581163,
+         "se": 0.16949840588628035
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 23.399,
+         "median": 25.0,
+         "se": 0.14951279723912977
+        },
+        "seen_mean": 4.7475
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.958,
+         "coverage_se": 0.00448530935387962,
+         "draws": 2000,
+         "mean": 29.223,
+         "median": 31.0,
+         "se": 0.19797912356277197
+        },
+        "normal": {
+         "coverage": 0.818,
+         "coverage_se": 0.008627745939699432,
+         "draws": 2000,
+         "mean": 18.436935176367122,
+         "median": 19.97081383712812,
+         "se": 0.17539939081782416
+        },
+        "search": {
+         "coverage": 0.958,
+         "coverage_se": 0.00448530935387962,
+         "draws": 2000,
+         "mean": 24.2985,
+         "median": 26.0,
+         "se": 0.16696447958689253
+        },
+        "seen_mean": 2.782
+       }
+      }
+     ],
+     "included_in_h": 3,
+     "size": 122
+    }
+   }
+  },
+  "Leenaars_2019": {
+   "error_attempts": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "included": 17,
+   "included_by_fifth": [
+    16,
+    1,
+    0,
+    0,
+    0
+   ],
+   "invalid_answers": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "machine_hours": {
+    "gpt-oss:20b": 4.227274355387021,
+    "mistral-small3.2:24b": 1.6678517842610745
+   },
+   "records": 5812,
+   "screens": {
+    "either model": {
+     "audits": [
+      {
+       "labels": 401,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.99,
+         "coverage_se": 0.0044497190922574,
+         "draws": 500,
+         "mean": 87.344,
+         "median": 86.0,
+         "se": 1.192839074693746
+        },
+        "ppi_normal": {
+         "coverage": 0.9775,
+         "coverage_se": 0.003316153645415119,
+         "draws": 2000,
+         "mean": 71.90006215680393,
+         "median": 70.02974824124198,
+         "se": 0.5076547876355283
+        },
+        "ppi_tuned": {
+         "coverage": 0.694,
+         "coverage_se": 0.010304465051617187,
+         "draws": 2000,
+         "mean": 34.27460913738562,
+         "median": 37.406226066821176,
+         "se": 0.5858630818639354
+        },
+        "seen_mean": 1.156
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -7.2365,
+         "se": 0.7680821954742229
+        },
+        "normal": {
+         "mean": -17.837866401694278,
+         "se": 0.6923235223120727
+        },
+        "search": {
+         "mean": 4.2925,
+         "se": 0.5534217285938815
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 73.8355,
+         "median": 71.0,
+         "se": 0.26675137867312326
+        },
+        "normal": {
+         "coverage": 0.0535,
+         "coverage_se": 0.005031786462082826,
+         "draws": 2000,
+         "mean": 18.65365998369483,
+         "median": 16.0,
+         "se": 0.24964466908139432
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 72.7655,
+         "median": 71.0,
+         "se": 0.16609048106062393
+        },
+        "seen_mean": 16.0535
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 81.072,
+         "median": 81.0,
+         "se": 0.7206469829514437
+        },
+        "normal": {
+         "coverage": 0.693,
+         "coverage_se": 0.010313849911647929,
+         "draws": 2000,
+         "mean": 36.49152638538911,
+         "median": 37.13760538268163,
+         "se": 0.6460478465164013
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 68.473,
+         "median": 66.0,
+         "se": 0.5281667497654304
+        },
+        "seen_mean": 1.162
+       }
+      },
+      {
+       "labels": 701,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.996,
+         "coverage_se": 0.002822764602300377,
+         "draws": 500,
+         "mean": 66.52,
+         "median": 66.0,
+         "se": 0.8585787762518126
+        },
+        "ppi_normal": {
+         "coverage": 0.98,
+         "coverage_se": 0.003130495168499707,
+         "draws": 2000,
+         "mean": 57.491932168780764,
+         "median": 58.27033914310448,
+         "se": 0.4235687787190085
+        },
+        "ppi_tuned": {
+         "coverage": 0.89,
+         "coverage_se": 0.006996427659884721,
+         "draws": 2000,
+         "mean": 31.979853262936732,
+         "median": 33.35520885894808,
+         "se": 0.36515279105705467
+        },
+        "seen_mean": 2.049
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -14.894,
+         "se": 0.5003989224016878
+        },
+        "normal": {
+         "mean": -14.955005859132399,
+         "se": 0.44689500031805546
+        },
+        "search": {
+         "mean": -5.6785,
+         "se": 0.38894177807014274
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 45.068,
+         "median": 42.0,
+         "se": 0.18760406616814415
+        },
+        "normal": {
+         "coverage": 0.118,
+         "coverage_se": 0.007213736895673421,
+         "draws": 2000,
+         "mean": 18.875908867281225,
+         "median": 16.0,
+         "se": 0.17585795222652517
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 44.006,
+         "median": 42.0,
+         "se": 0.1226641971099404
+        },
+        "seen_mean": 16.118
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 59.962,
+         "median": 60.0,
+         "se": 0.4656631820313366
+        },
+        "normal": {
+         "coverage": 0.8895,
+         "coverage_se": 0.007010340576605391,
+         "draws": 2000,
+         "mean": 33.830914726413624,
+         "median": 34.418262280127976,
+         "se": 0.4126055885900639
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 49.6845,
+         "median": 49.0,
+         "se": 0.3700756109958166
+        },
+        "seen_mean": 2.082
+       }
+      },
+      {
+       "labels": 1301,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.978,
+         "coverage_se": 0.006559878047646925,
+         "draws": 500,
+         "mean": 50.44,
+         "median": 51.0,
+         "se": 0.6939740629158988
+        },
+        "ppi_normal": {
+         "coverage": 0.9715,
+         "coverage_se": 0.003720735814324901,
+         "draws": 2000,
+         "mean": 45.00030262146176,
+         "median": 44.142623801828314,
+         "se": 0.32762616959027185
+        },
+        "ppi_tuned": {
+         "coverage": 0.8905,
+         "coverage_se": 0.006982469119158352,
+         "draws": 2000,
+         "mean": 27.98683888976638,
+         "median": 28.002792363092492,
+         "se": 0.2149092352719218
+        },
+        "seen_mean": 3.775
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -12.9435,
+         "se": 0.29348035578998694
+        },
+        "normal": {
+         "mean": -10.764393639518815,
+         "se": 0.2653097667276729
+        },
+        "search": {
+         "mean": -6.843,
+         "se": 0.24556633912948397
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 30.454,
+         "median": 28.0,
+         "se": 0.10825341288245996
+        },
+        "normal": {
+         "coverage": 0.2045,
+         "coverage_se": 0.009018862178789517,
+         "draws": 2000,
+         "mean": 18.40039640598352,
+         "median": 16.0,
+         "se": 0.10588879511756598
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 29.636,
+         "median": 28.0,
+         "se": 0.07216894192163997
+        },
+        "seen_mean": 16.2045
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 43.3975,
+         "median": 45.0,
+         "se": 0.27123427307485537
+        },
+        "normal": {
+         "coverage": 0.9205,
+         "coverage_se": 0.006048956521582876,
+         "draws": 2000,
+         "mean": 29.164790045502333,
+         "median": 30.658574097185195,
+         "se": 0.241757509469708
+        },
+        "search": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 36.479,
+         "median": 38.0,
+         "se": 0.23369763968298157
+        },
+        "seen_mean": 3.822
+       }
+      }
+     ],
+     "included_in_h": 16,
+     "size": 101
+    },
+    "gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 329,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 500,
+         "mean": 80.552,
+         "median": 76.0,
+         "se": 1.0204004243688378
+        },
+        "ppi_normal": {
+         "coverage": 0.9915,
+         "coverage_se": 0.0020527725154044657,
+         "draws": 2000,
+         "mean": 40.541181811321955,
+         "median": 33.5211624013868,
+         "se": 0.36738366409949424
+        },
+        "ppi_tuned": {
+         "coverage": 0.6315,
+         "coverage_se": 0.010786745338608862,
+         "draws": 2000,
+         "mean": 26.560031774927623,
+         "median": 29.000000674242873,
+         "se": 0.5336956757319556
+        },
+        "seen_mean": 0.945
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -14.924,
+         "se": 0.985520541322546
+        },
+        "normal": {
+         "mean": -16.443083979529582,
+         "se": 0.8975805222785979
+        },
+        "search": {
+         "mean": -4.16,
+         "se": 0.6807094701055257
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 79.0255,
+         "median": 69.0,
+         "se": 0.4739971112841858
+        },
+        "normal": {
+         "coverage": 0.187,
+         "coverage_se": 0.00871868682772813,
+         "draws": 2000,
+         "mean": 22.670339701526466,
+         "median": 13.0,
+         "se": 0.45571280880927234
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 75.4025,
+         "median": 69.0,
+         "se": 0.3045769696484291
+        },
+        "seen_mean": 13.195
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 93.9495,
+         "median": 100.0,
+         "se": 0.8601444059427098
+        },
+        "normal": {
+         "coverage": 0.6285,
+         "coverage_se": 0.010804807957571482,
+         "draws": 2000,
+         "mean": 39.11342368105605,
+         "median": 45.7710885279665,
+         "se": 0.7700421500841331
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 79.5625,
+         "median": 81.0,
+         "se": 0.605569074364695
+        },
+        "seen_mean": 0.995
+       }
+      },
+      {
+       "labels": 629,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 500,
+         "mean": 53.418,
+         "median": 51.0,
+         "se": 0.6941196988363212
+        },
+        "ppi_normal": {
+         "coverage": 0.984,
+         "coverage_se": 0.00280570846668003,
+         "draws": 2000,
+         "mean": 36.22030895107275,
+         "median": 34.11251780544285,
+         "se": 0.23762907075748146
+        },
+        "ppi_tuned": {
+         "coverage": 0.8555,
+         "coverage_se": 0.00786192565469809,
+         "draws": 2000,
+         "mean": 28.918109515170574,
+         "median": 29.000000000000004,
+         "se": 0.3503617283248163
+        },
+        "seen_mean": 1.8745
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -12.6625,
+         "se": 0.5988272655131536
+        },
+        "normal": {
+         "mean": -11.359407861577862,
+         "se": 0.5394974241414083
+        },
+        "search": {
+         "mean": -5.535,
+         "se": 0.44512970888142755
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 50.1775,
+         "median": 40.0,
+         "se": 0.32909367693576175
+        },
+        "normal": {
+         "coverage": 0.346,
+         "coverage_se": 0.010636822833910509,
+         "draws": 2000,
+         "mean": 22.60038117651448,
+         "median": 13.0,
+         "se": 0.3083532716528009
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 46.52,
+         "median": 40.0,
+         "se": 0.21766370562032655
+        },
+        "seen_mean": 13.412
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.84,
+         "median": 68.0,
+         "se": 0.5054853684617038
+        },
+        "normal": {
+         "coverage": 0.8525,
+         "coverage_se": 0.007929178709046731,
+         "draws": 2000,
+         "mean": 33.95978903809234,
+         "median": 38.65359345687629,
+         "se": 0.4476046349485821
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 52.055,
+         "median": 55.0,
+         "se": 0.3916748550724798
+        },
+        "seen_mean": 1.8175
+       }
+      },
+      {
+       "labels": 1229,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.996,
+         "coverage_se": 0.002822764602300377,
+         "draws": 500,
+         "mean": 38.34,
+         "median": 37.0,
+         "se": 0.4767214350680139
+        },
+        "ppi_normal": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 30.88051530566073,
+         "median": 30.253186666950675,
+         "se": 0.16462781982562155
+        },
+        "ppi_tuned": {
+         "coverage": 0.897,
+         "coverage_se": 0.006796727153564427,
+         "draws": 2000,
+         "mean": 27.092648900564658,
+         "median": 27.312531143529753,
+         "se": 0.18816731318884183
+        },
+        "seen_mean": 3.65
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -9.8205,
+         "se": 0.3393216902582855
+        },
+        "normal": {
+         "mean": -7.722225923928435,
+         "se": 0.3030012693840636
+        },
+        "search": {
+         "mean": -5.6045,
+         "se": 0.2712486456904337
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 34.6405,
+         "median": 38.0,
+         "se": 0.20089626559437307
+        },
+        "normal": {
+         "coverage": 0.59,
+         "coverage_se": 0.010997727037892875,
+         "draws": 2000,
+         "mean": 21.702323053180613,
+         "median": 24.87420277974314,
+         "se": 0.17979659744078777
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 31.4325,
+         "median": 33.0,
+         "se": 0.14244250351774992
+        },
+        "seen_mean": 13.813
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 44.461,
+         "median": 41.0,
+         "se": 0.27472163272619043
+        },
+        "normal": {
+         "coverage": 0.91,
+         "coverage_se": 0.0063992187023104614,
+         "draws": 2000,
+         "mean": 29.42454897710905,
+         "median": 26.118580220539272,
+         "se": 0.24493552206850436
+        },
+        "search": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 37.037,
+         "median": 34.0,
+         "se": 0.23196059656583828
+        },
+        "seen_mean": 3.5715
+       }
+      }
+     ],
+     "included_in_h": 13,
+     "size": 29
+    },
+    "mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 395,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 87.824,
+         "median": 88.0,
+         "se": 1.2712648333660088
+        },
+        "ppi_normal": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 70.36403791201006,
+         "median": 73.41101426387394,
+         "se": 0.5079278156172252
+        },
+        "ppi_tuned": {
+         "coverage": 0.707,
+         "coverage_se": 0.010177204920802176,
+         "draws": 2000,
+         "mean": 35.04766915287224,
+         "median": 37.18993736902772,
+         "se": 0.5811813421096388
+        },
+        "seen_mean": 1.1665
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -5.207,
+         "se": 0.8049220616076013
+        },
+        "normal": {
+         "mean": -15.740717267229469,
+         "se": 0.7362834297836179
+        },
+        "search": {
+         "mean": 4.9595,
+         "se": 0.5728760977617179
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 75.676,
+         "median": 70.0,
+         "se": 0.37332318049988444
+        },
+        "normal": {
+         "coverage": 0.105,
+         "coverage_se": 0.006854742883580682,
+         "draws": 2000,
+         "mean": 20.316749077243554,
+         "median": 15.0,
+         "se": 0.34924830604364626
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 73.552,
+         "median": 70.0,
+         "se": 0.2345722917994366
+        },
+        "seen_mean": 15.108
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 80.883,
+         "median": 82.0,
+         "se": 0.7110551703121312
+        },
+        "normal": {
+         "coverage": 0.687,
+         "coverage_se": 0.01036896812609625,
+         "draws": 2000,
+         "mean": 36.05746634447303,
+         "median": 38.099374167818894,
+         "se": 0.6462145578240097
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 68.5925,
+         "median": 67.0,
+         "se": 0.5214587054271248
+        },
+        "seen_mean": 1.108
+       }
+      },
+      {
+       "labels": 695,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 64.098,
+         "median": 64.0,
+         "se": 0.9221352714856078
+        },
+        "ppi_normal": {
+         "coverage": 0.9745,
+         "coverage_se": 0.00352489361541593,
+         "draws": 2000,
+         "mean": 56.194198256970544,
+         "median": 58.23277354293049,
+         "se": 0.4231231312224787
+        },
+        "ppi_tuned": {
+         "coverage": 0.8865,
+         "coverage_se": 0.007092874946028586,
+         "draws": 2000,
+         "mean": 32.03812062048363,
+         "median": 33.59473076437025,
+         "se": 0.36986339497995807
+        },
+        "seen_mean": 2.0265
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -13.4675,
+         "se": 0.5173986108758586
+        },
+        "normal": {
+         "mean": -13.91797335136834,
+         "se": 0.4662436680720694
+        },
+        "search": {
+         "mean": -5.26,
+         "se": 0.3978578206127301
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 46.579,
+         "median": 41.0,
+         "se": 0.24648885954326508
+        },
+        "normal": {
+         "coverage": 0.208,
+         "coverage_se": 0.009075681792570737,
+         "draws": 2000,
+         "mean": 20.185859961128077,
+         "median": 15.0,
+         "se": 0.22872499609873434
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 44.669,
+         "median": 41.0,
+         "se": 0.16288181219022332
+        },
+        "seen_mean": 15.2175
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 60.0465,
+         "median": 61.0,
+         "se": 0.45327187931007434
+        },
+        "normal": {
+         "coverage": 0.8955,
+         "coverage_se": 0.006840312492861713,
+         "draws": 2000,
+         "mean": 34.10383331249642,
+         "median": 34.93032001586246,
+         "se": 0.40494245467525997
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 49.929,
+         "median": 50.0,
+         "se": 0.36139283597070027
+        },
+        "seen_mean": 2.0585
+       }
+      },
+      {
+       "labels": 1295,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.99,
+         "coverage_se": 0.0044497190922574,
+         "draws": 500,
+         "mean": 49.976,
+         "median": 50.0,
+         "se": 0.6296982513677095
+        },
+        "ppi_normal": {
+         "coverage": 0.964,
+         "coverage_se": 0.0041655731898503495,
+         "draws": 2000,
+         "mean": 44.18451181822476,
+         "median": 45.37010188166762,
+         "se": 0.3184352855564579
+        },
+        "ppi_tuned": {
+         "coverage": 0.8965,
+         "coverage_se": 0.006811304941052046,
+         "draws": 2000,
+         "mean": 28.255193323293955,
+         "median": 28.35640390252917,
+         "se": 0.2195647210618315
+        },
+        "seen_mean": 3.807
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -11.2285,
+         "se": 0.30634387077038
+        },
+        "normal": {
+         "mean": -9.351345480447868,
+         "se": 0.27752397672086054
+        },
+        "search": {
+         "mean": -5.837,
+         "se": 0.25052763829321184
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 31.8285,
+         "median": 27.0,
+         "se": 0.14673039487232933
+        },
+        "normal": {
+         "coverage": 0.369,
+         "coverage_se": 0.010789786837560785,
+         "draws": 2000,
+         "mean": 19.662958046438785,
+         "median": 15.0,
+         "se": 0.14048799405839318
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 30.2635,
+         "median": 27.0,
+         "se": 0.10034973298148196
+        },
+        "seen_mean": 15.4135
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9895,
+         "coverage_se": 0.0022792268425937726,
+         "draws": 2000,
+         "mean": 43.057,
+         "median": 45.0,
+         "se": 0.2621683459550569
+        },
+        "normal": {
+         "coverage": 0.921,
+         "coverage_se": 0.006031542091372652,
+         "draws": 2000,
+         "mean": 29.01430352688665,
+         "median": 30.909065217347077,
+         "se": 0.23287568884749912
+        },
+        "search": {
+         "coverage": 0.9895,
+         "coverage_se": 0.0022792268425937726,
+         "draws": 2000,
+         "mean": 36.1005,
+         "median": 38.0,
+         "se": 0.2249800166213423
+        },
+        "seen_mean": 3.752
+       }
+      }
+     ],
+     "included_in_h": 15,
+     "size": 95
+    },
+    "words, size of either model": {
+     "audits": [
+      {
+       "labels": 401,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 99.95,
+         "median": 103.0,
+         "se": 1.8006364383645945
+        },
+        "ppi_normal": {
+         "coverage": 0.9585,
+         "coverage_se": 0.004459694496263168,
+         "draws": 2000,
+         "mean": 77.72593781864386,
+         "median": 79.70961320707735,
+         "se": 0.6993987312273194
+        },
+        "ppi_tuned": {
+         "coverage": 0.6855,
+         "coverage_se": 0.010382431073693675,
+         "draws": 2000,
+         "mean": 36.12457531976767,
+         "median": 37.4607897287031,
+         "se": 0.6541618658496248
+        },
+        "seen_mean": 1.153
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 9.5365,
+         "se": 1.07025934305929
+        },
+        "normal": {
+         "mean": -2.9985445747952753,
+         "se": 0.9734750582934807
+        },
+        "search": {
+         "mean": 11.171,
+         "se": 0.7582498604849608
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 91.5405,
+         "median": 111.0,
+         "se": 0.7977928406442938
+        },
+        "normal": {
+         "coverage": 0.5035,
+         "coverage_se": 0.011180065965816123,
+         "draws": 2000,
+         "mean": 34.343987621529514,
+         "median": 53.324195625670995,
+         "se": 0.7343656665738226
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 80.279,
+         "median": 91.0,
+         "se": 0.5474298303980198
+        },
+        "seen_mean": 4.683
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 82.004,
+         "median": 81.0,
+         "se": 0.7130380099278024
+        },
+        "normal": {
+         "coverage": 0.7095,
+         "coverage_se": 0.010151594702311553,
+         "draws": 2000,
+         "mean": 37.34253219632478,
+         "median": 37.13760538268163,
+         "se": 0.6390874897460236
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 69.108,
+         "median": 66.0,
+         "se": 0.5232978007732758
+        },
+        "seen_mean": 1.1885
+       }
+      },
+      {
+       "labels": 701,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.986,
+         "coverage_se": 0.0052543315464481325,
+         "draws": 500,
+         "mean": 75.838,
+         "median": 75.5,
+         "se": 1.194734402528516
+        },
+        "ppi_normal": {
+         "coverage": 0.9745,
+         "coverage_se": 0.00352489361541593,
+         "draws": 2000,
+         "mean": 63.452222107491174,
+         "median": 64.5269950887398,
+         "se": 0.5209510648488226
+        },
+        "ppi_tuned": {
+         "coverage": 0.885,
+         "coverage_se": 0.007133547504573023,
+         "draws": 2000,
+         "mean": 32.85649278149701,
+         "median": 34.578414910573954,
+         "se": 0.3993166290162683
+        },
+        "seen_mean": 2.001
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.5,
+         "se": 0.671060474980117
+        },
+        "normal": {
+         "mean": -2.1155820881952274,
+         "se": 0.5967813345262127
+        },
+        "search": {
+         "mean": 1.852,
+         "se": 0.5207985825458734
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 60.9975,
+         "median": 56.0,
+         "se": 0.48364005285476785
+        },
+        "normal": {
+         "coverage": 0.779,
+         "coverage_se": 0.009277903858092086,
+         "draws": 2000,
+         "mean": 32.20431281156866,
+         "median": 28.23354474604438,
+         "se": 0.43229143747339793
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 51.905,
+         "median": 47.0,
+         "se": 0.3666915854767187
+        },
+        "seen_mean": 5.403
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 60.4975,
+         "median": 60.0,
+         "se": 0.4545005855509243
+        },
+        "normal": {
+         "coverage": 0.903,
+         "coverage_se": 0.006617816860566631,
+         "draws": 2000,
+         "mean": 34.31989489976389,
+         "median": 34.418262280127976,
+         "se": 0.4020145376355414
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 50.053,
+         "median": 49.0,
+         "se": 0.3622177471468979
+        },
+        "seen_mean": 2.1105
+       }
+      },
+      {
+       "labels": 1301,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.966,
+         "coverage_se": 0.008104813384649892,
+         "draws": 500,
+         "mean": 55.618,
+         "median": 56.0,
+         "se": 0.8802123035943076
+        },
+        "ppi_normal": {
+         "coverage": 0.962,
+         "coverage_se": 0.004275277768753747,
+         "draws": 2000,
+         "mean": 48.732166798682506,
+         "median": 49.369299673197794,
+         "se": 0.3960471336460604
+        },
+        "ppi_tuned": {
+         "coverage": 0.9165,
+         "coverage_se": 0.006185780063985464,
+         "draws": 2000,
+         "mean": 29.187406949930505,
+         "median": 30.20063013595823,
+         "se": 0.24051051714358954
+        },
+        "seen_mean": 3.8195
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -0.5385,
+         "se": 0.38398825810978005
+        },
+        "normal": {
+         "mean": -0.7970572712627072,
+         "se": 0.33840964210455204
+        },
+        "search": {
+         "mean": -0.276,
+         "se": 0.3236739013223009
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 42.6885,
+         "median": 45.0,
+         "se": 0.2641147708498912
+        },
+        "normal": {
+         "coverage": 0.8105,
+         "coverage_se": 0.008763268511234835,
+         "draws": 2000,
+         "mean": 28.22253976192911,
+         "median": 30.29196645471079,
+         "se": 0.23020103544395884
+        },
+        "search": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 36.059,
+         "median": 38.0,
+         "se": 0.21743366390487823
+        },
+        "seen_mean": 6.777
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 43.227,
+         "median": 45.0,
+         "se": 0.268837073682357
+        },
+        "normal": {
+         "coverage": 0.92,
+         "coverage_se": 0.006066300355241239,
+         "draws": 2000,
+         "mean": 29.01959703319182,
+         "median": 30.658574097185195,
+         "se": 0.23963635677565592
+        },
+        "search": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 36.335,
+         "median": 38.0,
+         "se": 0.23165107081406866
+        },
+        "seen_mean": 3.797
+       }
+      }
+     ],
+     "included_in_h": 4,
+     "size": 101
+    },
+    "words, size of gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 329,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 500,
+         "mean": 94.46,
+         "median": 85.0,
+         "se": 1.7613487726733723
+        },
+        "ppi_normal": {
+         "coverage": 0.9725,
+         "coverage_se": 0.003656757443418962,
+         "draws": 2000,
+         "mean": 57.301842885597935,
+         "median": 60.26768201838133,
+         "se": 0.6084569360406525
+        },
+        "ppi_tuned": {
+         "coverage": 0.6325,
+         "coverage_se": 0.010780624981883008,
+         "draws": 2000,
+         "mean": 37.50705853220713,
+         "median": 45.853973466211336,
+         "se": 0.7446060670530409
+        },
+        "seen_mean": 0.9795
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 3.318,
+         "se": 1.1917097062674307
+        },
+        "normal": {
+         "mean": -0.5844840902102447,
+         "se": 1.079978846007254
+        },
+        "search": {
+         "mean": 4.8425,
+         "se": 0.831701395021218
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 95.179,
+         "median": 110.0,
+         "se": 0.8540686132261558
+        },
+        "normal": {
+         "coverage": 0.549,
+         "coverage_se": 0.011126522367748155,
+         "draws": 2000,
+         "mean": 36.70556428047696,
+         "median": 52.00157143246018,
+         "se": 0.7809933631071247
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 82.839,
+         "median": 91.0,
+         "se": 0.5954244743477766
+        },
+        "seen_mean": 2.783
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 91.861,
+         "median": 100.0,
+         "se": 0.8340573513450176
+        },
+        "normal": {
+         "coverage": 0.6175,
+         "coverage_se": 0.010867238609692896,
+         "draws": 2000,
+         "mean": 37.29004837068721,
+         "median": 45.7710885279665,
+         "se": 0.7482038678900377
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 77.9965,
+         "median": 81.0,
+         "se": 0.5840165079137386
+        },
+        "seen_mean": 0.937
+       }
+      },
+      {
+       "labels": 629,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 64.794,
+         "median": 61.0,
+         "se": 1.2246725168579125
+        },
+        "ppi_normal": {
+         "coverage": 0.9515,
+         "coverage_se": 0.004803527349771207,
+         "draws": 2000,
+         "mean": 46.36003750017965,
+         "median": 44.63252811959425,
+         "se": 0.4141471069886996
+        },
+        "ppi_tuned": {
+         "coverage": 0.8525,
+         "coverage_se": 0.007929178709046731,
+         "draws": 2000,
+         "mean": 33.64440082287773,
+         "median": 38.69859425309038,
+         "se": 0.4501092327924605
+        },
+        "seen_mean": 1.8185
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -0.324,
+         "se": 0.7055688667400627
+        },
+        "normal": {
+         "mean": -1.2681774919434567,
+         "se": 0.6272319915068929
+        },
+        "search": {
+         "mean": 0.3075,
+         "se": 0.5428303641812408
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.6715,
+         "median": 55.0,
+         "se": 0.49855097072436344
+        },
+        "normal": {
+         "coverage": 0.813,
+         "coverage_se": 0.00871868682772813,
+         "draws": 2000,
+         "mean": 32.82779555076051,
+         "median": 26.572478878644468,
+         "se": 0.4444923789334122
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 52.457,
+         "median": 45.0,
+         "se": 0.3821080721332574
+        },
+        "seen_mean": 3.533
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.9955,
+         "median": 68.0,
+         "se": 0.49461455867759074
+        },
+        "normal": {
+         "coverage": 0.8565,
+         "coverage_se": 0.007839252196478946,
+         "draws": 2000,
+         "mean": 34.095973042703974,
+         "median": 38.65359345687629,
+         "se": 0.4381136230943624
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 52.1495,
+         "median": 55.0,
+         "se": 0.38272812188633504
+        },
+        "seen_mean": 1.822
+       }
+      },
+      {
+       "labels": 1229,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 49.048,
+         "median": 48.0,
+         "se": 0.7239859828800648
+        },
+        "ppi_normal": {
+         "coverage": 0.9625,
+         "coverage_se": 0.004248161366991606,
+         "draws": 2000,
+         "mean": 37.79183145765737,
+         "median": 37.7133124868495,
+         "se": 0.2649633239525942
+        },
+        "ppi_tuned": {
+         "coverage": 0.908,
+         "coverage_se": 0.006462816723379983,
+         "draws": 2000,
+         "mean": 29.83843316299777,
+         "median": 30.35646745531503,
+         "se": 0.25712051232076916
+        },
+        "seen_mean": 3.6505
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -0.194,
+         "se": 0.3803327602301071
+        },
+        "normal": {
+         "mean": -0.24551114248759262,
+         "se": 0.34102723379998295
+        },
+        "search": {
+         "mean": -0.0265,
+         "se": 0.32288159615804796
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.969,
+         "coverage_se": 0.003875499967746099,
+         "draws": 2000,
+         "mean": 44.0495,
+         "median": 44.0,
+         "se": 0.2707400505327596
+        },
+        "normal": {
+         "coverage": 0.857,
+         "coverage_se": 0.007827866886962246,
+         "draws": 2000,
+         "mean": 28.987599651195367,
+         "median": 28.66487675788678,
+         "se": 0.24472440802936551
+        },
+        "search": {
+         "coverage": 0.969,
+         "coverage_se": 0.003875499967746099,
+         "draws": 2000,
+         "mean": 36.8125,
+         "median": 36.0,
+         "se": 0.23112308585558408
+        },
+        "seen_mean": 5.126
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 44.2435,
+         "median": 41.0,
+         "se": 0.2721941378857187
+        },
+        "normal": {
+         "coverage": 0.904,
+         "coverage_se": 0.006587260432076448,
+         "draws": 2000,
+         "mean": 29.233110793682958,
+         "median": 26.118580220539272,
+         "se": 0.24220848691532113
+        },
+        "search": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 36.839,
+         "median": 34.0,
+         "se": 0.2299945395963175
+        },
+        "seen_mean": 3.5395
+       }
+      }
+     ],
+     "included_in_h": 2,
+     "size": 29
+    },
+    "words, size of mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 395,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.994,
+         "coverage_se": 0.0034536936748935927,
+         "draws": 500,
+         "mean": 100.218,
+         "median": 98.5,
+         "se": 1.728814203174591
+        },
+        "ppi_normal": {
+         "coverage": 0.9735,
+         "coverage_se": 0.00359150038284837,
+         "draws": 2000,
+         "mean": 77.08469711195332,
+         "median": 73.41101426387394,
+         "se": 0.6832987478764329
+        },
+        "ppi_tuned": {
+         "coverage": 0.6865,
+         "coverage_se": 0.010373469766669204,
+         "draws": 2000,
+         "mean": 36.37664159198882,
+         "median": 38.02394909794658,
+         "se": 0.6586348724153253
+        },
+        "seen_mean": 1.1385
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 10.8325,
+         "se": 1.0497655575117089
+        },
+        "normal": {
+         "mean": -1.3069906077379043,
+         "se": 0.9625832776622198
+        },
+        "search": {
+         "mean": 11.7145,
+         "se": 0.7489789580587745
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 93.1765,
+         "median": 111.0,
+         "se": 0.7983585422953949
+        },
+        "normal": {
+         "coverage": 0.531,
+         "coverage_se": 0.011158830583891844,
+         "draws": 2000,
+         "mean": 36.047353075346486,
+         "median": 53.607637077671285,
+         "se": 0.7383367383515883
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 81.447,
+         "median": 91.0,
+         "se": 0.5532677001904566
+        },
+        "seen_mean": 4.7165
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 82.344,
+         "median": 82.0,
+         "se": 0.7235686614302073
+        },
+        "normal": {
+         "coverage": 0.6955,
+         "coverage_se": 0.0102902806084188,
+         "draws": 2000,
+         "mean": 37.354343683084394,
+         "median": 38.099374167818894,
+         "se": 0.6568398580006181
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 69.7325,
+         "median": 67.0,
+         "se": 0.5323167782920482
+        },
+        "seen_mean": 1.158
+       }
+      },
+      {
+       "labels": 695,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.99,
+         "coverage_se": 0.0044497190922574,
+         "draws": 500,
+         "mean": 75.13,
+         "median": 76.0,
+         "se": 1.220043939548432
+        },
+        "ppi_normal": {
+         "coverage": 0.961,
+         "coverage_se": 0.004328914413568374,
+         "draws": 2000,
+         "mean": 61.70223827617995,
+         "median": 62.34644086790442,
+         "se": 0.5368893674835657
+        },
+        "ppi_tuned": {
+         "coverage": 0.8755,
+         "coverage_se": 0.007382403064043579,
+         "draws": 2000,
+         "mean": 33.221440460315875,
+         "median": 34.88265091884993,
+         "se": 0.4204106609608367
+        },
+        "seen_mean": 2.0165
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.2095,
+         "se": 0.6670331862139659
+        },
+        "normal": {
+         "mean": -2.416867487270984,
+         "se": 0.5988181834153026
+        },
+        "search": {
+         "mean": 1.4215,
+         "se": 0.5153670735361763
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 60.0975,
+         "median": 56.0,
+         "se": 0.4843467691348686
+        },
+        "normal": {
+         "coverage": 0.759,
+         "coverage_se": 0.00956344603163525,
+         "draws": 2000,
+         "mean": 31.536614987281716,
+         "median": 28.37536936261089,
+         "se": 0.43588289651263407
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 51.2545,
+         "median": 47.0,
+         "se": 0.3652753453409592
+        },
+        "seen_mean": 5.36
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 59.888,
+         "median": 61.0,
+         "se": 0.4571763698142745
+        },
+        "normal": {
+         "coverage": 0.8875,
+         "coverage_se": 0.007065541380531291,
+         "draws": 2000,
+         "mean": 33.9534824745527,
+         "median": 34.93032001586246,
+         "se": 0.4089585826227543
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 49.833,
+         "median": 50.0,
+         "se": 0.36343857706585003
+        },
+        "seen_mean": 2.052
+       }
+      },
+      {
+       "labels": 1295,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.99,
+         "coverage_se": 0.0044497190922574,
+         "draws": 500,
+         "mean": 54.768,
+         "median": 55.0,
+         "se": 0.8154743090357872
+        },
+        "ppi_normal": {
+         "coverage": 0.966,
+         "coverage_se": 0.004052406692324946,
+         "draws": 2000,
+         "mean": 47.64036544745235,
+         "median": 48.37929757166907,
+         "se": 0.36607724275779063
+        },
+        "ppi_tuned": {
+         "coverage": 0.924,
+         "coverage_se": 0.005925537950262405,
+         "draws": 2000,
+         "mean": 29.06554368312394,
+         "median": 30.248820602873174,
+         "se": 0.23599976184893096
+        },
+        "seen_mean": 3.7765
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -1.444,
+         "se": 0.3808397976521596
+        },
+        "normal": {
+         "mean": -1.7115519606159366,
+         "se": 0.3353333284089791
+        },
+        "search": {
+         "mean": -0.9325,
+         "se": 0.3201581210687043
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9545,
+         "coverage_se": 0.004659922209651143,
+         "draws": 2000,
+         "mean": 42.194,
+         "median": 45.0,
+         "se": 0.27231555203465696
+        },
+        "normal": {
+         "coverage": 0.7825,
+         "coverage_se": 0.00922479674572833,
+         "draws": 2000,
+         "mean": 27.819733854143095,
+         "median": 30.324566547150603,
+         "se": 0.23769556559320076
+        },
+        "search": {
+         "coverage": 0.9545,
+         "coverage_se": 0.004659922209651143,
+         "draws": 2000,
+         "mean": 35.673,
+         "median": 38.0,
+         "se": 0.22369187407517427
+        },
+        "seen_mean": 6.722
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9865,
+         "coverage_se": 0.0025804796065847873,
+         "draws": 2000,
+         "mean": 43.638,
+         "median": 45.0,
+         "se": 0.2664244151433803
+        },
+        "normal": {
+         "coverage": 0.9375,
+         "coverage_se": 0.005412658773652742,
+         "draws": 2000,
+         "mean": 29.531285814759034,
+         "median": 30.909065217347077,
+         "se": 0.23681736060249314
+        },
+        "search": {
+         "coverage": 0.9865,
+         "coverage_se": 0.0025804796065847873,
+         "draws": 2000,
+         "mean": 36.6055,
+         "median": 38.0,
+         "se": 0.22888999582789774
+        },
+        "seen_mean": 3.8375
+       }
+      }
+     ],
+     "included_in_h": 4,
+     "size": 95
+    }
+   }
+  },
+  "Wolters_2018": {
+   "error_attempts": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "included": 19,
+   "included_by_fifth": [
+    11,
+    6,
+    2,
+    0,
+    0
+   ],
+   "invalid_answers": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "machine_hours": {
+    "gpt-oss:20b": 2.2429643329609745,
+    "mistral-small3.2:24b": 1.1787709715700636
+   },
+   "records": 4280,
+   "screens": {
+    "either model": {
+     "audits": [
+      {
+       "labels": 369,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.996,
+         "coverage_se": 0.002822764602300377,
+         "draws": 500,
+         "mean": 80.36,
+         "median": 79.0,
+         "se": 1.1407679444155203
+        },
+        "ppi_normal": {
+         "coverage": 0.9685,
+         "coverage_se": 0.0039056209493497944,
+         "draws": 2000,
+         "mean": 61.15615959130404,
+         "median": 59.08858473898537,
+         "se": 0.4316264550785655
+        },
+        "ppi_tuned": {
+         "coverage": 0.8305,
+         "coverage_se": 0.008389569416841366,
+         "draws": 2000,
+         "mean": 37.55951837353491,
+         "median": 38.110448619512155,
+         "se": 0.499898945937662
+        },
+        "seen_mean": 1.647
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.311,
+         "se": 0.8092008666093113
+        },
+        "normal": {
+         "mean": -10.63403953110785,
+         "se": 0.7279163015627219
+        },
+        "search": {
+         "mean": 0.891,
+         "se": 0.579974348245085
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 69.1375,
+         "median": 52.0,
+         "se": 0.514682665336612
+        },
+        "normal": {
+         "coverage": 0.3875,
+         "coverage_se": 0.01089366214824014,
+         "draws": 2000,
+         "mean": 28.06163666806924,
+         "median": 12.0,
+         "se": 0.47622853858329656
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 63.127,
+         "median": 52.0,
+         "se": 0.34205253319882584
+        },
+        "seen_mean": 12.475
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 75.4485,
+         "median": 64.0,
+         "se": 0.6192611856745436
+        },
+        "normal": {
+         "coverage": 0.8205,
+         "coverage_se": 0.008581367897951934,
+         "draws": 2000,
+         "mean": 38.69567619917709,
+         "median": 29.75350932731138,
+         "se": 0.5454804268574266
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.236,
+         "median": 52.0,
+         "se": 0.46538365137968235
+        },
+        "seen_mean": 1.6045
+       }
+      },
+      {
+       "labels": 669,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.986,
+         "coverage_se": 0.0052543315464481325,
+         "draws": 500,
+         "mean": 57.4,
+         "median": 56.0,
+         "se": 0.8310603604102956
+        },
+        "ppi_normal": {
+         "coverage": 0.9665,
+         "coverage_se": 0.004023540107914917,
+         "draws": 2000,
+         "mean": 48.9772935078846,
+         "median": 49.67487441736295,
+         "se": 0.3466663313690977
+        },
+        "ppi_tuned": {
+         "coverage": 0.82,
+         "coverage_se": 0.008590692637965813,
+         "draws": 2000,
+         "mean": 33.16932677785104,
+         "median": 33.70088589217887,
+         "se": 0.3195129590237953
+        },
+        "seen_mean": 2.9215
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -8.101,
+         "se": 0.47335180412166233
+        },
+        "normal": {
+         "mean": -7.170049618047853,
+         "se": 0.4240254170748491
+        },
+        "search": {
+         "mean": -3.4395,
+         "se": 0.3716210717727033
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 47.549,
+         "median": 49.0,
+         "se": 0.3111538331017745
+        },
+        "normal": {
+         "coverage": 0.665,
+         "coverage_se": 0.010554027667198908,
+         "draws": 2000,
+         "mean": 27.618085051402577,
+         "median": 29.726112916853417,
+         "se": 0.28562841617108814
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 42.3985,
+         "median": 43.0,
+         "se": 0.22215878586738144
+        },
+        "seen_mean": 13.007
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9655,
+         "coverage_se": 0.00408103847078167,
+         "draws": 2000,
+         "mean": 55.65,
+         "median": 57.0,
+         "se": 0.36861115975177255
+        },
+        "normal": {
+         "coverage": 0.8355,
+         "coverage_se": 0.008289745170992895,
+         "draws": 2000,
+         "mean": 34.78813466945043,
+         "median": 35.83655035920415,
+         "se": 0.3247690724664082
+        },
+        "search": {
+         "coverage": 0.9655,
+         "coverage_se": 0.00408103847078167,
+         "draws": 2000,
+         "mean": 45.838,
+         "median": 47.0,
+         "se": 0.3065164827168166
+        },
+        "seen_mean": 2.9705
+       }
+      },
+      {
+       "labels": 1269,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 43.55,
+         "median": 45.0,
+         "se": 0.5289826512189044
+        },
+        "ppi_normal": {
+         "coverage": 0.9635,
+         "coverage_se": 0.004193313129257102,
+         "draws": 2000,
+         "mean": 39.060862727781995,
+         "median": 39.6503547535813,
+         "se": 0.24666546175867238
+        },
+        "ppi_tuned": {
+         "coverage": 0.8805,
+         "coverage_se": 0.0072532665055132246,
+         "draws": 2000,
+         "mean": 29.221453558690524,
+         "median": 29.32371966599765,
+         "se": 0.18277321279149414
+        },
+        "seen_mean": 5.65
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.557,
+         "se": 0.2792362117114567
+        },
+        "normal": {
+         "mean": -4.687218418217432,
+         "se": 0.24856763900143616
+        },
+        "search": {
+         "mean": -3.9495,
+         "se": 0.2372701486422562
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 34.612,
+         "median": 35.0,
+         "se": 0.1688963913039522
+        },
+        "normal": {
+         "coverage": 0.9085,
+         "coverage_se": 0.006447005118657811,
+         "draws": 2000,
+         "mean": 25.34100509392047,
+         "median": 25.935179141321193,
+         "se": 0.1493419438389236
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 30.8135,
+         "median": 31.0,
+         "se": 0.13504620547726212
+        },
+        "seen_mean": 13.9855
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9875,
+         "coverage_se": 0.0024843258642939696,
+         "draws": 2000,
+         "mean": 41.169,
+         "median": 43.0,
+         "se": 0.2205437355030399
+        },
+        "normal": {
+         "coverage": 0.863,
+         "coverage_se": 0.007688660481514319,
+         "draws": 2000,
+         "mean": 30.028223512137902,
+         "median": 31.543394993868798,
+         "se": 0.19713542900626826
+        },
+        "search": {
+         "coverage": 0.949,
+         "coverage_se": 0.004919298730510276,
+         "draws": 2000,
+         "mean": 34.763,
+         "median": 36.0,
+         "se": 0.19351909549230556
+        },
+        "seen_mean": 5.692
+       }
+      }
+     ],
+     "included_in_h": 12,
+     "size": 69
+    },
+    "gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 328,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.992,
+         "coverage_se": 0.003983967871356396,
+         "draws": 500,
+         "mean": 79.272,
+         "median": 74.0,
+         "se": 1.423753553239015
+        },
+        "ppi_normal": {
+         "coverage": 0.967,
+         "coverage_se": 0.003994433626936366,
+         "draws": 2000,
+         "mean": 52.6930235790596,
+         "median": 50.71032514214278,
+         "se": 0.4937706340296193
+        },
+        "ppi_tuned": {
+         "coverage": 0.7905,
+         "coverage_se": 0.009099718402236412,
+         "draws": 2000,
+         "mean": 38.842543333764816,
+         "median": 33.707301814530204,
+         "se": 0.5868930605986123
+        },
+        "seen_mean": 1.461
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -2.446,
+         "se": 0.9827339034359612
+        },
+        "normal": {
+         "mean": -3.988906671519742,
+         "se": 0.8780427242234594
+        },
+        "search": {
+         "mean": 0.2615,
+         "se": 0.7215905385519296
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 79.8425,
+         "median": 83.0,
+         "se": 0.6816661068408842
+        },
+        "normal": {
+         "coverage": 0.66,
+         "coverage_se": 0.010592450141492288,
+         "draws": 2000,
+         "mean": 36.91326850312974,
+         "median": 40.58718418969208,
+         "se": 0.6149743336383099
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 68.4445,
+         "median": 69.0,
+         "se": 0.48836175984534214
+        },
+        "seen_mean": 5.043
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 82.2885,
+         "median": 73.0,
+         "se": 0.6960836157208683
+        },
+        "normal": {
+         "coverage": 0.7865,
+         "coverage_se": 0.00916290756255895,
+         "draws": 2000,
+         "mean": 40.902175174649486,
+         "median": 33.46402811604679,
+         "se": 0.6161954887354953
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 68.183,
+         "median": 59.0,
+         "se": 0.5227254312143413
+        },
+        "seen_mean": 1.498
+       }
+      },
+      {
+       "labels": 628,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.986,
+         "coverage_se": 0.0052543315464481325,
+         "draws": 500,
+         "mean": 59.102,
+         "median": 56.0,
+         "se": 1.0432986802793076
+        },
+        "ppi_normal": {
+         "coverage": 0.954,
+         "coverage_se": 0.0046842288586276416,
+         "draws": 2000,
+         "mean": 43.35857234111031,
+         "median": 43.669787681829995,
+         "se": 0.32892912040847355
+        },
+        "ppi_tuned": {
+         "coverage": 0.787,
+         "coverage_se": 0.00915508055671822,
+         "draws": 2000,
+         "mean": 34.306013425493596,
+         "median": 35.76303274611522,
+         "se": 0.34809055578495735
+        },
+        "seen_mean": 2.7345
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -2.2725,
+         "se": 0.5415789653992125
+        },
+        "normal": {
+         "mean": -1.9814275585094787,
+         "se": 0.4766554117949971
+        },
+        "search": {
+         "mean": -0.917,
+         "se": 0.43744226289498284
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 55.2725,
+         "median": 55.0,
+         "se": 0.3893654126746412
+        },
+        "normal": {
+         "coverage": 0.903,
+         "coverage_se": 0.006617816860566631,
+         "draws": 2000,
+         "mean": 33.440421353329775,
+         "median": 33.45449723055546,
+         "se": 0.345989910191273
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 46.5695,
+         "median": 46.0,
+         "se": 0.31269549742849834
+        },
+        "seen_mean": 6.119
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.959,
+         "coverage_se": 0.00443390347211123,
+         "draws": 2000,
+         "mean": 57.545,
+         "median": 61.0,
+         "se": 0.3919780745213343
+        },
+        "normal": {
+         "coverage": 0.8025,
+         "coverage_se": 0.00890207138816579,
+         "draws": 2000,
+         "mean": 35.421848911839255,
+         "median": 38.20697418812756,
+         "se": 0.3412830870025934
+        },
+        "search": {
+         "coverage": 0.959,
+         "coverage_se": 0.00443390347211123,
+         "draws": 2000,
+         "mean": 47.4865,
+         "median": 50.0,
+         "se": 0.3193664139012806
+        },
+        "seen_mean": 2.8055
+       }
+      },
+      {
+       "labels": 1228,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 42.926,
+         "median": 42.0,
+         "se": 0.5489733978829633
+        },
+        "ppi_normal": {
+         "coverage": 0.9585,
+         "coverage_se": 0.004459694496263168,
+         "draws": 2000,
+         "mean": 35.01378596438214,
+         "median": 34.724772108811344,
+         "se": 0.21142158267804942
+        },
+        "ppi_tuned": {
+         "coverage": 0.883,
+         "coverage_se": 0.007187176079657434,
+         "draws": 2000,
+         "mean": 29.928172253208828,
+         "median": 28.588744789997406,
+         "se": 0.19437704301486716
+        },
+        "seen_mean": 5.4745
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -2.236,
+         "se": 0.29930660571078455
+        },
+        "normal": {
+         "mean": -1.6388558249009537,
+         "se": 0.2701821576222464
+        },
+        "search": {
+         "mean": -1.6055,
+         "se": 0.26416628624484656
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9935,
+         "coverage_se": 0.0017969070649312877,
+         "draws": 2000,
+         "mean": 39.7365,
+         "median": 39.0,
+         "se": 0.2107717871256114
+        },
+        "normal": {
+         "coverage": 0.8325,
+         "coverage_se": 0.008349962574766428,
+         "draws": 2000,
+         "mean": 28.72376461255111,
+         "median": 28.03135807829578,
+         "se": 0.1919555181245336
+        },
+        "search": {
+         "coverage": 0.9495,
+         "coverage_se": 0.0048964145045124596,
+         "draws": 2000,
+         "mean": 33.8605,
+         "median": 33.0,
+         "se": 0.18661037374914446
+        },
+        "seen_mean": 8.205
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.988,
+         "coverage_se": 0.0024347484469653133,
+         "draws": 2000,
+         "mean": 41.9725,
+         "median": 40.0,
+         "se": 0.21874710746318854
+        },
+        "normal": {
+         "coverage": 0.858,
+         "coverage_se": 0.00780499839846236,
+         "draws": 2000,
+         "mean": 30.36262043745207,
+         "median": 28.184580702342977,
+         "se": 0.19587114027593852
+        },
+        "search": {
+         "coverage": 0.988,
+         "coverage_se": 0.0024347484469653133,
+         "draws": 2000,
+         "mean": 35.466,
+         "median": 33.0,
+         "se": 0.1927822722717292
+        },
+        "seen_mean": 5.5295
+       }
+      }
+     ],
+     "included_in_h": 4,
+     "size": 28
+    },
+    "mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 349,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.994,
+         "coverage_se": 0.0034536936748935927,
+         "draws": 500,
+         "mean": 74.526,
+         "median": 70.0,
+         "se": 1.1557968596433903
+        },
+        "ppi_normal": {
+         "coverage": 0.98,
+         "coverage_se": 0.003130495168499707,
+         "draws": 2000,
+         "mean": 54.11818651960121,
+         "median": 51.77294924859363,
+         "se": 0.39398138337795946
+        },
+        "ppi_tuned": {
+         "coverage": 0.8055,
+         "coverage_se": 0.00885069912492793,
+         "draws": 2000,
+         "mean": 36.80895685971775,
+         "median": 37.13925156953606,
+         "se": 0.5187084724561969
+        },
+        "seen_mean": 1.5715
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -9.172,
+         "se": 0.8631539407096983
+        },
+        "normal": {
+         "mean": -11.564841455793465,
+         "se": 0.7767551069486743
+        },
+        "search": {
+         "mean": -2.27,
+         "se": 0.6221495680642407
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 70.561,
+         "median": 52.0,
+         "se": 0.5277484236824869
+        },
+        "normal": {
+         "coverage": 0.412,
+         "coverage_se": 0.011005816643938786,
+         "draws": 2000,
+         "mean": 29.223495140179434,
+         "median": 12.0,
+         "se": 0.4861256644114218
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 63.924,
+         "median": 52.0,
+         "se": 0.3511363843012998
+        },
+        "seen_mean": 12.5055
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 79.733,
+         "median": 68.0,
+         "se": 0.6765979218664043
+        },
+        "normal": {
+         "coverage": 0.8065,
+         "coverage_se": 0.008833395440033238,
+         "draws": 2000,
+         "mean": 40.7883365959729,
+         "median": 31.502816296442774,
+         "se": 0.5992169144668054
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 66.194,
+         "median": 56.0,
+         "se": 0.5103287172988111
+        },
+        "seen_mean": 1.6065
+       }
+      },
+      {
+       "labels": 649,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.998,
+         "coverage_se": 0.001997998998998749,
+         "draws": 500,
+         "mean": 54.772,
+         "median": 54.0,
+         "se": 0.7634695826339215
+        },
+        "ppi_normal": {
+         "coverage": 0.9815,
+         "coverage_se": 0.003013117156700015,
+         "draws": 2000,
+         "mean": 44.535721558610106,
+         "median": 42.55704225993394,
+         "se": 0.2810704644108508
+        },
+        "ppi_tuned": {
+         "coverage": 0.8155,
+         "coverage_se": 0.00867351572316555,
+         "draws": 2000,
+         "mean": 33.191162985211164,
+         "median": 33.479292699209296,
+         "se": 0.3176321749886863
+        },
+        "seen_mean": 2.8705
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -9.7925,
+         "se": 0.4841011245849489
+        },
+        "normal": {
+         "mean": -8.464159485355937,
+         "se": 0.4339772819365711
+        },
+        "search": {
+         "mean": -4.929,
+         "se": 0.3814862322190492
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 47.0145,
+         "median": 50.0,
+         "se": 0.30441908672943385
+        },
+        "normal": {
+         "coverage": 0.6455,
+         "coverage_se": 0.010696488909918058,
+         "draws": 2000,
+         "mean": 26.780081456466025,
+         "median": 29.773105300052226,
+         "se": 0.2778535132554619
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 41.911,
+         "median": 43.0,
+         "se": 0.22014261487827091
+        },
+        "seen_mean": 12.9385
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 56.807,
+         "median": 59.0,
+         "se": 0.38670420940660366
+        },
+        "normal": {
+         "coverage": 0.8115,
+         "coverage_se": 0.008745505988792188,
+         "draws": 2000,
+         "mean": 35.244240941821964,
+         "median": 36.985406558354576,
+         "se": 0.34275630633884924
+        },
+        "search": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 46.84,
+         "median": 48.0,
+         "se": 0.31881738073877114
+        },
+        "seen_mean": 2.908
+       }
+      },
+      {
+       "labels": 1249,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.976,
+         "coverage_se": 0.006844559883586383,
+         "draws": 500,
+         "mean": 40.506,
+         "median": 40.0,
+         "se": 0.48654432352820126
+        },
+        "ppi_normal": {
+         "coverage": 0.9635,
+         "coverage_se": 0.004193313129257102,
+         "draws": 2000,
+         "mean": 35.55164052716953,
+         "median": 35.225624517663874,
+         "se": 0.2003518871266311
+        },
+        "ppi_tuned": {
+         "coverage": 0.887,
+         "coverage_se": 0.007079230184137255,
+         "draws": 2000,
+         "mean": 28.692375178887144,
+         "median": 28.7389746650108,
+         "se": 0.17749722966379694
+        },
+        "seen_mean": 5.5
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -6.152,
+         "se": 0.28074161773410794
+        },
+        "normal": {
+         "mean": -4.2534413973053615,
+         "se": 0.24975743136447914
+        },
+        "search": {
+         "mean": -3.791,
+         "se": 0.23642675039883296
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 35.262,
+         "median": 36.0,
+         "se": 0.17257337217656782
+        },
+        "normal": {
+         "coverage": 0.905,
+         "coverage_se": 0.006556485338960196,
+         "draws": 2000,
+         "mean": 25.676907881751678,
+         "median": 25.981973677100214,
+         "se": 0.15262791620982952
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 31.1165,
+         "median": 31.0,
+         "se": 0.13856249007876703
+        },
+        "seen_mean": 14.0425
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9855,
+         "coverage_se": 0.00267298989897081,
+         "draws": 2000,
+         "mean": 41.414,
+         "median": 44.0,
+         "se": 0.2186897679529238
+        },
+        "normal": {
+         "coverage": 0.8525,
+         "coverage_se": 0.007929178709046731,
+         "draws": 2000,
+         "mean": 29.930349279057037,
+         "median": 32.07347443752474,
+         "se": 0.19555549093480606
+        },
+        "search": {
+         "coverage": 0.9855,
+         "coverage_se": 0.00267298989897081,
+         "draws": 2000,
+         "mean": 34.9075,
+         "median": 37.0,
+         "se": 0.18963109410359227
+        },
+        "seen_mean": 5.5515
+       }
+      }
+     ],
+     "included_in_h": 12,
+     "size": 49
+    },
+    "words, size of either model": {
+     "audits": [
+      {
+       "labels": 369,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.974,
+         "coverage_se": 0.007116740827092135,
+         "draws": 500,
+         "mean": 88.206,
+         "median": 85.0,
+         "se": 1.69412965222769
+        },
+        "ppi_normal": {
+         "coverage": 0.958,
+         "coverage_se": 0.00448530935387962,
+         "draws": 2000,
+         "mean": 67.56299444337863,
+         "median": 67.17577116456162,
+         "se": 0.6089768816894698
+        },
+        "ppi_tuned": {
+         "coverage": 0.807,
+         "coverage_se": 0.008824709626950906,
+         "draws": 2000,
+         "mean": 38.36090429821629,
+         "median": 29.966672645961317,
+         "se": 0.5556994834066412
+        },
+        "seen_mean": 1.587
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 8.1745,
+         "se": 0.9789009901155604
+        },
+        "normal": {
+         "mean": 1.6282533388019298,
+         "se": 0.874094647979191
+        },
+        "search": {
+         "mean": 7.754,
+         "se": 0.7314141954889044
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 84.2435,
+         "median": 78.0,
+         "se": 0.7268787933797027
+        },
+        "normal": {
+         "coverage": 0.7525,
+         "coverage_se": 0.009649967616525975,
+         "draws": 2000,
+         "mean": 40.8381118330373,
+         "median": 36.332037458176046,
+         "se": 0.6558970598945695
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 70.534,
+         "median": 64.0,
+         "se": 0.5382237122072856
+        },
+        "seen_mean": 1.359
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 76.069,
+         "median": 64.0,
+         "se": 0.64018906622986
+        },
+        "normal": {
+         "coverage": 0.816,
+         "coverage_se": 0.008664409962599878,
+         "draws": 2000,
+         "mean": 39.20985849423537,
+         "median": 29.75350932731138,
+         "se": 0.5639360832683262
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 62.78,
+         "median": 52.0,
+         "se": 0.48329399597271183
+        },
+        "seen_mean": 1.638
+       }
+      },
+      {
+       "labels": 669,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 67.416,
+         "median": 67.0,
+         "se": 1.080001246937601
+        },
+        "ppi_normal": {
+         "coverage": 0.9635,
+         "coverage_se": 0.004193313129257102,
+         "draws": 2000,
+         "mean": 55.26133493771935,
+         "median": 56.191496369407886,
+         "se": 0.44181867184630647
+        },
+        "ppi_tuned": {
+         "coverage": 0.814,
+         "coverage_se": 0.008700689627839854,
+         "draws": 2000,
+         "mean": 34.834809396375334,
+         "median": 35.88591878359681,
+         "se": 0.34071336805303315
+        },
+        "seen_mean": 2.9725
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 2.06,
+         "se": 0.5665445139997135
+        },
+        "normal": {
+         "mean": 0.5735496414835849,
+         "se": 0.500719478655731
+        },
+        "search": {
+         "mean": 1.7515,
+         "se": 0.4658023827814779
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 58.023,
+         "median": 62.0,
+         "se": 0.4091783828289164
+        },
+        "normal": {
+         "coverage": 0.7875,
+         "coverage_se": 0.009147233188237852,
+         "draws": 2000,
+         "mean": 35.64215866249335,
+         "median": 39.45254483879104,
+         "se": 0.3621366400939462
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 47.889,
+         "median": 51.0,
+         "se": 0.33344704672028996
+        },
+        "seen_mean": 2.7175
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.962,
+         "coverage_se": 0.004275277768753747,
+         "draws": 2000,
+         "mean": 55.963,
+         "median": 57.0,
+         "se": 0.38534862434053213
+        },
+        "normal": {
+         "coverage": 0.8255,
+         "coverage_se": 0.008486747021091178,
+         "draws": 2000,
+         "mean": 35.06860902100977,
+         "median": 35.83655035920415,
+         "se": 0.33983633347684533
+        },
+        "search": {
+         "coverage": 0.962,
+         "coverage_se": 0.004275277768753747,
+         "draws": 2000,
+         "mean": 46.1375,
+         "median": 47.0,
+         "se": 0.32056072195955576
+        },
+        "seen_mean": 3.008
+       }
+      },
+      {
+       "labels": 1269,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 49.106,
+         "median": 50.0,
+         "se": 0.6534734754879747
+        },
+        "ppi_normal": {
+         "coverage": 0.9605,
+         "coverage_se": 0.004355441998236229,
+         "draws": 2000,
+         "mean": 42.51861653722233,
+         "median": 42.517211288980945,
+         "se": 0.29893046343734847
+        },
+        "ppi_tuned": {
+         "coverage": 0.87,
+         "coverage_se": 0.007519973404208289,
+         "draws": 2000,
+         "mean": 30.03266831913535,
+         "median": 31.53930045922942,
+         "se": 0.19262708717273203
+        },
+        "seen_mean": 5.6775
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.204,
+         "se": 0.30841328015454816
+        },
+        "normal": {
+         "mean": -0.25810953030646583,
+         "se": 0.2751048191230236
+        },
+        "search": {
+         "mean": -0.0775,
+         "se": 0.2705519285609031
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.985,
+         "coverage_se": 0.002717995584985378,
+         "draws": 2000,
+         "mean": 41.226,
+         "median": 40.0,
+         "se": 0.21947789700477088
+        },
+        "normal": {
+         "coverage": 0.824,
+         "coverage_se": 0.008515397818070512,
+         "draws": 2000,
+         "mean": 29.638563053558897,
+         "median": 28.448994877941995,
+         "se": 0.195410304004432
+        },
+        "search": {
+         "coverage": 0.985,
+         "coverage_se": 0.002717995584985378,
+         "draws": 2000,
+         "mean": 34.5565,
+         "median": 33.0,
+         "se": 0.19281465873037418
+        },
+        "seen_mean": 5.308
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.989,
+         "coverage_se": 0.0023322735688593665,
+         "draws": 2000,
+         "mean": 41.022,
+         "median": 43.0,
+         "se": 0.21849399949176396
+        },
+        "normal": {
+         "coverage": 0.865,
+         "coverage_se": 0.007641171376170017,
+         "draws": 2000,
+         "mean": 29.89667258386536,
+         "median": 31.532079603601524,
+         "se": 0.19535980921833468
+        },
+        "search": {
+         "coverage": 0.9535,
+         "coverage_se": 0.004708383480558906,
+         "draws": 2000,
+         "mean": 34.634,
+         "median": 36.0,
+         "se": 0.1919438543470741
+        },
+        "seen_mean": 5.6595
+       }
+      }
+     ],
+     "included_in_h": 0,
+     "size": 69
+    },
+    "words, size of gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 328,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.994,
+         "coverage_se": 0.0034536936748935927,
+         "draws": 500,
+         "mean": 86.428,
+         "median": 82.0,
+         "se": 1.7045058851835184
+        },
+        "ppi_normal": {
+         "coverage": 0.9565,
+         "coverage_se": 0.004561126505590477,
+         "draws": 2000,
+         "mean": 56.42770803428913,
+         "median": 57.21203477062399,
+         "se": 0.5431905268190624
+        },
+        "ppi_tuned": {
+         "coverage": 0.7805,
+         "coverage_se": 0.009255262016820486,
+         "draws": 2000,
+         "mean": 40.31283177473605,
+         "median": 33.707301814530204,
+         "se": 0.6153209386044941
+        },
+        "seen_mean": 1.4575
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 3.676,
+         "se": 0.9882354560823696
+        },
+        "normal": {
+         "mean": 0.6781902057958719,
+         "se": 0.8759359947284748
+        },
+        "search": {
+         "mean": 3.665,
+         "se": 0.7315890231197941
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 84.758,
+         "median": 79.0,
+         "se": 0.7162588438306942
+        },
+        "normal": {
+         "coverage": 0.761,
+         "coverage_se": 0.009536220425304776,
+         "draws": 2000,
+         "mean": 40.53071858121896,
+         "median": 36.27998285231654,
+         "se": 0.6341161527701608
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 70.918,
+         "median": 65.0,
+         "se": 0.5261739897921284
+        },
+        "seen_mean": 1.3365
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 81.082,
+         "median": 73.0,
+         "se": 0.6891143426809837
+        },
+        "normal": {
+         "coverage": 0.7785,
+         "coverage_se": 0.0092854119456274,
+         "draws": 2000,
+         "mean": 39.85252837542309,
+         "median": 33.46402811604679,
+         "se": 0.6107839364271844
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 67.253,
+         "median": 59.0,
+         "se": 0.5157979442181112
+        },
+        "seen_mean": 1.451
+       }
+      },
+      {
+       "labels": 628,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.978,
+         "coverage_se": 0.006559878047646925,
+         "draws": 500,
+         "mean": 61.172,
+         "median": 57.0,
+         "se": 1.1232346790802787
+        },
+        "ppi_normal": {
+         "coverage": 0.9545,
+         "coverage_se": 0.004659922209651143,
+         "draws": 2000,
+         "mean": 45.18295889973724,
+         "median": 44.35421911907048,
+         "se": 0.37025098806415846
+        },
+        "ppi_tuned": {
+         "coverage": 0.791,
+         "coverage_se": 0.009091727008660124,
+         "draws": 2000,
+         "mean": 35.24551033015997,
+         "median": 38.28381472049191,
+         "se": 0.35601961262019255
+        },
+        "seen_mean": 2.78
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 1.8105,
+         "se": 0.5779799523232997
+        },
+        "normal": {
+         "mean": 1.0198264587385333,
+         "se": 0.5055177216995619
+        },
+        "search": {
+         "mean": 1.667,
+         "se": 0.47079441286998597
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 58.9545,
+         "median": 63.0,
+         "se": 0.42296473193072326
+        },
+        "normal": {
+         "coverage": 0.7885,
+         "coverage_se": 0.00913147715323211,
+         "draws": 2000,
+         "mean": 36.08299159295045,
+         "median": 39.75223793867653,
+         "se": 0.3711194161079989
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 48.838,
+         "median": 52.0,
+         "se": 0.34518684067833283
+        },
+        "seen_mean": 2.7355
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9515,
+         "coverage_se": 0.004803527349771207,
+         "draws": 2000,
+         "mean": 57.144,
+         "median": 61.0,
+         "se": 0.4027061187877017
+        },
+        "normal": {
+         "coverage": 0.801,
+         "coverage_se": 0.008927457644816915,
+         "draws": 2000,
+         "mean": 35.063165134211914,
+         "median": 38.111134666773324,
+         "se": 0.35102821568460857
+        },
+        "search": {
+         "coverage": 0.9515,
+         "coverage_se": 0.004803527349771207,
+         "draws": 2000,
+         "mean": 47.171,
+         "median": 50.0,
+         "se": 0.32772332964010237
+        },
+        "seen_mean": 2.776
+       }
+      },
+      {
+       "labels": 1228,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 44.47,
+         "median": 44.0,
+         "se": 0.5979140426556393
+        },
+        "ppi_normal": {
+         "coverage": 0.952,
+         "coverage_se": 0.004779958158812692,
+         "draws": 2000,
+         "mean": 36.55630563654291,
+         "median": 36.34192511912382,
+         "se": 0.2372694773029623
+        },
+        "ppi_tuned": {
+         "coverage": 0.8335,
+         "coverage_se": 0.008329998499399624,
+         "draws": 2000,
+         "mean": 29.830850054121424,
+         "median": 28.262006952456556,
+         "se": 0.2003726032958139
+        },
+        "seen_mean": 5.398
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.905,
+         "se": 0.3117797151762726
+        },
+        "normal": {
+         "mean": 0.8117160684256619,
+         "se": 0.2815540343472809
+        },
+        "search": {
+         "mean": 0.7735,
+         "se": 0.2772328044964096
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 42.1235,
+         "median": 40.0,
+         "se": 0.22772143597211175
+        },
+        "normal": {
+         "coverage": 0.943,
+         "coverage_se": 0.005184158562389852,
+         "draws": 2000,
+         "mean": 30.495898031285595,
+         "median": 28.69015304688665,
+         "se": 0.20725236482457773
+        },
+        "search": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 35.5675,
+         "median": 34.0,
+         "se": 0.203782937504122
+        },
+        "seen_mean": 5.445
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 41.2185,
+         "median": 40.0,
+         "se": 0.22101539036091625
+        },
+        "normal": {
+         "coverage": 0.834,
+         "coverage_se": 0.008319975961503736,
+         "draws": 2000,
+         "mean": 29.684181962859935,
+         "median": 28.17574316975013,
+         "se": 0.1975213289942414
+        },
+        "search": {
+         "coverage": 0.9825,
+         "coverage_se": 0.002932042803234629,
+         "draws": 2000,
+         "mean": 34.794,
+         "median": 33.0,
+         "se": 0.19448828974368537
+        },
+        "seen_mean": 5.381
+       }
+      }
+     ],
+     "included_in_h": 0,
+     "size": 28
+    },
+    "words, size of mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 349,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 87.754,
+         "median": 85.0,
+         "se": 1.6444559704892543
+        },
+        "ppi_normal": {
+         "coverage": 0.968,
+         "coverage_se": 0.003935479640399632,
+         "draws": 2000,
+         "mean": 63.72167572114235,
+         "median": 63.136641358544196,
+         "se": 0.5719084453003928
+        },
+        "ppi_tuned": {
+         "coverage": 0.806,
+         "coverage_se": 0.008842058583836684,
+         "draws": 2000,
+         "mean": 40.42712701752024,
+         "median": 31.702707505571112,
+         "se": 0.5875922653323434
+        },
+        "seen_mean": 1.5775
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 6.617,
+         "se": 0.9893412219890382
+        },
+        "normal": {
+         "mean": 1.2520383152290608,
+         "se": 0.8767504094294628
+        },
+        "search": {
+         "mean": 5.651,
+         "se": 0.7371938869208402
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 85.3525,
+         "median": 79.0,
+         "se": 0.7471879059235228
+        },
+        "normal": {
+         "coverage": 0.7605,
+         "coverage_se": 0.009543053756528882,
+         "draws": 2000,
+         "mean": 41.183465060076955,
+         "median": 36.60807332862824,
+         "se": 0.6624066587753168
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 71.0125,
+         "median": 64.0,
+         "se": 0.5541450263515094
+        },
+        "seen_mean": 1.3635
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 78.7355,
+         "median": 68.0,
+         "se": 0.650251630883563
+        },
+        "normal": {
+         "coverage": 0.8085,
+         "coverage_se": 0.00879851549978745,
+         "draws": 2000,
+         "mean": 39.93142674484789,
+         "median": 31.502816296442774,
+         "se": 0.5763754473443226
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 65.3615,
+         "median": 56.0,
+         "se": 0.48759694858267266
+        },
+        "seen_mean": 1.558
+       }
+      },
+      {
+       "labels": 649,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 63.974,
+         "median": 61.0,
+         "se": 1.0715012262034564
+        },
+        "ppi_normal": {
+         "coverage": 0.9635,
+         "coverage_se": 0.004193313129257102,
+         "draws": 2000,
+         "mean": 50.662173463579265,
+         "median": 50.858517469297595,
+         "se": 0.4030831795770005
+        },
+        "ppi_tuned": {
+         "coverage": 0.791,
+         "coverage_se": 0.009091727008660124,
+         "draws": 2000,
+         "mean": 34.399234922198225,
+         "median": 36.98785223759004,
+         "se": 0.3483865976029508
+        },
+        "seen_mean": 2.817
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 1.5635,
+         "se": 0.5622918013895943
+        },
+        "normal": {
+         "mean": 0.27872869752007573,
+         "se": 0.49850989127646844
+        },
+        "search": {
+         "mean": 1.579,
+         "se": 0.4624227469518008
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 58.412,
+         "median": 63.0,
+         "se": 0.41622680160603254
+        },
+        "normal": {
+         "coverage": 0.781,
+         "coverage_se": 0.009247675383576135,
+         "draws": 2000,
+         "mean": 35.56211670107447,
+         "median": 39.402189777470355,
+         "se": 0.3688308926887264
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 48.46,
+         "median": 52.0,
+         "se": 0.3425899647420674
+        },
+        "seen_mean": 2.714
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 56.8485,
+         "median": 59.0,
+         "se": 0.3877517886480988
+        },
+        "normal": {
+         "coverage": 0.8115,
+         "coverage_se": 0.008745505988792188,
+         "draws": 2000,
+         "mean": 35.2833880035544,
+         "median": 36.985406558354576,
+         "se": 0.34367398929091475
+        },
+        "search": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 46.881,
+         "median": 48.0,
+         "se": 0.31971476078550404
+        },
+        "seen_mean": 2.9125
+       }
+      },
+      {
+       "labels": 1249,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.968,
+         "coverage_se": 0.007870959280799264,
+         "draws": 500,
+         "mean": 45.964,
+         "median": 46.0,
+         "se": 0.6417640767918699
+        },
+        "ppi_normal": {
+         "coverage": 0.955,
+         "coverage_se": 0.004635461142108735,
+         "draws": 2000,
+         "mean": 39.645792314111596,
+         "median": 39.30842187149311,
+         "se": 0.2749626245243221
+        },
+        "ppi_tuned": {
+         "coverage": 0.839,
+         "coverage_se": 0.008218241904446474,
+         "draws": 2000,
+         "mean": 29.723731062882756,
+         "median": 27.816142535595095,
+         "se": 0.20213604965787524
+        },
+        "seen_mean": 5.498
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 0.0925,
+         "se": 0.32180312381990656
+        },
+        "normal": {
+         "mean": -0.024654501704194125,
+         "se": 0.2885511316966404
+        },
+        "search": {
+         "mean": 0.143,
+         "se": 0.28368647219642606
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9885,
+         "coverage_se": 0.0023840878758971907,
+         "draws": 2000,
+         "mean": 41.734,
+         "median": 40.0,
+         "se": 0.22711541714809494
+        },
+        "normal": {
+         "coverage": 0.938,
+         "coverage_se": 0.005392402062161169,
+         "draws": 2000,
+         "mean": 30.12651290780672,
+         "median": 28.55560935639546,
+         "se": 0.20364834819173483
+        },
+        "search": {
+         "coverage": 0.9885,
+         "coverage_se": 0.0023840878758971907,
+         "draws": 2000,
+         "mean": 35.266,
+         "median": 34.0,
+         "se": 0.20270956460855982
+        },
+        "seen_mean": 5.3915
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.988,
+         "coverage_se": 0.0024347484469653133,
+         "draws": 2000,
+         "mean": 41.6415,
+         "median": 44.0,
+         "se": 0.2264655209763631
+        },
+        "normal": {
+         "coverage": 0.849,
+         "coverage_se": 0.008006216334823835,
+         "draws": 2000,
+         "mean": 30.151167409510915,
+         "median": 32.07347443752474,
+         "se": 0.20304179058574387
+        },
+        "search": {
+         "coverage": 0.988,
+         "coverage_se": 0.0024347484469653133,
+         "draws": 2000,
+         "mean": 35.123,
+         "median": 37.0,
+         "se": 0.19689672333441688
+        },
+        "seen_mean": 5.604
+       }
+      }
+     ],
+     "included_in_h": 0,
+     "size": 49
+    }
+   }
+  },
+  "van_Dis_2020": {
+   "error_attempts": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "included": 72,
+   "included_by_fifth": [
+    34,
+    14,
+    16,
+    4,
+    4
+   ],
+   "invalid_answers": {
+    "gpt-oss:20b": 0,
+    "mistral-small3.2:24b": 0
+   },
+   "machine_hours": {
+    "gpt-oss:20b": 6.732675254208613,
+    "mistral-small3.2:24b": 2.426479620297711
+   },
+   "records": 9128,
+   "screens": {
+    "either model": {
+     "audits": [
+      {
+       "labels": 920,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.972,
+         "coverage_se": 0.0073778045514909145,
+         "draws": 500,
+         "mean": 212.76,
+         "median": 216.0,
+         "se": 3.0806469403588403
+        },
+        "ppi_normal": {
+         "coverage": 0.954,
+         "coverage_se": 0.0046842288586276416,
+         "draws": 2000,
+         "mean": 186.62023533141908,
+         "median": 187.78388691682636,
+         "se": 1.466268314124538
+        },
+        "ppi_tuned": {
+         "coverage": 0.9025,
+         "coverage_se": 0.006633014020790248,
+         "draws": 2000,
+         "mean": 110.48405196692377,
+         "median": 109.15962024812903,
+         "se": 0.6894124238735769
+        },
+        "seen_mean": 7.183
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 23.404,
+         "se": 1.3126305235845015
+        },
+        "normal": {
+         "mean": -21.857467104507762,
+         "se": 1.2082261296493044
+        },
+        "search": {
+         "mean": 33.9935,
+         "se": 0.9909605089205724
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 176.5215,
+         "median": 140.0,
+         "se": 1.06249339526535
+        },
+        "normal": {
+         "coverage": 0.4045,
+         "coverage_se": 0.010974510239641676,
+         "draws": 2000,
+         "mean": 91.26844818023753,
+         "median": 57.0,
+         "se": 0.9868722944749375
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 163.407,
+         "median": 140.0,
+         "se": 0.7062411512945779
+        },
+        "seen_mean": 57.4965
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9965,
+         "coverage_se": 0.0013205585939290896,
+         "draws": 2000,
+         "mean": 153.1175,
+         "median": 150.0,
+         "se": 0.8025072309972673
+        },
+        "normal": {
+         "coverage": 0.8615,
+         "coverage_se": 0.007723915781519111,
+         "draws": 2000,
+         "mean": 113.12591528474528,
+         "median": 110.25802136823734,
+         "se": 0.7261162195492922
+        },
+        "search": {
+         "coverage": 0.982,
+         "coverage_se": 0.002972877394041,
+         "draws": 2000,
+         "mean": 129.4135,
+         "median": 126.0,
+         "se": 0.7164701135335607
+        },
+        "seen_mean": 7.2835
+       }
+      },
+      {
+       "labels": 1220,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.97,
+         "coverage_se": 0.007628892449104264,
+         "draws": 500,
+         "mean": 189.182,
+         "median": 188.0,
+         "se": 2.6769021952109964
+        },
+        "ppi_normal": {
+         "coverage": 0.9615,
+         "coverage_se": 0.004302194207610808,
+         "draws": 2000,
+         "mean": 169.71230532701665,
+         "median": 170.1254848703029,
+         "se": 1.2561571270652674
+        },
+        "ppi_tuned": {
+         "coverage": 0.8975,
+         "coverage_se": 0.006782099601155973,
+         "draws": 2000,
+         "mean": 105.51849692743042,
+         "median": 105.28819671512295,
+         "se": 0.58107136540323
+        },
+        "seen_mean": 9.6075
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -5.151,
+         "se": 0.9811964496146365
+        },
+        "normal": {
+         "mean": -16.500387091347985,
+         "se": 0.88896288427984
+        },
+        "search": {
+         "mean": 3.36,
+         "se": 0.7996279775315679
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 132.7095,
+         "median": 136.0,
+         "se": 0.6961288332997532
+        },
+        "normal": {
+         "coverage": 0.652,
+         "coverage_se": 0.010651197115817544,
+         "draws": 2000,
+         "mean": 89.79151886760394,
+         "median": 93.61028381893087,
+         "se": 0.628244161653729
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 121.464,
+         "median": 122.0,
+         "se": 0.5031236614485097
+        },
+        "seen_mean": 58.043
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9905,
+         "coverage_se": 0.0021690723823791537,
+         "draws": 2000,
+         "mean": 137.8605,
+         "median": 133.0,
+         "se": 0.6548140274767257
+        },
+        "normal": {
+         "coverage": 0.929,
+         "coverage_se": 0.005742778073371805,
+         "draws": 2000,
+         "mean": 106.29190595895192,
+         "median": 101.60523185537295,
+         "se": 0.5963244238495495
+        },
+        "search": {
+         "coverage": 0.9705,
+         "coverage_se": 0.0037835003634200943,
+         "draws": 2000,
+         "mean": 118.104,
+         "median": 113.0,
+         "se": 0.5943148972544346
+        },
+        "seen_mean": 9.555
+       }
+      },
+      {
+       "labels": 1820,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.978,
+         "coverage_se": 0.006559878047646925,
+         "draws": 500,
+         "mean": 164.15,
+         "median": 167.0,
+         "se": 2.061314394765664
+        },
+        "ppi_normal": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 148.85879115533484,
+         "median": 149.50991671153233,
+         "se": 0.9806427437390651
+        },
+        "ppi_tuned": {
+         "coverage": 0.9185,
+         "coverage_se": 0.006117914268768402,
+         "draws": 2000,
+         "mean": 98.56420500098332,
+         "median": 97.95395654603868,
+         "se": 0.43832927646724673
+        },
+        "seen_mean": 14.3415
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -14.861,
+         "se": 0.6274788477328745
+        },
+        "normal": {
+         "mean": -13.764278370048817,
+         "se": 0.5736901390346718
+        },
+        "search": {
+         "mean": -7.9815,
+         "se": 0.549816540301394
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 107.8725,
+         "median": 108.0,
+         "se": 0.3885493626022172
+        },
+        "normal": {
+         "coverage": 0.8925,
+         "coverage_se": 0.006926173185822025,
+         "draws": 2000,
+         "mean": 86.2056061752031,
+         "median": 86.46275721518172,
+         "se": 0.3491558757116752
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 99.356,
+         "median": 99.0,
+         "se": 0.3129993870731284
+        },
+        "seen_mean": 59.099
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9965,
+         "coverage_se": 0.0013205585939290896,
+         "draws": 2000,
+         "mean": 122.7335,
+         "median": 120.0,
+         "se": 0.4832659846098631
+        },
+        "normal": {
+         "coverage": 0.9395,
+         "coverage_se": 0.005331029450303197,
+         "draws": 2000,
+         "mean": 99.96988454525192,
+         "median": 97.7099071039378,
+         "se": 0.4465472241352495
+        },
+        "search": {
+         "coverage": 0.9735,
+         "coverage_se": 0.00359150038284837,
+         "draws": 2000,
+         "mean": 107.3375,
+         "median": 105.0,
+         "se": 0.44486317952742455
+        },
+        "seen_mean": 14.4145
+       }
+      }
+     ],
+     "included_in_h": 57,
+     "size": 620
+    },
+    "gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 684,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 200.506,
+         "median": 204.0,
+         "se": 2.6875493989028527
+        },
+        "ppi_normal": {
+         "coverage": 0.972,
+         "coverage_se": 0.0036889022757454573,
+         "draws": 2000,
+         "mean": 178.61713971383514,
+         "median": 181.05564724868816,
+         "se": 1.2525236999512068
+        },
+        "ppi_tuned": {
+         "coverage": 0.9,
+         "coverage_se": 0.006708203932499368,
+         "draws": 2000,
+         "mean": 118.11424173370902,
+         "median": 117.73264876584862,
+         "se": 0.8290599053698346
+        },
+        "seen_mean": 5.4585
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 14.463,
+         "se": 1.604575690665148
+        },
+        "normal": {
+         "mean": -21.938480088575318,
+         "se": 1.452851904742129
+        },
+        "search": {
+         "mean": 26.601,
+         "se": 1.2215680553112374
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 185.892,
+         "median": 138.0,
+         "se": 1.2175764510728284
+        },
+        "normal": {
+         "coverage": 0.4845,
+         "coverage_se": 0.011174966442902638,
+         "draws": 2000,
+         "mean": 97.51498097888751,
+         "median": 53.0,
+         "se": 1.1185859997888934
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 169.209,
+         "median": 138.0,
+         "se": 0.8309800981141069
+        },
+        "seen_mean": 53.642
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9975,
+         "coverage_se": 0.001116635571706353,
+         "draws": 2000,
+         "mean": 171.429,
+         "median": 165.0,
+         "se": 1.0000402590695436
+        },
+        "normal": {
+         "coverage": 0.9115,
+         "coverage_se": 0.006350895606133045,
+         "draws": 2000,
+         "mean": 119.45346106746284,
+         "median": 113.72636158633216,
+         "se": 0.8854427442483718
+        },
+        "search": {
+         "coverage": 0.9765,
+         "coverage_se": 0.0033873108803297025,
+         "draws": 2000,
+         "mean": 142.608,
+         "median": 137.0,
+         "se": 0.8657299880482962
+        },
+        "seen_mean": 5.393
+       }
+      },
+      {
+       "labels": 984,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 178.586,
+         "median": 179.0,
+         "se": 2.274165531734984
+        },
+        "ppi_normal": {
+         "coverage": 0.9635,
+         "coverage_se": 0.004193313129257102,
+         "draws": 2000,
+         "mean": 160.69019762498093,
+         "median": 161.82724220529622,
+         "se": 1.0381866553318553
+        },
+        "ppi_tuned": {
+         "coverage": 0.891,
+         "coverage_se": 0.006968464680257768,
+         "draws": 2000,
+         "mean": 108.81164150250596,
+         "median": 108.2304183178635,
+         "se": 0.6542877158214676
+        },
+        "seen_mean": 7.696
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -9.2615,
+         "se": 1.0873250188988395
+        },
+        "normal": {
+         "mean": -16.059541191048815,
+         "se": 0.9814000952825714
+        },
+        "search": {
+         "mean": 0.344,
+         "se": 0.8925436398712039
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 139.455,
+         "median": 134.0,
+         "se": 0.7464958911861329
+        },
+        "normal": {
+         "coverage": 0.7415,
+         "coverage_se": 0.009789733142430389,
+         "draws": 2000,
+         "mean": 94.36421809956293,
+         "median": 90.65308386565225,
+         "se": 0.6767038314962385
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 125.9845,
+         "median": 120.0,
+         "se": 0.5549338750498467
+        },
+        "seen_mean": 54.3185
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 148.7165,
+         "median": 154.0,
+         "se": 0.787073253279524
+        },
+        "normal": {
+         "coverage": 0.8975,
+         "coverage_se": 0.006782099601155973,
+         "draws": 2000,
+         "mean": 110.42375929061176,
+         "median": 114.49100222724161,
+         "se": 0.7073192142357483
+        },
+        "search": {
+         "coverage": 0.956,
+         "coverage_se": 0.004586065852122058,
+         "draws": 2000,
+         "mean": 125.6405,
+         "median": 130.0,
+         "se": 0.6967782142223646
+        },
+        "seen_mean": 7.6955
+       }
+      },
+      {
+       "labels": 1584,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.974,
+         "coverage_se": 0.007116740827092135,
+         "draws": 500,
+         "mean": 153.486,
+         "median": 155.0,
+         "se": 1.7718992244829972
+        },
+        "ppi_normal": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 139.05979659518871,
+         "median": 139.67543022770766,
+         "se": 0.8250412507609846
+        },
+        "ppi_tuned": {
+         "coverage": 0.9155,
+         "coverage_se": 0.006219314672855845,
+         "draws": 2000,
+         "mean": 100.62396607481378,
+         "median": 99.63364977993272,
+         "se": 0.4635111310393453
+        },
+        "seen_mean": 12.4735
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -15.108,
+         "se": 0.6908258015911624
+        },
+        "normal": {
+         "mean": -12.837909569450925,
+         "se": 0.626135845906122
+        },
+        "search": {
+         "mean": -8.345,
+         "se": 0.6049371553979723
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 112.3745,
+         "median": 106.0,
+         "se": 0.43155097381016094
+        },
+        "normal": {
+         "coverage": 0.7585,
+         "coverage_se": 0.009570207677997381,
+         "draws": 2000,
+         "mean": 88.97134532300662,
+         "median": 83.37703891646208,
+         "se": 0.3829780338594073
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 101.8525,
+         "median": 96.0,
+         "se": 0.35041013899108836
+        },
+        "seen_mean": 55.6235
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9925,
+         "coverage_se": 0.0019292161620720412,
+         "draws": 2000,
+         "mean": 127.4825,
+         "median": 124.0,
+         "se": 0.5266559884213509
+        },
+        "normal": {
+         "coverage": 0.904,
+         "coverage_se": 0.006587260432076448,
+         "draws": 2000,
+         "mean": 101.80925489245756,
+         "median": 98.85314738641813,
+         "se": 0.4835341425143539
+        },
+        "search": {
+         "coverage": 0.9835,
+         "coverage_se": 0.002848486440199423,
+         "draws": 2000,
+         "mean": 110.1975,
+         "median": 107.0,
+         "se": 0.4829605287299942
+        },
+        "seen_mean": 12.467
+       }
+      }
+     ],
+     "included_in_h": 53,
+     "size": 384
+    },
+    "mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 663,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.968,
+         "coverage_se": 0.007870959280799264,
+         "draws": 500,
+         "mean": 212.932,
+         "median": 212.0,
+         "se": 3.120163712882768
+        },
+        "ppi_normal": {
+         "coverage": 0.96,
+         "coverage_se": 0.004381780460041331,
+         "draws": 2000,
+         "mean": 184.85437820036336,
+         "median": 185.87528209740213,
+         "se": 1.3829742681772321
+        },
+        "ppi_tuned": {
+         "coverage": 0.8935,
+         "coverage_se": 0.0068977441964746715,
+         "draws": 2000,
+         "mean": 119.36812560001503,
+         "median": 117.49041581340323,
+         "se": 0.9138571558660658
+        },
+        "seen_mean": 5.2195
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 39.108,
+         "se": 1.8693269804076118
+        },
+        "normal": {
+         "mean": -1.0632682531478599,
+         "se": 1.6711942752270361
+        },
+        "search": {
+         "mean": 37.583,
+         "se": 1.4617511462991413
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 213.1805,
+         "median": 194.0,
+         "se": 1.5858259304904518
+        },
+        "normal": {
+         "coverage": 0.779,
+         "coverage_se": 0.009277903858092086,
+         "draws": 2000,
+         "mean": 119.76462515585806,
+         "median": 104.73836073521794,
+         "se": 1.421347602895028
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 182.4655,
+         "median": 164.0,
+         "se": 1.1864831545424512
+        },
+        "seen_mean": 29.471
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9965,
+         "coverage_se": 0.0013205585939290896,
+         "draws": 2000,
+         "mean": 174.0725,
+         "median": 170.0,
+         "se": 1.0149695579064124
+        },
+        "normal": {
+         "coverage": 0.907,
+         "coverage_se": 0.006494266702253611,
+         "draws": 2000,
+         "mean": 120.82789340900592,
+         "median": 117.3836484170292,
+         "se": 0.9008381654787709
+        },
+        "search": {
+         "coverage": 0.9735,
+         "coverage_se": 0.00359150038284837,
+         "draws": 2000,
+         "mean": 144.8825,
+         "median": 141.0,
+         "se": 0.8762309839554988
+        },
+        "seen_mean": 5.2585
+       }
+      },
+      {
+       "labels": 963,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 188.49,
+         "median": 185.0,
+         "se": 2.4969199062116654
+        },
+        "ppi_normal": {
+         "coverage": 0.9625,
+         "coverage_se": 0.004248161366991606,
+         "draws": 2000,
+         "mean": 163.81150918851222,
+         "median": 163.47449830010217,
+         "se": 1.151344584856732
+        },
+        "ppi_tuned": {
+         "coverage": 0.887,
+         "coverage_se": 0.007079230184137255,
+         "draws": 2000,
+         "mean": 110.76203180820161,
+         "median": 108.28943717751059,
+         "se": 0.7029038855099364
+        },
+        "seen_mean": 7.5585
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 10.017,
+         "se": 1.2411247120154314
+        },
+        "normal": {
+         "mean": -1.3338752102118496,
+         "se": 1.1045847990441446
+        },
+        "search": {
+         "mean": 10.1585,
+         "se": 1.056595185285161
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.954,
+         "coverage_se": 0.0046842288586276416,
+         "draws": 2000,
+         "mean": 160.5945,
+         "median": 162.0,
+         "se": 0.9289655663084037
+        },
+        "normal": {
+         "coverage": 0.821,
+         "coverage_se": 0.00857201843208471,
+         "draws": 2000,
+         "mean": 110.36720565023361,
+         "median": 111.71434481449695,
+         "se": 0.8178792514964663
+        },
+        "search": {
+         "coverage": 0.954,
+         "coverage_se": 0.0046842288586276416,
+         "draws": 2000,
+         "mean": 137.596,
+         "median": 138.0,
+         "se": 0.7616337275669216
+        },
+        "seen_mean": 31.035
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.979,
+         "coverage_se": 0.00320616593457045,
+         "draws": 2000,
+         "mean": 150.5775,
+         "median": 143.0,
+         "se": 0.8141200111600779
+        },
+        "normal": {
+         "coverage": 0.8815,
+         "coverage_se": 0.007226954752867907,
+         "draws": 2000,
+         "mean": 111.70108086044546,
+         "median": 105.33407527107508,
+         "se": 0.7341375465688933
+        },
+        "search": {
+         "coverage": 0.9435,
+         "coverage_se": 0.005162739098579358,
+         "draws": 2000,
+         "mean": 127.4375,
+         "median": 121.0,
+         "se": 0.7260841176805714
+        },
+        "seen_mean": 7.6
+       }
+      },
+      {
+       "labels": 1563,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.978,
+         "coverage_se": 0.006559878047646925,
+         "draws": 500,
+         "mean": 157.906,
+         "median": 158.0,
+         "se": 1.838781270603506
+        },
+        "ppi_normal": {
+         "coverage": 0.9625,
+         "coverage_se": 0.004248161366991606,
+         "draws": 2000,
+         "mean": 142.06703460521246,
+         "median": 141.98601098418976,
+         "se": 0.8619893231905515
+        },
+        "ppi_tuned": {
+         "coverage": 0.916,
+         "coverage_se": 0.006202580108309766,
+         "draws": 2000,
+         "mean": 102.3781769818132,
+         "median": 101.52445103766067,
+         "se": 0.49992509827457865
+        },
+        "seen_mean": 12.3945
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": -1.2645,
+         "se": 0.7650875435854871
+        },
+        "normal": {
+         "mean": -3.0110091352315,
+         "se": 0.6940685731091245
+        },
+        "search": {
+         "mean": -0.0925,
+         "se": 0.68353389174611
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9865,
+         "coverage_se": 0.0025804796065847873,
+         "draws": 2000,
+         "mean": 126.4435,
+         "median": 127.0,
+         "se": 0.5472427625794587
+        },
+        "normal": {
+         "coverage": 0.873,
+         "coverage_se": 0.007445501997850783,
+         "draws": 2000,
+         "mean": 98.80642881651934,
+         "median": 99.05390526657904,
+         "se": 0.4895140638402432
+        },
+        "search": {
+         "coverage": 0.954,
+         "coverage_se": 0.0046842288586276416,
+         "draws": 2000,
+         "mean": 110.646,
+         "median": 111.0,
+         "se": 0.4770404865552885
+        },
+        "seen_mean": 34.031
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.991,
+         "coverage_se": 0.002111752826445369,
+         "draws": 2000,
+         "mean": 127.708,
+         "median": 126.0,
+         "se": 0.5474328354736107
+        },
+        "normal": {
+         "coverage": 0.8895,
+         "coverage_se": 0.007010340576605391,
+         "draws": 2000,
+         "mean": 101.81743795175083,
+         "median": 100.22395753997213,
+         "se": 0.5034308964156211
+        },
+        "search": {
+         "coverage": 0.973,
+         "coverage_se": 0.0036242930345103184,
+         "draws": 2000,
+         "mean": 110.7385,
+         "median": 109.0,
+         "se": 0.5009021964218066
+        },
+        "seen_mean": 12.27
+       }
+      }
+     ],
+     "included_in_h": 28,
+     "size": 363
+    },
+    "words, size of either model": {
+     "audits": [
+      {
+       "labels": 920,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.962,
+         "coverage_se": 0.008550555537507495,
+         "draws": 500,
+         "mean": 220.082,
+         "median": 220.0,
+         "se": 3.404756567887511
+        },
+        "ppi_normal": {
+         "coverage": 0.958,
+         "coverage_se": 0.00448530935387962,
+         "draws": 2000,
+         "mean": 194.8071215703194,
+         "median": 195.94163754857763,
+         "se": 1.5589762669927067
+        },
+        "ppi_tuned": {
+         "coverage": 0.865,
+         "coverage_se": 0.007641171376170017,
+         "draws": 2000,
+         "mean": 112.07160925318955,
+         "median": 110.1259106400515,
+         "se": 0.7325873590555286
+        },
+        "seen_mean": 7.207
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 71.179,
+         "se": 1.8225727324808167
+        },
+        "normal": {
+         "mean": 16.15880235533267,
+         "se": 1.614965520463559
+        },
+        "search": {
+         "mean": 57.678,
+         "se": 1.4615210158735041
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 224.893,
+         "median": 229.0,
+         "se": 1.6378707475844656
+        },
+        "normal": {
+         "coverage": 0.8845,
+         "coverage_se": 0.007147018609182434,
+         "draws": 2000,
+         "mean": 129.83040201579513,
+         "median": 134.17758025525927,
+         "se": 1.4423490463866178
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 187.63,
+         "median": 188.0,
+         "se": 1.2755261790793468
+        },
+        "seen_mean": 15.0445
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9965,
+         "coverage_se": 0.0013205585939290896,
+         "draws": 2000,
+         "mean": 153.714,
+         "median": 150.0,
+         "se": 0.8077120782808068
+        },
+        "normal": {
+         "coverage": 0.876,
+         "coverage_se": 0.007369667563737186,
+         "draws": 2000,
+         "mean": 113.67159966046243,
+         "median": 110.24351631574383,
+         "se": 0.7314123866645249
+        },
+        "search": {
+         "coverage": 0.986,
+         "coverage_se": 0.0026271657732240663,
+         "draws": 2000,
+         "mean": 129.952,
+         "median": 126.0,
+         "se": 0.7219279312846847
+        },
+        "seen_mean": 7.326
+       }
+      },
+      {
+       "labels": 1220,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.966,
+         "coverage_se": 0.008104813384649892,
+         "draws": 500,
+         "mean": 193.45,
+         "median": 194.0,
+         "se": 2.829700586779747
+        },
+        "ppi_normal": {
+         "coverage": 0.9425,
+         "coverage_se": 0.005205465877325487,
+         "draws": 2000,
+         "mean": 173.5593102507631,
+         "median": 173.53550054072798,
+         "se": 1.3498328200073697
+        },
+        "ppi_tuned": {
+         "coverage": 0.9305,
+         "coverage_se": 0.005686376262612245,
+         "draws": 2000,
+         "mean": 106.66032808108119,
+         "median": 108.94513457853103,
+         "se": 0.5824737006772216
+        },
+        "seen_mean": 9.5965
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 31.678,
+         "se": 1.1751140815053984
+        },
+        "normal": {
+         "mean": 10.715754811156081,
+         "se": 1.0458918394141805
+        },
+        "search": {
+         "mean": 24.0025,
+         "se": 1.0189854820267512
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 170.0365,
+         "median": 167.0,
+         "se": 0.9804211833305938
+        },
+        "normal": {
+         "coverage": 0.94,
+         "coverage_se": 0.005310367218940704,
+         "draws": 2000,
+         "mean": 117.45910760236305,
+         "median": 114.48374265439429,
+         "se": 0.8635993594798562
+        },
+        "search": {
+         "coverage": 0.987,
+         "coverage_se": 0.0025328837320335107,
+         "draws": 2000,
+         "mean": 142.5625,
+         "median": 139.0,
+         "se": 0.8320815625516341
+        },
+        "seen_mean": 17.229
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9935,
+         "coverage_se": 0.0017969070649312877,
+         "draws": 2000,
+         "mean": 138.3585,
+         "median": 143.0,
+         "se": 0.6516861486123106
+        },
+        "normal": {
+         "coverage": 0.9305,
+         "coverage_se": 0.005686376262612245,
+         "draws": 2000,
+         "mean": 106.74335279120697,
+         "median": 110.52402258754302,
+         "se": 0.5933483195444632
+        },
+        "search": {
+         "coverage": 0.9735,
+         "coverage_se": 0.00359150038284837,
+         "draws": 2000,
+         "mean": 118.56,
+         "median": 123.0,
+         "se": 0.5915426115933368
+        },
+        "seen_mean": 9.603
+       }
+      },
+      {
+       "labels": 1820,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.972,
+         "coverage_se": 0.0073778045514909145,
+         "draws": 500,
+         "mean": 171.89,
+         "median": 174.5,
+         "se": 2.2954961130025073
+        },
+        "ppi_normal": {
+         "coverage": 0.953,
+         "coverage_se": 0.004732388403332932,
+         "draws": 2000,
+         "mean": 153.66282910853704,
+         "median": 154.6021823523389,
+         "se": 1.07451879740064
+        },
+        "ppi_tuned": {
+         "coverage": 0.9305,
+         "coverage_se": 0.005686376262612245,
+         "draws": 2000,
+         "mean": 99.02895468580284,
+         "median": 97.89005933703666,
+         "se": 0.4407135174681873
+        },
+        "seen_mean": 14.2555
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 8.041,
+         "se": 0.7745483342316543
+        },
+        "normal": {
+         "mean": 2.020201087647469,
+         "se": 0.7076971762206984
+        },
+        "search": {
+         "mean": 5.7345,
+         "se": 0.7035865418595945
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9925,
+         "coverage_se": 0.0019292161620720412,
+         "draws": 2000,
+         "mean": 131.081,
+         "median": 129.0,
+         "se": 0.5958940882255764
+        },
+        "normal": {
+         "coverage": 0.9245,
+         "coverage_se": 0.005907611615534657,
+         "draws": 2000,
+         "mean": 102.27283612015519,
+         "median": 100.21069597116679,
+         "se": 0.5403381489793312
+        },
+        "search": {
+         "coverage": 0.974,
+         "coverage_se": 0.0035583704135460676,
+         "draws": 2000,
+         "mean": 113.352,
+         "median": 111.0,
+         "se": 0.5361592873304493
+        },
+        "seen_mean": 21.2835
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.996,
+         "coverage_se": 0.0014113823011501884,
+         "draws": 2000,
+         "mean": 123.04,
+         "median": 120.0,
+         "se": 0.4825734540660982
+        },
+        "normal": {
+         "coverage": 0.9445,
+         "coverage_se": 0.005119558086397692,
+         "draws": 2000,
+         "mean": 100.25263503250773,
+         "median": 97.72382213293494,
+         "se": 0.44597935110728837
+        },
+        "search": {
+         "coverage": 0.971,
+         "coverage_se": 0.0037522659820433853,
+         "draws": 2000,
+         "mean": 107.6175,
+         "median": 105.0,
+         "se": 0.444363394406137
+        },
+        "seen_mean": 14.4615
+       }
+      }
+     ],
+     "included_in_h": 13,
+     "size": 620
+    },
+    "words, size of gpt-oss:20b": {
+     "audits": [
+      {
+       "labels": 684,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.982,
+         "coverage_se": 0.005945754788082,
+         "draws": 500,
+         "mean": 221.084,
+         "median": 224.0,
+         "se": 3.0056543054062645
+        },
+        "ppi_normal": {
+         "coverage": 0.968,
+         "coverage_se": 0.003935479640399632,
+         "draws": 2000,
+         "mean": 189.5330065660857,
+         "median": 189.31271981022928,
+         "se": 1.434359606473702
+        },
+        "ppi_tuned": {
+         "coverage": 0.92,
+         "coverage_se": 0.006066300355241239,
+         "draws": 2000,
+         "mean": 119.53508124883497,
+         "median": 114.11653715415753,
+         "se": 0.8876054088422867
+        },
+        "seen_mean": 5.3935
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 62.5915,
+         "se": 2.0378291605821275
+        },
+        "normal": {
+         "mean": 15.787496255946937,
+         "se": 1.7951210939377942
+        },
+        "search": {
+         "mean": 50.9145,
+         "se": 1.6344106717704088
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 233.3495,
+         "median": 232.0,
+         "se": 1.789392113803867
+        },
+        "normal": {
+         "coverage": 0.8865,
+         "coverage_se": 0.007092874946028586,
+         "draws": 2000,
+         "mean": 134.66788527650246,
+         "median": 134.16136824539018,
+         "se": 1.5723688937557538
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 192.958,
+         "median": 189.0,
+         "se": 1.3979480488822489
+        },
+        "seen_mean": 11.158
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.998,
+         "coverage_se": 0.0009989994994993746,
+         "draws": 2000,
+         "mean": 170.758,
+         "median": 165.0,
+         "se": 1.0123636491296195
+        },
+        "normal": {
+         "coverage": 0.9075,
+         "coverage_se": 0.006478570444164362,
+         "draws": 2000,
+         "mean": 118.88038902055553,
+         "median": 113.70757931662334,
+         "se": 0.8963821863497944
+        },
+        "search": {
+         "coverage": 0.975,
+         "coverage_se": 0.003491060010942237,
+         "draws": 2000,
+         "mean": 142.0435,
+         "median": 137.0,
+         "se": 0.8767608902684655
+        },
+        "seen_mean": 5.362
+       }
+      },
+      {
+       "labels": 984,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.988,
+         "coverage_se": 0.004869496893930627,
+         "draws": 500,
+         "mean": 194.15,
+         "median": 200.0,
+         "se": 2.609300269380966
+        },
+        "ppi_normal": {
+         "coverage": 0.9585,
+         "coverage_se": 0.004459694496263168,
+         "draws": 2000,
+         "mean": 169.00395625082407,
+         "median": 171.40306856824162,
+         "se": 1.2173759295632376
+        },
+        "ppi_tuned": {
+         "coverage": 0.904,
+         "coverage_se": 0.006587260432076448,
+         "draws": 2000,
+         "mean": 110.23290571983325,
+         "median": 109.46528050711775,
+         "se": 0.6802536356891845
+        },
+        "seen_mean": 7.668
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 20.4705,
+         "se": 1.311563251984813
+        },
+        "normal": {
+         "mean": 5.331182774605432,
+         "se": 1.16838512943639
+        },
+        "search": {
+         "mean": 15.993,
+         "se": 1.1359465933006778
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.991,
+         "coverage_se": 0.002111752826445369,
+         "draws": 2000,
+         "mean": 172.688,
+         "median": 167.0,
+         "se": 1.039035189520803
+        },
+        "normal": {
+         "coverage": 0.8195,
+         "coverage_se": 0.008599992732555068,
+         "draws": 2000,
+         "mean": 118.89360829451836,
+         "median": 113.41171592959881,
+         "se": 0.9206750459121672
+        },
+        "search": {
+         "coverage": 0.991,
+         "coverage_se": 0.002111752826445369,
+         "draws": 2000,
+         "mean": 144.729,
+         "median": 139.0,
+         "se": 0.8868317285468414
+        },
+        "seen_mean": 13.355
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9895,
+         "coverage_se": 0.0022792268425937726,
+         "draws": 2000,
+         "mean": 152.2175,
+         "median": 154.0,
+         "se": 0.7830515191964433
+        },
+        "normal": {
+         "coverage": 0.906,
+         "coverage_se": 0.0065254884874620675,
+         "draws": 2000,
+         "mean": 113.56242551991292,
+         "median": 114.6581178586245,
+         "se": 0.704070823621337
+        },
+        "search": {
+         "coverage": 0.9675,
+         "coverage_se": 0.00396508196636589,
+         "draws": 2000,
+         "mean": 128.736,
+         "median": 130.0,
+         "se": 0.6947996295786515
+        },
+        "seen_mean": 7.9585
+       }
+      },
+      {
+       "labels": 1584,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.974,
+         "coverage_se": 0.007116740827092135,
+         "draws": 500,
+         "mean": 165.782,
+         "median": 167.0,
+         "se": 2.048878903577038
+        },
+        "ppi_normal": {
+         "coverage": 0.953,
+         "coverage_se": 0.004732388403332932,
+         "draws": 2000,
+         "mean": 145.18490311755644,
+         "median": 145.01862158068127,
+         "se": 0.9570018155838201
+        },
+        "ppi_tuned": {
+         "coverage": 0.896,
+         "coverage_se": 0.0068258332824644935,
+         "draws": 2000,
+         "mean": 101.72999727187872,
+         "median": 99.69934934090139,
+         "se": 0.5006002063179877
+        },
+        "seen_mean": 12.452
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 5.719,
+         "se": 0.8243435513457495
+        },
+        "normal": {
+         "mean": 1.4416114337609869,
+         "se": 0.7532724327428768
+        },
+        "search": {
+         "mean": 4.4855,
+         "se": 0.7481111080514679
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.993,
+         "coverage_se": 0.0018642692938521525,
+         "draws": 2000,
+         "mean": 134.2875,
+         "median": 128.0,
+         "se": 0.625465846899588
+        },
+        "normal": {
+         "coverage": 0.887,
+         "coverage_se": 0.007079230184137255,
+         "draws": 2000,
+         "mean": 104.2492811537184,
+         "median": 98.73738322826696,
+         "se": 0.5695750510604035
+        },
+        "search": {
+         "coverage": 0.979,
+         "coverage_se": 0.00320616593457045,
+         "draws": 2000,
+         "mean": 115.6905,
+         "median": 110.0,
+         "se": 0.563191750071567
+        },
+        "seen_mean": 17.6605
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9915,
+         "coverage_se": 0.0020527725154044657,
+         "draws": 2000,
+         "mean": 128.5685,
+         "median": 132.0,
+         "se": 0.5352662037056092
+        },
+        "normal": {
+         "coverage": 0.901,
+         "coverage_se": 0.006678285708173917,
+         "draws": 2000,
+         "mean": 102.80766971995742,
+         "median": 105.67881545718002,
+         "se": 0.49132840271415645
+        },
+        "search": {
+         "coverage": 0.977,
+         "coverage_se": 0.0033519397369284566,
+         "draws": 2000,
+         "mean": 111.205,
+         "median": 114.0,
+         "se": 0.49069733995582226
+        },
+        "seen_mean": 12.6115
+       }
+      }
+     ],
+     "included_in_h": 9,
+     "size": 384
+    },
+    "words, size of mistral-small3.2:24b": {
+     "audits": [
+      {
+       "labels": 663,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.976,
+         "coverage_se": 0.006844559883586383,
+         "draws": 500,
+         "mean": 221.172,
+         "median": 220.0,
+         "se": 3.3795501995239254
+        },
+        "ppi_normal": {
+         "coverage": 0.9485,
+         "coverage_se": 0.004942051699446293,
+         "draws": 2000,
+         "mean": 187.32737282223232,
+         "median": 188.5978018090841,
+         "se": 1.4963661285980385
+        },
+        "ppi_tuned": {
+         "coverage": 0.8965,
+         "coverage_se": 0.006811304941052046,
+         "draws": 2000,
+         "mean": 118.45823780022275,
+         "median": 117.40805061027774,
+         "se": 0.9047863786412611
+        },
+        "seen_mean": 5.1295
+       },
+       "random_rows": 300,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 61.491,
+         "se": 2.0852058654364622
+        },
+        "normal": {
+         "mean": 15.858779956783538,
+         "se": 1.8388288641973023
+        },
+        "search": {
+         "mean": 50.2055,
+         "se": 1.673634865108233
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 233.8455,
+         "median": 231.0,
+         "se": 1.8011904281208515
+        },
+        "normal": {
+         "coverage": 0.8865,
+         "coverage_se": 0.007092874946028586,
+         "draws": 2000,
+         "mean": 135.1686899019413,
+         "median": 133.19555746080854,
+         "se": 1.5846853406928194
+        },
+        "search": {
+         "coverage": 1.0,
+         "coverage_se": 0.0,
+         "draws": 2000,
+         "mean": 193.6165,
+         "median": 188.0,
+         "se": 1.4097902213127507
+        },
+        "seen_mean": 10.1875
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.9955,
+         "coverage_se": 0.0014966211945579198,
+         "draws": 2000,
+         "mean": 172.3545,
+         "median": 170.0,
+         "se": 1.0281906451998277
+        },
+        "normal": {
+         "coverage": 0.898,
+         "coverage_se": 0.006767421961131136,
+         "draws": 2000,
+         "mean": 119.30990994515774,
+         "median": 117.33575975045983,
+         "se": 0.9124664529838352
+        },
+        "search": {
+         "coverage": 0.9755,
+         "coverage_se": 0.0034568591235397466,
+         "draws": 2000,
+         "mean": 143.411,
+         "median": 141.0,
+         "se": 0.8865035159218889
+        },
+        "seen_mean": 5.179
+       }
+      },
+      {
+       "labels": 963,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.984,
+         "coverage_se": 0.00561141693336006,
+         "draws": 500,
+         "mean": 192.152,
+         "median": 191.0,
+         "se": 2.5504971797136835
+        },
+        "ppi_normal": {
+         "coverage": 0.964,
+         "coverage_se": 0.0041655731898503495,
+         "draws": 2000,
+         "mean": 170.58860751303922,
+         "median": 170.8509048607665,
+         "se": 1.1866820459431089
+        },
+        "ppi_tuned": {
+         "coverage": 0.887,
+         "coverage_se": 0.007079230184137255,
+         "draws": 2000,
+         "mean": 111.16766572064725,
+         "median": 106.53043322879907,
+         "se": 0.6942928596378151
+        },
+        "seen_mean": 7.5385
+       },
+       "random_rows": 600,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 21.1235,
+         "se": 1.2729793250701396
+        },
+        "normal": {
+         "mean": 6.5309792577857815,
+         "se": 1.1353042929765775
+        },
+        "search": {
+         "mean": 16.582,
+         "se": 1.1077030924713243
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9935,
+         "coverage_se": 0.0017969070649312877,
+         "draws": 2000,
+         "mean": 171.212,
+         "median": 166.0,
+         "se": 1.0278795144121093
+        },
+        "normal": {
+         "coverage": 0.8145,
+         "coverage_se": 0.008691655480977141,
+         "draws": 2000,
+         "mean": 117.77924610513628,
+         "median": 112.74598570914861,
+         "se": 0.9109134854285962
+        },
+        "search": {
+         "coverage": 0.9935,
+         "coverage_se": 0.0017969070649312877,
+         "draws": 2000,
+         "mean": 143.553,
+         "median": 138.0,
+         "se": 0.8822453025587291
+        },
+        "seen_mean": 12.3255
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.986,
+         "coverage_se": 0.0026271657732240663,
+         "draws": 2000,
+         "mean": 150.0885,
+         "median": 143.0,
+         "se": 0.7811542324294359
+        },
+        "normal": {
+         "coverage": 0.8855,
+         "coverage_se": 0.007120033356663438,
+         "draws": 2000,
+         "mean": 111.24826684735051,
+         "median": 105.26336484362906,
+         "se": 0.7043696871553005
+        },
+        "search": {
+         "coverage": 0.9515,
+         "coverage_se": 0.004803527349771207,
+         "draws": 2000,
+         "mean": 126.971,
+         "median": 121.0,
+         "se": 0.6969102678686334
+        },
+        "seen_mean": 7.5575
+       }
+      },
+      {
+       "labels": 1563,
+       "prediction_powered": {
+        "ppi_betting": {
+         "coverage": 0.966,
+         "coverage_se": 0.008104813384649892,
+         "draws": 500,
+         "mean": 162.66,
+         "median": 164.0,
+         "se": 2.0684113350351288
+        },
+        "ppi_normal": {
+         "coverage": 0.946,
+         "coverage_se": 0.005053909377897473,
+         "draws": 2000,
+         "mean": 143.83277990081615,
+         "median": 144.39598452615405,
+         "se": 0.9582654801684867
+        },
+        "ppi_tuned": {
+         "coverage": 0.9065,
+         "coverage_se": 0.006509905913298595,
+         "draws": 2000,
+         "mean": 102.26456198431119,
+         "median": 100.3787432785944,
+         "se": 0.49823631519194395
+        },
+        "seen_mean": 12.3285
+       },
+       "random_rows": 1200,
+       "with_minus_without": {
+        "conservative": {
+         "mean": 8.715,
+         "se": 0.8214808597292153
+        },
+        "normal": {
+         "mean": 4.197676377517779,
+         "se": 0.7515388722335105
+        },
+        "search": {
+         "mean": 6.481,
+         "se": 0.7448420734338108
+        }
+       },
+       "with_screen": {
+        "conservative": {
+         "coverage": 0.9975,
+         "coverage_se": 0.001116635571706353,
+         "draws": 2000,
+         "mean": 136.3885,
+         "median": 138.0,
+         "se": 0.6223435061079993
+        },
+        "normal": {
+         "coverage": 0.9035,
+         "coverage_se": 0.006602565789145914,
+         "draws": 2000,
+         "mean": 105.96916786859356,
+         "median": 107.0960739494671,
+         "se": 0.5671817267845266
+        },
+        "search": {
+         "coverage": 0.9845,
+         "coverage_se": 0.0027622228367747558,
+         "draws": 2000,
+         "mean": 117.17,
+         "median": 118.0,
+         "se": 0.5600061190975625
+        },
+        "seen_mean": 16.923
+       },
+       "without_screen": {
+        "conservative": {
+         "coverage": 0.992,
+         "coverage_se": 0.001991983935678198,
+         "draws": 2000,
+         "mean": 127.6735,
+         "median": 126.0,
+         "se": 0.5404761846076698
+        },
+        "normal": {
+         "coverage": 0.89,
+         "coverage_se": 0.006996427659884721,
+         "draws": 2000,
+         "mean": 101.77149149107579,
+         "median": 100.19877187548586,
+         "se": 0.49672303205148627
+        },
+        "search": {
+         "coverage": 0.9775,
+         "coverage_se": 0.003316153645415119,
+         "draws": 2000,
+         "mean": 110.689,
+         "median": 109.0,
+         "se": 0.49459625173075566
+        },
+        "seen_mean": 12.263
+       }
+      }
+     ],
+     "included_in_h": 8,
+     "size": 363
+    }
+   }
+  }
+ },
+ "settings": {
+  "betting_draws": 500,
+  "confidence": 0.95,
+  "draws": 2000,
+  "models": [
+   "mistral-small3.2:24b",
+   "gpt-oss:20b"
+  ],
+  "random_rows": [
+   300,
+   600,
+   1200
+  ],
+  "seed": 20271215,
+  "strata": 5
+ },
+ "trial": false
+}

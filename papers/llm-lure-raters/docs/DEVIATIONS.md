@@ -569,3 +569,277 @@ exactly 1/20 in rational arithmetic, and the definition admits a chance above al
 solver's numerical tolerance admitted the tie, and the check of its split by the code of record
 failed, as recorded in the result. In every other case that more than one configuration
 finished the bounds agree and the solver's splits passed the check.
+
+### P14. The simulation of the design with a screen that reads every unit (15 December 2026)
+
+Not a registered analysis. Committed with this entry before it was run. Definitions:
+`llr/screen_design.py`; script `scripts/posthoc_design.py`, which writes
+`results/posthoc_design.json` and its manifest. The code and the results of P5, P7 and P8 are not
+changed.
+
+- Reason: in P5 the simulated screen did not read the rows of the published sample. The design of
+  Section 3 and the screen of the application read every unit, and a sampled unit that the screen
+  flags counts in H. P5 therefore simulated another design than the one proposed, the condition of
+  Proposition 1 did not hold for it, and its statement that no screen gave a lower mean bound than
+  random rows is a statement about that other design.
+- Design: band, strata, budget (114 labels), false-flag rate per unit, placements, sensitivities
+  and the number of replicates (2,000) of P5; K is also 100. The screen reads every unit. A flagged
+  published row costs no label, every other flagged unit costs one, and the rest of the budget goes
+  to random rows outside H. All strategies of a replicate use the same positives, published rows
+  and random numbers of the screen, so their differences are paired.
+- Bounds: the conservative bound (the rule of record); the total of the search, which is
+  admissible, so that the exact bound lies between the two and the coverage of the search total is
+  a lower limit on the coverage of the exact bound; the normal bound of P5; the Bonferroni bound of
+  P8.
+- Reported: for every K, placement and strategy the coverage and the mean of each bound, the mean
+  paired difference from random rows with its standard error, the mean bound on the positives not
+  yet found (the conservative bound less every positive a rater has seen), and how often the
+  flagged units cost more than the budget. The text reports the direction of the difference for
+  every sensitivity, whichever way it goes, and replaces the table and the statements of P5; it
+  says that an earlier simulation used a screen that skips the published rows.
+
+Known before: the results of P5, P7 and P8, and two trials on the band with other random numbers
+(300 replicates per configuration of the conservative bound, positives placed anywhere; 60
+replicates per configuration of the whole code). In both a screen of sensitivity 0.9 gave a lower
+mean bound than random rows from about two to 50 positives, and in the second a higher one with
+100, where the flagged units cost most of the budget.
+
+### P15. The panel as a whole on the weak band (15 December 2026)
+
+Not a registered analysis. Committed with this entry before it was run. Definitions:
+`llr/weak_votes.py`; script `scripts/describe_weak_votes.py`, which writes
+`results/weak_votes.json` and its manifest. The screen of the application is the union of the nine
+panel models, while A2 gives the sensitivity of single models. P15 counts, for the lures of the
+weak band in both references, how many have at least one vote of the panel at the label of record,
+and the same for rows resolved as no lure. Counts only. Known before: A2 (single models label 1 to
+6 of the 12 lures of the tie-breaker reference), and that the pair's reference has two lures there.
+
+### P16. A union-intersection bound and 200 positives (15 December 2026)
+
+Not a registered analysis. Committed with this entry before it was run. Definitions:
+`llr/union_intersection.py`; script `scripts/posthoc_union.py`, which writes
+`results/posthoc_union.json` and its manifest. The code of P14 is used unchanged.
+
+- Reason: the Bonferroni bound of P8 and P14 is a weak comparator. Stratified election audits
+  combine one P value per stratum by Fisher's method and maximise it over the split of the
+  positives. The same test, inverted for the total, is valid for every placement.
+- Design: the first 500 replicates of P14 for random rows and for the screen of sensitivity 0.9,
+  both placements, and additionally K = 200 from the same generators. Reported per configuration:
+  coverage and mean of the conservative bound, the search total, the Fisher bound and the
+  Bonferroni bound, and in how many replicates the Fisher bound is below the conservative bound
+  and below the search total.
+
+Known before: the definition implies a larger bound than the exact one when no random row is a
+positive (Proposition 4). A trial with 20 replicates per configuration gave Fisher means of about
+380 to 530 for random rows, against 45 to 245 for the conservative bound (K up to 100), and no
+replicate below the search total.
+
+### Outcomes of P14 to P16 (15 December 2026)
+
+Added after the runs; the entries above are unchanged.
+
+- P14 (2,000 replicates in each of 64 configurations): the conservative bound covered K in at least
+  96.1% and the search total in at least 95.8% of replicates. With 10 to 50 positives the screen of
+  sensitivity 0.9 lowered the mean of the search total by 1.0 to 12.4 and that of the conservative
+  bound by up to 36.3; the screen of sensitivity 0.5 changed the search total by -2.8 to 1.0; the
+  one that finds nothing raised it by 1.6 to 3.9. With at most two positives, and with 100, the
+  screen of sensitivity 0.9 raised the search total. The statement of P5 about screens is withdrawn
+  from the text.
+- P15: 8 of the 12 lures of the tie-breaker reference in the weak band have at least one vote of the
+  panel, and both lures of the pair's reference; no published row resolved as no lure has one.
+- P16: the Fisher bound covered in every replicate, was never below the conservative bound, and had
+  a mean 1.6 to 8.4 times as large. With 200 positives the search total covered in 94.2% of the 500
+  replicates of one configuration (standard error 1.0 points; it is at most the exact bound), the
+  conservative bound in at least 98.6%.
+
+### P17. The bound when the human rating misses lures (15 December 2026)
+
+Not a registered analysis. Committed with this entry before it was run. Definitions:
+`llr/missed_positives.py`; script `scripts/posthoc_missed.py`, which writes
+`results/posthoc_missed.json` and its manifest.
+
+- Reason: every bound of the paper takes the human label as the truth. The text says so as a
+  limitation and gives no size for the effect.
+- Definition: a rated lure is recognised with probability q, independently of the others and with
+  the same q for every lure, and no other contract is recorded as a lure. The test of the paper is
+  inverted with the distribution of the recorded count under this rating. Rated contracts that were
+  not recorded may then be lures, in H as well as in the random rows.
+- Reported, for q = 1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3 and 0.2, on the strata of B3: the bound on
+  the lures outside H, and the bound on all lures of the band with H as a stratum rated in full. At
+  q = 1 both must equal the registered values, which the script checks.
+- What it does not do: q is assumed and not estimated, and lures that every rater misses for the
+  same reason are not covered by any q above zero.
+
+Known before: the registered bounds (48 outside H, 50 in all), and a rough estimate that q = 0.5
+doubles the bound outside H. The functions had been run on small invented strata only.
+
+Change before the first result: the run started at commit `4cf1dc1` was stopped after eleven minutes
+without writing anything, because the general case (H as a stratum rated in full) was too slow on 19
+strata. States that cannot lead to a total above that of a split found by search are now dropped,
+with tests that the result is the same without this step. The definitions are unchanged.
+
+### P18. Smaller screens, and a screen without a language model (15 December 2026)
+
+Not a registered analysis. Committed with this entry before it was run. Definitions:
+`llr/smaller_screens.py`; script `scripts/posthoc_screens.py`, which writes
+`results/posthoc_screens.json` and its manifest.
+
+- Reason: the panel has nine models, and the paper gives no comparison with a smaller panel or with
+  a simpler screen.
+- Part A: for every non-empty subset of the nine models (511 subsets), the contracts it flags in
+  the unflagged band, the lures among them by the tie-breaker reading, and the lures of the weak
+  band with at least one vote, from the stored labels; summarised by subset size.
+- Part B: a logistic regression on character n-grams of the name and the symbol, trained on the
+  published rows alone. Its screen is as many contracts of the unflagged band as the panel flagged.
+  One specification, at the library's defaults except for balanced classes and the number of
+  iterations; no setting was compared with another.
+- Limit: a contract that only the classifier flags has no human label, so what it finds is a lower
+  limit. The two lures that the panel found decide part B almost alone.
+
+Known before: the votes of every model on the 14 flagged contracts (P9), from which the counts of
+single models follow: two models flagged both lures; and the lures of the weak band with a vote of
+the whole panel (P15). The classifier had been run on invented texts only.
+
+### P19. A screen and an audit on data where every unit has a human label (15 December 2026)
+
+Not a registered analysis. The definitions below, the code that reads the data and sends the
+requests (`llr/screening.py`, `scripts/run_screening.py`) and the digests of the data
+(`config/screening_data.json`) are committed with this entry, before the first request. The code of
+the analysis is committed before any answer is compared with a label.
+
+- Reason: in the application most units have no human label, so the bound cannot be compared with
+  the true number of missed lures, and a competing method cannot be judged.
+- Data: literature screening. SYNERGY 1.0 (DOI 10.34894/HE6NAQ, CC0 1.0) gives for each of 26
+  systematic reviews the title and abstract of every record and whether the review included it
+  after reading the full text. Research questions and criteria come from the table of SYNERGY+ 4.0
+  (DOI 10.34894/DDCVCV, CC0 1.0). The newer version was not used for the records because it
+  withholds most abstracts.
+- Choice of the reviews, by a rule on the table and the record counts: each record screened by two
+  people, labels that match the publication, 4,000 to 10,000 records, fewer than 1% included. Four
+  reviews meet it, and all four are used: `Bos_2018` (4,878 records, 10 included), `Leenaars_2019`
+  (5,812, 17), `Wolters_2018` (4,280, 19) and `van_Dis_2020` (9,128, 72).
+- Screens: `mistral-small3.2:24b` and `gpt-oss:20b`, each asked once per record (seed 1, other
+  settings at the model's defaults) to include or exclude it from the review's title, question and
+  criteria, with the instruction to include when a criterion is left open. H is the set of records
+  answered "include" or without a valid answer. A third screen is the union of the two. For each
+  screen a word-based one of the same size is formed: the records with the highest BM25 score
+  against the title and the question of the review, with no setting tried against another.
+- Audit with a screen: H is labelled in full, and n random records outside H are, n = 300, 600 and
+  1,200. Audit without a screen: |H| + n random records. Both are stratified by the fifths of the
+  BM25 rank over all records, with proportional allocation. The labels are those of the review,
+  taken as the truth. 2,000 draws for each combination of review, screen and n.
+- Bounds on the number of included records, one-sided at 95%: the conservative bound and the search
+  total of the paper, and the stratified normal bound.
+- Competing method: prediction-powered inference with the model's answers as predictions and
+  |H| + n simple random labels, in three forms: the normal interval with coefficient 1, the same
+  with the coefficient estimated from the sample, and a finite-sample form by betting for sampling
+  without replacement. All three get the finite-population correction or its equivalent, and none
+  is reported below the number of included records seen. The betting form uses 500 draws.
+- Reported for each combination whatever the result: the size of H and the included records in it;
+  the coverage and the mean of each bound; the mean of the paired difference between the audits with
+  and without a screen; the mean number of included records seen; and the share of draws in which a
+  bound falls below the truth.
+- Limits: the four reviews are medical or psychological; they are published, so the models may have
+  met their lists of included studies in training; the label rests on the full text and the screen
+  on title and abstract; the human labels may contain errors of their own.
+
+Known before: the sizes and the numbers of included records of all 26 reviews, how the included
+records lie in the BM25 ranking (looked at for the choice of the version), and the time that three
+models took on 24 records of a review that is not used here, whose answers were not compared with
+its labels. No model had been run on the four reviews.
+
+### Outcome of P18 (15 December 2026)
+
+Added after the run; the entry above is unchanged.
+
+- Part A: each single model flags between 1 and 10 contracts and at least one of the two lures that
+  the panel found. Two models flag both alone: `gemma4:31b` with 4 contracts and `llama3.3:70b` with
+  7. Of the 84 panels of three models, 49 flag both. Every panel of eight does.
+- Part B: the classifier, trained on 402 rows of which 116 are lures, ranks the two lures at 1,308
+  and 1,496 of 4,366 contracts, so neither is in its screen of 14. Two contracts of that screen were
+  flagged by the panel as well, both labelled no lure, and the other 12 have no human label. The
+  second round has no lure in the weak band by the tie-breaker reading, so that part says nothing
+  about sensitivity there; the classifier passes 9 of the 73 rows.
+
+### Change to P17 before its first result (16 December 2026)
+
+The second run of P17 (code of commit `278fe84`) was stopped after about fifteen hours without
+writing anything: for q well below 1 the general case is too slow on 19 strata even with the added
+step. The bound on the lures outside H is computed exactly as defined. The bound on all lures of the
+band, with H as a stratum rated in full, is now reported by two values that enclose it, as P6 did
+for the registered bound: the total of an admissible split found by search, and a conservative total
+that no admissible split exceeds. At q = 1 the first must equal the registered 50.
+
+### Outcome of P17 (16 December 2026)
+
+Added after the run; the entries above are unchanged. At q = 1 the registered values are returned (48
+outside H, 50 in all). The bound on the lures outside H rises to 54, 70, 99 and 166 for q = 0.9,
+0.7, 0.5 and 0.3. The bound on all lures of the band lies between 66 and 87, 106 and 139, 170 and
+220, and 314 and 400 for the same values. The second rises faster because its test allows as many
+recorded lures outside H as were recorded in all.
+
+### Outcome of P19 (16 December 2026)
+
+Added after the run; the entries above are unchanged. 48,196 requests, no error, no invalid answer.
+A configuration is one review, one screen and one number of random rows.
+
+- Screens (included records in H / size of H). `Bos_2018`, 10 included: `gpt-oss` 9/54, `mistral`
+  8/122, union 9/145. `Leenaars_2019`, 17: 13/29, 15/95, 16/101. `Wolters_2018`, 19: 4/28, 12/49,
+  12/69. `van_Dis_2020`, 72: 53/384, 28/363, 57/620. The word-based screens of the same sizes hold
+  0 to 13, fewer than the model's in every case.
+- Coverage. The conservative bound covered the truth in at least 95.2% of draws in every
+  configuration, with or without a screen (95.15% before rounding). The search total covered it in at least 94.35% (standard
+  error 0.5 points). The normal bound covered it in 5.4% to 90.9% with a model screen.
+- Width at equal labels. The model screens lowered the mean of the search total in 2 of 12
+  configurations with 300 random rows, 9 of 12 with 600 and 12 of 12 with 1,200; the change lay
+  between a fall of 8.3 and a rise of 37.6. The word-based screens lowered it in none, none and 5
+  of 12, two of these five by less than one standard error.
+- Prediction-powered inference with the model screens. The normal interval with coefficient 1
+  covered in at least 95.4% of draws and had a smaller mean than the search total in 10 of 36
+  configurations, most of them with few random rows; it has no finite-sample guarantee. With the
+  estimated coefficient it covered in 53.1% to 91.9%. The betting form covered in at least 96.8%
+  and had a larger mean than the search total in all 36.
+- A correction to the entry: it calls the difference between the audits with and without a screen
+  paired. The draws of the two audits are independent; the mean difference is the same and its
+  standard error is computed from the differences by draw index, which is valid.
+- Added on reading the result: the counts of the third item are by the sign of the change. By more
+  than two Monte Carlo standard errors the model screens lowered the mean of the search total in 2,
+  9 and 11 of 12 configurations and the word-based ones in 0, 0 and 2. The paper gives these counts.
+
+### P20. The textbook exact bound on the labelled reviews (16 December 2026)
+
+Not a registered analysis. The definitions below and the code (`llr/simple_audit.py`,
+`scripts/posthoc_simple_audit.py`) are committed before the run.
+
+- Reason: the audits of P19 are stratified with proportional allocation, so every stratum has nearly
+  the same sampling fraction. Stratification and the bound of the paper may then change little
+  against a simple random sample with the one-sided hypergeometric bound, which needs no search and
+  covers at the nominal level. The comparison with prediction-powered inference is also cleaner on
+  simple random samples, which that method used in P19.
+- Definition: H is labelled in full and n records are drawn by simple random sampling outside H. With
+  x included records among them the bound is L_H plus the largest k for which
+  P(Hypergeometric(M, k, n) <= x) exceeds 5%, M the records outside H. The audit without a screen
+  draws |H| + n records from all. Reviews, screens, labels and n are those of P19.
+- No simulation: the number of included records in the sample has a known hypergeometric law, since
+  all labels are known, so the mean and the coverage of the bound are computed from it.
+- Reported for each of the 72 audits with and 72 without a screen, whatever the result: mean,
+  coverage, and the difference from the stored mean of the search total of P19; for the model
+  screens also the difference of the stored means of the three forms of prediction-powered inference
+  from the mean of this bound with the screen.
+
+Known before: an ad hoc calculation had given means within 1.5 of the search total in all audits and
+a coverage of at least 95.1%, and the betting form above the bound without a screen in 36 of 36.
+
+### Outcome of P20 (16 December 2026)
+
+Added after the run; the entry above is unchanged.
+
+- The bound covered at least 95.1% in all 72 audits with and all 72 without a screen. Its mean lay
+  within 2.3 of that of the search total (within 1.5 for the model screens and their counterparts).
+- The model screens lowered its mean in 2, 10 and 12 of 12 configurations with 300, 600 and 1,200
+  random records, by at most 8.7; the largest rise, 39.7, is on `van_Dis_2020` with 300. The
+  word-based screens lowered it in 0, 0 and 5 of 12.
+- The betting form had a larger mean than this bound with the screen in all 36 configurations, the
+  normal form a smaller one in 10 and the tuned form a smaller one in 36.
+- The paper reports this bound for the reviews, since it is the paper's bound for one stratum, is
+  exact and needs no simulation, and states the stratified results of P19 beside it.

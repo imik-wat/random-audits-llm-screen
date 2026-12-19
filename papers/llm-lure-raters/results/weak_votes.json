@@ -1,0 +1,64 @@
+{
+ "contracts": 142,
+ "note": "Post hoc description P15 (docs/DEVIATIONS.md), not a registered analysis. Counts from existing records.",
+ "panel": 9,
+ "readings": {
+  "pair": {
+   "published": {
+    "contracts": 69,
+    "lures": 2,
+    "lures_with_a_vote": 2,
+    "not_lures": 54,
+    "not_lures_with_a_vote": 0,
+    "unresolved": 13,
+    "votes_of_lures": [
+     9,
+     8
+    ]
+   },
+   "second_round": {
+    "contracts": 73,
+    "lures": 0,
+    "lures_with_a_vote": 0,
+    "not_lures": 73,
+    "not_lures_with_a_vote": 5,
+    "unresolved": 0,
+    "votes_of_lures": []
+   }
+  },
+  "tiebreaker": {
+   "published": {
+    "contracts": 69,
+    "lures": 12,
+    "lures_with_a_vote": 8,
+    "not_lures": 55,
+    "not_lures_with_a_vote": 0,
+    "unresolved": 2,
+    "votes_of_lures": [
+     9,
+     8,
+     3,
+     3,
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "second_round": {
+    "contracts": 73,
+    "lures": 0,
+    "lures_with_a_vote": 0,
+    "not_lures": 73,
+    "not_lures_with_a_vote": 5,
+    "unresolved": 0,
+    "votes_of_lures": []
+   }
+  }
+ },
+ "trial": false
+}

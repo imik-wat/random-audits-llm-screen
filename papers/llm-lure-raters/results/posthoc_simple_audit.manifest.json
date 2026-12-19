@@ -1,0 +1,14 @@
+{
+ "branch": "iccs-llm-lure-raters",
+ "branch_commit": "8696846a2dc3a9da90737018d37a9fa8ff726548",
+ "code_sha256": {
+  "papers/llm-lure-raters/llr/simple_audit.py": "1be498439a164f391cd01faf39f0f31ef7d8a0831e9defa5f058a427b3431efa",
+  "papers/llm-lure-raters/scripts/posthoc_simple_audit.py": "6d7e5517a74e2ca250f3cc1a53b9dfd89aad906bf31e0013767299713594a6c0"
+ },
+ "inputs_sha256": {
+  "repository:papers/llm-lure-raters/results/screening.json": "58bcbb8dc3824c9e1dd9e3d90087a1eb22fc5ae2aeaaf7a08f6eb1883785b8df"
+ },
+ "note": "Post hoc analysis P20 (docs/DEVIATIONS.md), not a registered analysis. Means and coverages are computed from the hypergeometric law, not simulated.",
+ "producer": "papers/llm-lure-raters/scripts/posthoc_simple_audit.py",
+ "trial": false
+}

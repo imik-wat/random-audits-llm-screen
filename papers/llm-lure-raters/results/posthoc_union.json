@@ -1,0 +1,1080 @@
+{
+ "band": {
+  "contracts": 4600,
+  "published_rows": 234,
+  "strata": 19
+ },
+ "cells": [
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1013.0
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 45.0
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 378.0
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 45.0
+   },
+   "strategy": "random",
+   "t_mean": 0.0
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1047.784
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.334
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 399.136
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 0,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.334
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.0
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1015.336
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.992
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 380.082
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.388
+   },
+   "strategy": "random",
+   "t_mean": 0.094
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1051.65
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.666
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 402.018
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 1,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.594
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.004
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1016.85
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 51.942
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 381.258
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 49.168
+   },
+   "strategy": "random",
+   "t_mean": 0.17
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1055.21
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 49.798
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 404.5
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 2,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 49.726
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.004
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1022.376
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 61.582
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 385.886
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 55.156
+   },
+   "strategy": "random",
+   "t_mean": 0.414
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1065.082
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 54.518
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 412.146
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 5,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 53.824
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.04
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1031.57
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 75.098
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 394.042
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 64.29
+   },
+   "strategy": "random",
+   "t_mean": 0.804
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1084.75
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 61.388
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 426.352
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 10,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 60.258
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.064
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1046.246
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 95.628
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 406.642
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 78.912
+   },
+   "strategy": "random",
+   "t_mean": 1.456
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1124.474
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 74.672
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 453.244
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 20,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 72.714
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.11
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1100.86
+   },
+   "conservative": {
+    "coverage": 0.98,
+    "coverage_se": 0.006260990336999414,
+    "mean": 162.666
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 453.67
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.98,
+    "coverage_se": 0.006260990336999414,
+    "mean": 131.244
+   },
+   "strategy": "random",
+   "t_mean": 3.95
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1260.58
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 123.406
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 551.682
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 50,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 116.558
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.336
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1174.268
+   },
+   "conservative": {
+    "coverage": 0.996,
+    "coverage_se": 0.002822764602300377,
+    "mean": 240.614
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 516.75
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 100,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.974,
+    "coverage_se": 0.007116740827092135,
+    "mean": 196.842
+   },
+   "strategy": "random",
+   "t_mean": 7.416
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1612.048
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 251.662
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 879.83
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 100,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 229.988
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.516
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1329.722
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 397.906
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 650.468
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 200,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.988,
+    "coverage_se": 0.004869496893930627,
+    "mean": 333.226
+   },
+   "strategy": "random",
+   "t_mean": 15.092
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 2026.662
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 722.234
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1298.786
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 200,
+   "placement": "uniform",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 561.2
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 1.042
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1013.0
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 45.0
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 378.0
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 45.0
+   },
+   "strategy": "random",
+   "t_mean": 0.0
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1048.004
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.324
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 399.25
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 0,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.324
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.0
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1015.078
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.388
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 379.944
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 47.028
+   },
+   "strategy": "random",
+   "t_mean": 0.078
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1051.214
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.568
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 401.686
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 1,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.532
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.002
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1016.908
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 51.148
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 381.688
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 48.728
+   },
+   "strategy": "random",
+   "t_mean": 0.144
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1054.826
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 49.91
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 404.45
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 2,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 49.768
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.008
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1021.318
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 57.79
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 385.908
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 52.868
+   },
+   "strategy": "random",
+   "t_mean": 0.306
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1065.526
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 54.092
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 412.534
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 5,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 53.62
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.026
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1030.264
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 70.74
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 394.356
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 61.392
+   },
+   "strategy": "random",
+   "t_mean": 0.646
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1085.71
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 62.81
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 427.108
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 10,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 61.124
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.09
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1046.92
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 92.444
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 410.068
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 76.598
+   },
+   "strategy": "random",
+   "t_mean": 1.274
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1126.488
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 74.604
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 454.684
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 20,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 72.744
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.096
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1101.154
+   },
+   "conservative": {
+    "coverage": 0.966,
+    "coverage_se": 0.008104813384649892,
+    "mean": 153.4
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 461.53
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.966,
+    "coverage_se": 0.008104813384649892,
+    "mean": 123.832
+   },
+   "strategy": "random",
+   "t_mean": 3.382
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1262.866
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 121.17
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 554.404
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 50,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 115.344
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.256
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1179.858
+   },
+   "conservative": {
+    "coverage": 0.992,
+    "coverage_se": 0.003983967871356396,
+    "mean": 232.094
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 536.05
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 100,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.964,
+    "coverage_se": 0.008331146379700699,
+    "mean": 189.682
+   },
+   "strategy": "random",
+   "t_mean": 6.588
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1627.866
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 248.862
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 897.85
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 100,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 229.568
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.386
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1322.708
+   },
+   "conservative": {
+    "coverage": 0.986,
+    "coverage_se": 0.0052543315464481325,
+    "mean": 369.098
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 670.596
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 200,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 0.942,
+    "coverage_se": 0.010453324829928518,
+    "mean": 308.148
+   },
+   "strategy": "random",
+   "t_mean": 12.814
+  },
+  {
+   "bonferroni": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 2021.246
+   },
+   "conservative": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 635.074
+   },
+   "fisher": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 1296.732
+   },
+   "fisher_below_conservative": 0,
+   "fisher_below_search": 0,
+   "lures": 200,
+   "placement": "low fraction",
+   "replicates": 500,
+   "search": {
+    "coverage": 1.0,
+    "coverage_se": 0.0,
+    "mean": 523.958
+   },
+   "strategy": "screen 0.9",
+   "t_mean": 0.604
+  }
+ ],
+ "note": "Post hoc P16 (docs/DEVIATIONS.md): a union-intersection bound with Fisher's combination in the first replicates of P14, and the bounds at 200 positives. Uses no label and no model answer. Not a registered analysis.",
+ "settings": {
+  "budget": 114,
+  "confidence": 0.95,
+  "k_values": [
+   0,
+   1,
+   2,
+   5,
+   10,
+   20,
+   50,
+   100,
+   200
+  ],
+  "placements": [
+   "uniform",
+   "low fraction"
+  ],
+  "replicates": 500,
+  "seed": 20271214,
+  "strategies": [
+   "random",
+   "screen 0.9"
+  ]
+ },
+ "trial": false
+}

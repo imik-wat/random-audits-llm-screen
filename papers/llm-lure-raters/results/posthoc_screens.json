@@ -1,0 +1,363 @@
+{
+ "classifier": {
+  "band_contracts_ranked": 4366,
+  "lures_of_the_panel_in_the_screen": 0,
+  "panel_contracts_in_the_screen": 2,
+  "ranks_of_the_lures_found_by_the_panel": [
+   1308,
+   1496
+  ],
+  "screen_contracts_labelled_no_lure": 2,
+  "screen_contracts_without_a_label": 12,
+  "screen_size": 14,
+  "training_lures": 116,
+  "training_rows": 402,
+  "weak": {
+   "lures": {
+    "pass": 0,
+    "rows": 0
+   },
+   "not_lures": {
+    "pass": 9,
+    "rows": 73
+   },
+   "unresolved": {
+    "pass": 0,
+    "rows": 0
+   }
+  }
+ },
+ "note": "Post hoc analysis P18 (docs/DEVIATIONS.md), not a registered analysis. Contracts that only the classifier flags have no human label.",
+ "panel": [
+  "gemma4:31b",
+  "gpt-oss:20b",
+  "granite4.1:30b",
+  "llama3.3:70b",
+  "llama4:16x17b",
+  "mistral-small3.1:24b",
+  "mistral-small3.2:24b",
+  "nemotron-3.5-lightning:30b",
+  "qwen3.8:27b"
+ ],
+ "reading": "tiebreaker",
+ "single_models": {
+  "gemma4:31b": {
+   "contracts_flagged": 4,
+   "lures_found": 2,
+   "weak_lures_with_a_vote": 3
+  },
+  "gpt-oss:20b": {
+   "contracts_flagged": 1,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 2
+  },
+  "granite4.1:30b": {
+   "contracts_flagged": 2,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 2
+  },
+  "llama3.3:70b": {
+   "contracts_flagged": 7,
+   "lures_found": 2,
+   "weak_lures_with_a_vote": 6
+  },
+  "llama4:16x17b": {
+   "contracts_flagged": 3,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 6
+  },
+  "mistral-small3.1:24b": {
+   "contracts_flagged": 10,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 3
+  },
+  "mistral-small3.2:24b": {
+   "contracts_flagged": 1,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 4
+  },
+  "nemotron-3.5-lightning:30b": {
+   "contracts_flagged": 1,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 1
+  },
+  "qwen3.8:27b": {
+   "contracts_flagged": 1,
+   "lures_found": 1,
+   "weak_lures_with_a_vote": 3
+  }
+ },
+ "subsets": [
+  {
+   "contracts_flagged": {
+    "max": 10,
+    "median": 2,
+    "min": 1
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 4,
+    "models": [
+     "gemma4:31b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 1,
+    "min": 1
+   },
+   "models": 1,
+   "subsets": 9,
+   "subsets_with_every_lure_found": 2,
+   "weak_lures_with_a_vote": {
+    "max": 6,
+    "median": 3,
+    "min": 1
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 12,
+    "median": 4.0,
+    "min": 1
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 4,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 1.0,
+    "min": 1
+   },
+   "models": 2,
+   "subsets": 36,
+   "subsets_with_every_lure_found": 15,
+   "weak_lures_with_a_vote": {
+    "max": 7,
+    "median": 4.5,
+    "min": 2
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 13,
+    "median": 8.0,
+    "min": 1
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 4,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "mistral-small3.2:24b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2.0,
+    "min": 1
+   },
+   "models": 3,
+   "subsets": 84,
+   "subsets_with_every_lure_found": 49,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 6.0,
+    "min": 2
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 10.0,
+    "min": 1
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 4,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2.0,
+    "min": 1
+   },
+   "models": 4,
+   "subsets": 126,
+   "subsets_with_every_lure_found": 91,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 6.0,
+    "min": 3
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 11.0,
+    "min": 2
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 4,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b",
+     "qwen3.8:27b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2.0,
+    "min": 1
+   },
+   "models": 5,
+   "subsets": 126,
+   "subsets_with_every_lure_found": 105,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 7.0,
+    "min": 4
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 12.0,
+    "min": 4
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 5,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "granite4.1:30b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b",
+     "qwen3.8:27b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2.0,
+    "min": 1
+   },
+   "models": 6,
+   "subsets": 84,
+   "subsets_with_every_lure_found": 77,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 7.0,
+    "min": 5
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 13.0,
+    "min": 7
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 7,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "granite4.1:30b",
+     "llama4:16x17b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b",
+     "qwen3.8:27b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2.0,
+    "min": 1
+   },
+   "models": 7,
+   "subsets": 36,
+   "subsets_with_every_lure_found": 35,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 8.0,
+    "min": 6
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 14,
+    "min": 11
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 11,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "granite4.1:30b",
+     "llama3.3:70b",
+     "llama4:16x17b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b",
+     "qwen3.8:27b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2,
+    "min": 2
+   },
+   "models": 8,
+   "subsets": 9,
+   "subsets_with_every_lure_found": 9,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 8,
+    "min": 7
+   }
+  },
+  {
+   "contracts_flagged": {
+    "max": 14,
+    "median": 14,
+    "min": 14
+   },
+   "fewest_contracts_with_every_lure": {
+    "contracts_flagged": 14,
+    "models": [
+     "gemma4:31b",
+     "gpt-oss:20b",
+     "granite4.1:30b",
+     "llama3.3:70b",
+     "llama4:16x17b",
+     "mistral-small3.1:24b",
+     "mistral-small3.2:24b",
+     "nemotron-3.5-lightning:30b",
+     "qwen3.8:27b"
+    ]
+   },
+   "lures_found": {
+    "max": 2,
+    "median": 2,
+    "min": 2
+   },
+   "models": 9,
+   "subsets": 1,
+   "subsets_with_every_lure_found": 1,
+   "weak_lures_with_a_vote": {
+    "max": 8,
+    "median": 8,
+    "min": 8
+   }
+  }
+ ],
+ "trial": false
+}
